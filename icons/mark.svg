@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <defs>
-    <linearGradient id="b" x1="0" y1="0" x2=".7" y2="1">
-      <stop stop-color="#94d6ff"/><stop offset=".4" stop-color="#7174ff"/><stop offset="1" stop-color="#582ed6"/>
-    </linearGradient>
-    <linearGradient id="p" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edd9ff" stop-opacity=".45"/></linearGradient>
-    <rect id="petal" x="19" y="5" rx="5" width="10" height="38" fill="url(#p)" stroke="white" stroke-width=".6"/>
-  </defs>
-  <rect width="46" height="46" x="1" y="1" rx="15" fill="url(#b)" stroke="#ffffffd0" stroke-width="1.5"/>
-  <use href="#petal"/><use href="#petal" transform="rotate(45 24 24)"/><use href="#petal" transform="rotate(90 24 24)"/><use href="#petal" transform="rotate(135 24 24)"/>
-  <circle cx="24" cy="24" r="4.5" fill="#6749e9"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="b" x1="0" x2=".7" y1="0" y2="1"><stop stop-color="#94d6ff"/><stop offset=".4" stop-color="#7174ff"/><stop offset="1" stop-color="#582ed6"/></linearGradient><linearGradient id="p" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#edd9ff" stop-opacity=".45"/></linearGradient><rect id="petal" width="10" height="38" x="19" y="5" fill="url(#p)" stroke="#fff" stroke-width=".6" rx="5"/></defs><rect width="46" height="46" x="1" y="1" fill="url(#b)" stroke="#ffffffd0" stroke-width="1.5" rx="15"/><use href="#petal"/><use href="#petal" transform="rotate(45 24 24)"/><use href="#petal" transform="rotate(90 24 24)"/><use href="#petal" transform="rotate(135 24 24)"/><circle cx="24" cy="24" r="4.5" fill="#6749e9"/></svg>
