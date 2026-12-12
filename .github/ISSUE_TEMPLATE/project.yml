@@ -1,0 +1,28 @@
+name: Submit or correct a project · 提交作品或纠错
+description: Suggest a public project, correct a credit, report a dead link or request removal.
+title: "[Gallery] "
+body:
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request · 类型
+      options:
+        - Add a public work
+        - Fix a link, title, category or credit
+        - Remove a listing
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public URL · 公开链接
+      description: Paste the public showcase entry or our gallery link. Omit credentials, private creations and tracking parameters.
+    validations:
+      required: true
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Title, creator and context · 名称、作者与说明
+      description: What should change? For a new project, include the official gallery where it appears and what is worth trying. Provide public information only.
+    validations:
+      required: true

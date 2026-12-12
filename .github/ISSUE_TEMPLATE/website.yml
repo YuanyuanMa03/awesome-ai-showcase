@@ -1,0 +1,16 @@
+name: Report a website problem · 网站问题
+description: Report an issue with search, sharing, accessibility or the import tools.
+title: "[Website] "
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected result and actual result · 复现步骤和实际表现
+      description: Please remove private data, cookies and credentials before posting.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment · 环境
+      placeholder: Browser and OS, or Python version

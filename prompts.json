@@ -1,0 +1,86 @@
+{
+  "wild": {
+    "note": "Each explorer brings a different set of skills to the same jungle. Watch how the choices, short passages and changing stats tell the story together.",
+    "en": "Build a playable, five-turn story about bringing a lighthouse back to life before a storm. Give the player a choice of three keepers with different skills. Every turn should spend time, reveal a clue and change one of two visible resources. Give the final scene three possible endings and explain which choices led there. Include a replay button and keyboard controls.",
+    "zh": "做一个五回合的互动故事。暴风雨前，玩家要赶在天黑前修好灯塔。设计三名特长各异的守塔人。每回合行动都要消耗时间、揭开一条线索，并改变两种可见资源中的一种。设计三个结局，结束时回看哪些选择导致了这个结局。支持键盘操作和重新开始。"
+  },
+  "dj": {
+    "note": "Each dial gives a musical idea more or less weight. Changing two dials at once lets you move smoothly between styles.",
+    "en": "Make a tiny browser instrument using the Web Audio API. Map four knobs to pulse, warmth, echo and the balance between two original chord loops. Quantize changes to the next beat, show a live waveform and add a reset button. Wait for Play before making sound. Use only synthesized tones and include a master volume control.",
+    "zh": "用 Web Audio API 做一个浏览器乐器。用四个旋钮分别控制节拍、音色暖度、回声和两段原创和弦循环的混合比例。参数在下一拍生效，显示实时波形，并提供重置按钮。只用合成音，用户点击播放后才发声，保留总音量控制。"
+  },
+  "rain": {
+    "note": "The gold seams in the glaze guide the eye from the pattern on the porcelain to the moving fish in the water.",
+    "en": "Write a six-shot storyboard for a 24-second silent film. A blue ink coastline on a folded map becomes a real shore at low tide. Carry one curved line through every cut, shifting from paper fiber to foamy water and back again. Specify duration, framing, light and the last frame of each shot so the loop closes on the original fold.",
+    "zh": "写一份 24 秒无声短片的六镜头分镜。折叠地图上的蓝色墨线渐渐变成退潮时的真实海岸。让同一条弧线贯穿每次切镜，从纸张纤维过渡到浪花，再回到纸面。逐镜写清时长、景别、光线和最后一帧，结尾回到开场的折痕，形成循环。"
+  },
+  "quarterly": {
+    "title": "30-second quarterly report",
+    "note": "Scrub through a 30-second timeline to see how revenue, customer growth and retention are handed from chart to chart.",
+    "en": "Design a 30-second animated report for a fictional neighborhood library. Start with visits, then loans, then repeat readers. Label the example data clearly. Give each metric ten seconds and one sentence of explanation. A scrubber should update the chart, caption and source table together. Add pause and reduced-motion controls.",
+    "zh": "为虚构的社区图书馆设计一份 30 秒动态简报。依次展示到访次数、借阅量和回访读者数，明确标注为演示数据。每项指标占 10 秒并配一句解释。拖动时间轴时，让图表、字幕、原始数据表同步更新，支持暂停和减少动效。"
+  },
+  "vesper": {
+    "note": "Window frames, reflections and a change in color temperature keep the route legible as the camera moves indoors. The original clip is silent.",
+    "en": "Plan a continuous 18-second camera move through a hillside observatory just after sunset. Start beside a copper handrail, follow its reflection through a glass door and finish inside the open dome. Divide the route into four timed beats. Keep scale and walking speed consistent. Specify the focal length, key light and one fixed landmark visible across each transition.",
+    "zh": "设计一个 18 秒的连续镜头，在日落后穿过山顶天文台。起点是铜扶手，沿着玻璃门里的扶手倒影前进，终点是打开的穹顶。把路线分成四个有时长的阶段，保持尺度和步速一致。写明焦距、主光源和每次转场前后都看得见的固定参照物。"
+  },
+  "skee": {
+    "note": "Nine throws use the same gesture for direction and strength. The scoring rings make the result easy to understand.",
+    "en": "Create a one-screen game about sliding tea cups across a café counter onto moving saucers. Pull back and release to set direction and speed. Show a short predicted path, model friction, and score the final distance to the saucer. Make five rounds with different speeds, a keyboard alternative and an instant restart. Draw all shapes in Canvas.",
+    "zh": "用 Canvas 做一个单屏小游戏。玩家要把茶杯沿咖啡馆的吧台滑到移动的杯碟上。向后拉再松手来决定方向和速度，显示一小段预测轨迹，模拟摩擦力，按茶杯停点与杯碟中心的距离计分。共五轮，逐步改变速度，支持键盘和立即重玩。"
+  },
+  "spatial": {
+    "note": "Drawing the model's boxes back onto the image makes both successful matches and localization errors easy to inspect.",
+    "en": "Build a local image annotation inspector. Let me open a photo and a JSON list of labels and normalized rectangles. Render an SVG overlay that stays aligned when zooming, resizing or rotating the photo. Selecting an item should highlight its box and vice versa. Flag out-of-bounds coordinates, include a built-in example and keep all files in the browser.",
+    "zh": "做一个本地图像标注检查器。允许我打开一张照片和一份包含标签、归一化矩形坐标的 JSON。用 SVG 叠加标注框，缩放、调整窗口或旋转图片时保持对齐。列表和框可以双向选中。标出越界坐标，提供内置示例，所有文件只在浏览器里处理。"
+  },
+  "strata": {
+    "note": "A short pullback moves from the smallest structures to a campus. Look for the repeated shapes that connect each scale.",
+    "en": "Storyboard a 15-second journey from a single thread to a city's night skyline. Move through a knot, the weave of a curtain, an apartment window and a tower block. At each change of scale, align one glowing shape with the next shot. Give every beat a duration and camera direction. End with a wide shot held for two seconds.",
+    "zh": "写一份 15 秒的分镜，从一根线出发，拉远到城市夜景。依次经过线结、窗帘纹理、公寓窗户和高楼。每次跨越尺度都让一个发亮的形状与下个镜头对齐。标注每段时长和运镜方向，最后留两秒城市全景。"
+  },
+  "launch": {
+    "title": "Launch workshop board",
+    "note": "Notes on audience, promises, channels and risks remain connected to the decisions on the launch plan.",
+    "en": "Build a workshop board for planning a small film festival. Give each idea a movable card with an audience, cost and owner. Let the team group ideas by venue, mark a shortlist and turn selected cards into a schedule. Highlight room conflicts and let a schedule entry jump back to its original note. Save locally and export a printable agenda.",
+    "zh": "做一块小型电影节策划白板。每个点子都是可移动的便签，带目标观众、成本和负责人。让团队按场地归组、标记入选项目，并把入选便签变成日程。高亮场地冲突，点击日程可回到原便签。支持本地保存和导出可打印议程。"
+  },
+  "kat": {
+    "note": "The target appears in three busy crowds. Accessories and color blocking make the person recognizable across different scenes.",
+    "en": "Make an original hidden-object puzzle in three night markets. Hide a brass lantern with a chipped handle, a blue tassel and a star-shaped vent. Scatter lookalikes that match only two clues. Draw the scenes in SVG, add touch zoom and reveal one clue at a time. Track found scenes and provide a keyboard-accessible alternative list.",
+    "zh": "设计一款原创找物游戏，场景是三座夜市。目标是一盏把手有缺口、挂蓝色流苏、带星形通风孔的黄铜灯。放入多盏只满足两条线索的干扰灯。用 SVG 绘制，支持触屏缩放和逐条揭示线索，记录已完成场景，并为键盘用户提供可选列表。"
+  },
+  "map": {
+    "note": "A natural-language request becomes a place, an explanation and a point on a map. Compare the wording of the request with the final location.",
+    "en": "Create an offline map of a fictional archipelago with twelve hand-placed islands. Given a preference such as quiet, walkable or good for stargazing, rank three islands and explain each recommendation using the island data. Link the results to SVG markers and a ferry-time chart. Let me change one preference and see which ranking changed.",
+    "zh": "制作一张虚构群岛的离线地图，手工放置 12 个岛屿。用户选择安静、适合步行、适合观星等偏好后，推荐三个岛屿，并用岛屿数据解释每项推荐。将结果和 SVG 地图标记、船程图表联动。允许我改变一项偏好，显示排名怎样变化。"
+  },
+  "taps": {
+    "note": "Two farm robots repeat a private greeting. The difference between a close-up and a distant pause gives the gesture its emotional weight.",
+    "en": "Write a dialogue-free short about two old streetlights at opposite ends of a bridge. A pattern of three flickers becomes their shared greeting. Repeat it in clear weather, heavy fog and the first morning after a repair. Use wider framing and a longer pause for the last exchange. Give each shot a duration, ambient sound and lighting cue.",
+    "zh": "写一部没有对白的短片，主角是桥两端的两盏老路灯。三次闪烁成了它们共同的问候。让这个动作在晴夜、大雾和维修后的第一个清晨各发生一次。最后一次交换用更远的景别和更长的停顿。为每个镜头标出时长、环境声和灯光变化。"
+  },
+  "onboarding": {
+    "title": "Interactive benefits handbook",
+    "note": "A small calculator sits alongside the paragraph it explains. Changing two numbers immediately shows how the example works.",
+    "en": "Design an interactive guide for joining a fictional ceramics studio. Put a firing-time calculator next to the kiln-booking rules. Let readers change clay weight, number of pieces and the earliest start time. Show the formula, assumptions and conflicts with existing slots. Include sample bookings, a reset action and a print-friendly summary.",
+    "zh": "设计一份虚构陶艺工作室的新成员手册。在窑炉预约规则旁嵌入烧制时间计算器。读者可修改陶土重量、件数和最早开始时间。展示公式、假设以及与现有预约的冲突。提供演示预约、重置按钮和适合打印的结果摘要。"
+  },
+  "roadster": {
+    "note": "The salt flats leave room to read every jump, rotation and landing. Compare its continuous controls with the single gesture in Skee Flash.",
+    "en": "Build a side-view physics game about landing a paper glider on rooftops. One control changes pitch, a second folds the wings to trade lift for speed. Show a wind ribbon, keep the horizon level and score touch-down speed and angle. Include three original skyline courses, touch controls and a slow-motion replay of the last landing.",
+    "zh": "做一款侧视物理小游戏，让纸滑翔机降落在屋顶。一个控件调整俯仰角，另一个收起机翼，用升力换速度。显示风向带，保持地平线稳定，按着陆速度和角度评分。提供三条原创天际线赛道、触屏操作和上次着陆的慢动作回放。"
+  },
+  "budget": {
+    "title": "Annual budget model",
+    "note": "Switching between assumptions and quarterly numbers exposes the formulas behind the forecast.",
+    "en": "Make a small planning spreadsheet for a fictional community orchard. Put tree count, harvest per tree and spoilage on an assumptions sheet. Link them to a monthly yield table and a chart. Clicking a total should reveal the formula and highlight its inputs. Save a baseline, compare it with the edited scenario and support CSV export.",
+    "zh": "为虚构的社区果园做一个小型规划表格。把树木数量、单株产量和损耗率放在假设页，联动月度收成表与图表。点击合计时显示公式并高亮来源单元格。保存一组基准值，对比修改后的情景，支持导出 CSV。"
+  },
+  "video": {
+    "note": "Each detected event, object or number points to a specific time. Clicking a result jumps straight back to the frame for review.",
+    "en": "Build a browser-only rough-cut assistant. Load a local video and a sample JSON transcript containing start times, end times and speaker labels. Clicking a sentence should seek to its frame and highlight the matching timeline region. Let me mark in and out points, flag overlapping captions and export a list of selected clips. Keep media on the device.",
+    "zh": "做一个浏览器内的粗剪助手。打开本地视频和一份带起止时间、说话人标签的示例 JSON 转录稿。点击句子时跳到对应画面并高亮时间轴区段。允许设置入点和出点，标出重叠字幕，导出入选片段清单。媒体始终保留在本机。"
+  }
+}

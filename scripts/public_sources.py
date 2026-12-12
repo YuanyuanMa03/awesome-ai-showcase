@@ -63,7 +63,7 @@ def _read(url, cache, name):
     req = Request(
         url,
         headers={
-            "User-Agent": "CreativeAtlas/1.0 (+https://github.com/YuanyuanMa03/ai-creative-atlas)"
+            "User-Agent": "CreativeAtlas/1.0 (+https://github.com/YuanyuanMa03/awesome-ai-showcase)"
         },
     )
     for attempt in range(3):

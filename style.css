@@ -203,7 +203,7 @@ kbd {
   font-size: 14px;
   padding: 0 19px;
   font-weight: 610;
-  margin-left: -13px;
+  margin-left: -6px;
 }
 .git img {
   width: 20px;
@@ -214,7 +214,7 @@ kbd {
   justify-content: space-between;
 }
 .intro {
-  margin: 56px 0 32px;
+  margin: 46px 0 30px;
 }
 h1,
 h2,
@@ -659,6 +659,191 @@ dialog .poster img {
   font-size: 12px;
   z-index: 2;
 }
+[hidden] {
+  display: none !important;
+}
+#lang {
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.tools,
+#share,
+.recipe,
+.prompt > div,
+.prompt h3,
+.prompt button,
+.stepper,
+.stepper button,
+#copy-link,
+.related {
+  display: flex;
+  align-items: center;
+}
+.tools {
+  gap: 12px;
+}
+#share,
+.stepper button {
+  border-radius: 50%;
+  justify-content: center;
+  background: #ffffff8c;
+  border: var(--edge);
+  box-shadow: var(--shadow);
+}
+#share {
+  width: 47px;
+  height: 47px;
+  flex: none;
+}
+.recipe {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 2;
+  gap: 5px;
+  border: 1px solid #ffffffda;
+  background: #ffffffdf;
+  color: #3e2986;
+  box-shadow: 0 2px 7px #23265422;
+  border-radius: 40px;
+  font-weight: 620;
+  backdrop-filter: blur(12px);
+  font-size: 12px;
+  padding: 5px 10px;
+}
+.recipe svg,
+.prompt button svg,
+#copy-link svg {
+  width: 15px;
+  height: 15px;
+}
+.prompt {
+  margin: 20px 0 0;
+  padding: 17px 19px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #efedffde, #edf5ffac);
+  border: var(--edge);
+}
+.prompt > div {
+  justify-content: space-between;
+  gap: 8px;
+}
+.prompt p {
+  margin: 10px 0;
+  font-size: 15px;
+  user-select: text;
+}
+.prompt h3 {
+  font-size: 17px;
+  gap: 7px;
+  color: #432c9f;
+}
+.prompt small {
+  font-size: 12px;
+}
+.prompt button {
+  gap: 5px;
+  font-size: 13px;
+  color: var(--purple);
+  background: #fff;
+  border-radius: 30px;
+  border: 1px solid #fff;
+  padding: 7px 12px;
+  white-space: nowrap;
+}
+#copy-link {
+  gap: 6px;
+}
+.related {
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+  color: #424973;
+  margin-top: 20px;
+}
+.related:empty {
+  display: none;
+}
+.stepper {
+  gap: 10px;
+  margin-left: auto;
+}
+.stepper span {
+  font-variant-numeric: tabular-nums;
+}
+.stepper button {
+  width: 36px;
+  height: 36px;
+}
+#feedback:not(:empty) {
+  bottom: 12px;
+  width: fit-content;
+  background: #292243f0;
+  color: white;
+  border-radius: 30px;
+  padding: 9px 17px;
+  margin: 0;
+  font-size: 14px;
+  pointer-events: none;
+}
+#copybox {
+  padding: 25px;
+}
+#copybox button {
+  float: right;
+  font-size: 22px;
+}
+#manual {
+  width: 100%;
+  min-height: 140px;
+  margin-top: 12px;
+  font: inherit;
+  border: var(--edge);
+  border-radius: 12px;
+  padding: 8px;
+}
+#project .poster {
+  max-height: 40dvh;
+  width: 100%;
+}
+#project .poster img {
+  background: #e3e8fb;
+}
+#project:has(.prompt) .poster {
+  max-height: 30dvh;
+}
+#project .info p {
+  margin-bottom: 17px;
+}
+#project .prompt p {
+  margin-bottom: 10px;
+}
+#project .info {
+  padding: 20px 18px 16px;
+}
+#project {
+  overflow: hidden;
+}
+#detail {
+  max-height: calc(92dvh - 21px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 21px;
+  scrollbar-width: thin;
+}
+#feedback:not(:empty) {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+#project #close:focus:not(:focus-visible) {
+  outline: 0;
+}
+#more[hidden] {
+  display: none;
+}
 @media (max-width: 1160px) {
   .wrap {
     width: 93%;
@@ -761,11 +946,13 @@ dialog .poster img {
     font-size: 32px;
     letter-spacing: -1px;
   }
-  #random {
-    font-size: 13px;
+  .tools {
     position: absolute;
     right: 0;
     top: 0;
+  }
+  #random {
+    font-size: 13px;
     padding: 9px 14px;
     gap: 5px;
   }
@@ -934,5 +1121,201 @@ dialog .poster img {
   .save:hover,
   #close:hover {
     scale: 1;
+  }
+}
+
+@media (max-width: 1120px) {
+  .views button {
+    padding-inline: 10px;
+  }
+  .bar {
+    gap: 14px;
+  }
+  .git {
+    margin-left: 0;
+  }
+  .search {
+    width: 25vw;
+  }
+  .search kbd {
+    display: none;
+  }
+}
+@media (max-width: 940px) {
+  .views button i {
+    display: none;
+  }
+  .logo {
+    font-size: 22px;
+  }
+  .bar {
+    gap: 12px;
+  }
+  .search {
+    flex: 1;
+    min-width: 125px;
+  }
+  .filters {
+    margin-left: auto;
+  }
+}
+@media (max-width: 800px) {
+  .wrap {
+    width: 92%;
+  }
+  .bar {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 12px 15px;
+  }
+  .search {
+    grid-column: 1/4;
+    width: 100%;
+    order: 3;
+  }
+  .views {
+    grid-column: 1/4;
+    order: 4;
+    width: 100%;
+    margin: 0;
+  }
+  .views button {
+    flex: 1;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+  .views button i {
+    display: block;
+  }
+  .git {
+    padding: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 0;
+    gap: 0;
+    justify-content: center;
+  }
+  .logo img {
+    width: 35px;
+  }
+  .intro {
+    margin: 24px 0 18px;
+  }
+  .tools {
+    gap: 8px;
+  }
+  #share {
+    width: 38px;
+    height: 38px;
+  }
+  #share svg {
+    width: 17px;
+  }
+  .intro p {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .intro h1 {
+    font-size: clamp(25px, 4.5vw, 32px);
+  }
+  .controls {
+    gap: 11px;
+  }
+  #project .info {
+    padding: 16px 10px;
+  }
+}
+@media (max-width: 635px) {
+  .bar {
+    gap: 10px 14px;
+  }
+  .views button {
+    height: 32px;
+  }
+  #random {
+    width: 38px;
+    height: 38px;
+    justify-content: center;
+    padding: 0;
+  }
+  #random span {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  #random svg {
+    width: 19px;
+  }
+  .tools {
+    top: -3px;
+  }
+  .intro h1 {
+    max-width: calc(92vw - 90px);
+    line-height: 1.22;
+  }
+  :lang(en) .intro h1 {
+    font-size: clamp(20px, 5.88vw, 31px);
+  }
+  .intro p {
+    font-size: 12.5px;
+    margin-top: 12px;
+  }
+  .views button {
+    padding-inline: 6px;
+  }
+  #project .actions {
+    gap: 7px;
+  }
+  #project .actions > * {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .prompt {
+    padding: 13px;
+  }
+  .related {
+    gap: 9px;
+  }
+  #project .info h2 {
+    font-size: 23px;
+  }
+  #project .prompt p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 380px) {
+  .views button i {
+    display: none;
+  }
+  .views button {
+    font-size: 12px;
+  }
+  .tools {
+    gap: 5px;
+  }
+  #share,
+  #random {
+    width: 34px;
+    height: 34px;
+  }
+  .intro h1 {
+    max-width: calc(92vw - 75px);
+  }
+  :lang(en) .intro h1 {
+    font-size: 5.8vw;
+  }
+  #project .actions > * {
+    padding: 9px;
+    font-size: 12px;
+  }
+  #project .actions #copy-link i {
+    display: none;
+  }
+  #project .meta {
+    font-size: 13px;
   }
 }

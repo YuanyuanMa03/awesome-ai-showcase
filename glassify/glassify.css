@@ -45,3 +45,20 @@
 [data-glassify="lens"][data-glass-moving] [data-glass-highlight] {
   opacity: 0;
 }
+
+/* Retain a visible selection before hydration and when motion is reduced. */
+:where(
+  [data-glassify="lens"]
+    :is(
+      [role="radio"][aria-checked="true"],
+      [role="tab"][aria-selected="true"]
+    ):not(:has([data-glass-highlight]))
+) {
+  background: var(--glassify-selection, white);
+}
+[data-glassify][data-glass-ready][data-glass-tone="dark"] {
+  color: var(--glassify-foreground, #fff);
+}
+[data-glassify][data-glass-ready][data-glass-tone="light"] {
+  color: var(--glassify-foreground, #15182e);
+}

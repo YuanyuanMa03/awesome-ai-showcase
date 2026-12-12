@@ -13,10 +13,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: |
@@ -26,10 +26,12 @@ jobs:
           python scripts/sync.py
           python scripts/sync.py --check
           python -m unittest discover -s scripts
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: catalog
-          path: works.json
+          path: |
+            works.json
+            catalog/*.md
           retention-days: 1
   publish:
     needs: collect
@@ -38,15 +40,15 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with:
           name: catalog
       - name: Publish only a changed index
         run: |
-          git diff --quiet -- works.json && exit 0
+          git add -- works.json catalog/claude.md catalog/chatgpt.md catalog/grok.md catalog/gemini.md
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- works.json
           git commit -m "Refresh public gallery index"
           git push origin HEAD:main

@@ -4,48 +4,93 @@
     <meta charset="utf-8" />
     <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>灵感集 · AI 创意作品库</title>
+    <title>灵感集 · Awesome AI Showcase</title>
     <meta
       name="description"
-      content="发现 Claude、ChatGPT、Grok 和 Gemini 的创意作品，浏览游戏、影像、设计、音乐和工具，按平台与类型筛选，查看原始出处。"
+      content="Explore 500+ creations and templates from Claude, ChatGPT, Gemini and Grok. Browse source links, save favorites and copy original starter prompts. 发现四大 AI 平台的创作与模板。"
+    />
+    <meta name="theme-color" content="#eef1ff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Awesome AI Showcase · 灵感集" />
+    <meta
+      property="og:description"
+      content="Explore games, creative tools and demos across four AI platforms. Try a starter prompt or visit the original project."
+    />
+    <meta
+      property="og:image"
+      content="https://ai-creative-atlas.yym290552.workers.dev/social.png"
+    />
+    <meta
+      property="og:url"
+      content="https://ai-creative-atlas.yym290552.workers.dev/"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="canonical"
+      href="https://ai-creative-atlas.yym290552.workers.dev/"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://ai-creative-atlas.yym290552.workers.dev/?lang=en"
+    />
+    <link
+      rel="alternate"
+      hreflang="zh-CN"
+      href="https://ai-creative-atlas.yym290552.workers.dev/?lang=zh"
     />
     <link rel="icon" href="icons/mark.svg" />
     <link rel="stylesheet" href="glassify/glassify.css" />
     <link rel="stylesheet" href="style.css" />
-    <script defer src="glassify/glassify.js"></script>
+    <script defer src="language.js"></script>
     <script defer src="app.js"></script>
+    <script async src="glassify/glassify.js"></script>
   </head>
   <body>
     <img class="prism" src="icons/prism.svg" alt="" fetchpriority="high" />
     <header>
       <div class="wrap bar">
-        <a class="logo" href="./"><img src="icons/mark.svg" alt="" />灵感集</a>
+        <a class="logo" href="./"
+          ><img src="icons/mark.svg" alt="" /><span data-en="Showcase"
+            >灵感集</span
+          ></a
+        >
         <div
           class="views"
           role="radiogroup"
           aria-label="作品范围"
+          data-label="Collection"
           data-glassify="lens"
         >
           <button id="all" role="radio" aria-checked="true">
-            <i data-icon="compass"></i>发现作品</button
-          ><button id="saved" role="radio" aria-checked="false" tabindex="-1">
-            <i data-icon="save"></i>我的收藏
+            <i data-icon="compass"></i><span data-en="Explore">发现作品</span>
+          </button>
+          <button id="ideas" role="radio" aria-checked="false" tabindex="-1">
+            <i data-icon="spark"></i><span data-en="Prompts">带提示词</span>
+          </button>
+          <button id="saved" role="radio" aria-checked="false" tabindex="-1">
+            <i data-icon="save"></i><span data-en="Saved">我的收藏</span>
           </button>
         </div>
-        <label class="search" data-glassify="surface"
-          ><i data-icon="search"></i
-          ><input
+        <label class="search" data-glassify="surface">
+          <i data-icon="search"></i>
+          <input
             id="q"
             type="search"
             aria-label="搜索作品"
+            data-label="Search projects"
             placeholder="搜索作品、作者、关键词"
-          /><kbd>/</kbd></label
-        >
+            maxlength="150"
+          />
+          <kbd>/</kbd>
+        </label>
+        <a id="lang" lang="en" href="?lang=en">EN</a>
         <a
           class="git"
           aria-label="GitHub 开源仓库"
+          data-label="Open GitHub repository"
           data-glassify="button"
-          href="https://github.com/YuanyuanMa03/ai-creative-atlas"
+          href="https://github.com/YuanyuanMa03/awesome-ai-showcase"
           target="_blank"
           rel="noopener"
           ><img src="icons/github.svg" alt="" />GitHub</a
@@ -55,60 +100,114 @@
     <main class="wrap">
       <section class="intro">
         <div>
-          <h1>AI 创意作品库</h1>
-          <p id="summary" aria-live="polite">
+          <h1 data-en="Awesome AI Showcase">AI 创意作品库</h1>
+          <p
+            id="summary"
+            aria-live="polite"
+            data-en="Projects and templates from Claude, ChatGPT, Grok and Gemini."
+          >
             浏览四个平台的公开作品和创作模板。
           </p>
         </div>
-        <button id="random" data-glassify="tinted" disabled>
-          <i data-icon="shuffle"></i>随机探索
-        </button>
+        <div class="tools">
+          <button
+            id="share"
+            aria-label="复制当前筛选链接"
+            data-label="Copy this filtered view"
+            data-glassify="button"
+          >
+            <i data-icon="share"></i>
+          </button>
+          <button id="random" data-glassify="tinted" disabled>
+            <i data-icon="shuffle"></i
+            ><span data-en="Surprise me">随机探索</span>
+          </button>
+        </div>
       </section>
-      <section class="controls" aria-label="筛选">
+      <section class="controls" aria-label="筛选" data-label="Filters">
         <div
           id="tabs"
           role="radiogroup"
           aria-label="作品平台"
+          data-label="Platform"
           data-glassify="lens"
         ></div>
         <div class="filters">
           <label class="direct"
-            ><input type="checkbox" id="direct" role="switch" />仅看直达</label
+            ><input type="checkbox" id="direct" role="switch" /><span
+              data-en="Direct links"
+              >仅看直达</span
+            ></label
           >
-          <label class="select" data-glassify="surface"
-            ><i data-icon="filter"></i
-            ><select id="kind" aria-label="作品类型">
-              <option value="">全部类型</option></select
-            ><i data-icon="down"></i
-          ></label>
+          <label class="select" data-glassify="surface">
+            <i data-icon="filter"></i>
+            <select id="kind" aria-label="作品类型" data-label="Project type">
+              <option value="" data-en="All types">全部类型</option>
+            </select>
+            <i data-icon="down"></i>
+          </label>
         </div>
       </section>
-      <div id="status" role="status">正在载入作品…</div>
-      <section id="grid" data-glass-skip aria-label="作品列表"></section>
+      <div id="status" role="status" data-en="Loading projects…">
+        正在载入作品…
+      </div>
+      <noscript
+        ><a href="works.json"
+          >Browse the JSON catalog · 下载作品目录</a
+        ></noscript
+      >
+      <section
+        id="grid"
+        data-glass-skip
+        aria-label="作品列表"
+        data-label="Projects"
+      ></section>
       <div class="pager">
         <button id="more" data-glassify="button" hidden>
-          <span>加载更多</span>
+          <span data-en="Load more">加载更多</span>
         </button>
       </div>
       <footer>
-        <span>原作和预览图归各自权利人所有。</span>
+        <span
+          data-en="Independent index. Projects and previews belong to their creators."
+          >独立索引，原作和预览图归各自权利人所有。</span
+        >
         <a
-          href="https://github.com/YuanyuanMa03/glassify"
+          href="prompts.json"
+          download="showcase-prompts.json"
+          data-en="Prompts JSON ↓"
+          >下载提示词 ↓</a
+        >
+        <a
+          href="https://yuanyuanma03.github.io/glassify-skill/"
           target="_blank"
           rel="noopener"
           >Glassify ↗</a
-        ><a
-          href="https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new"
+        >
+        <a
+          id="submit"
+          href="https://github.com/YuanyuanMa03/awesome-ai-showcase/issues/new/choose"
           target="_blank"
           rel="noopener"
+          data-en="Suggest a project ↗"
           >推荐作品 ↗</a
         >
       </footer>
     </main>
-    <dialog data-glass-skip aria-labelledby="title">
-      <button id="close" aria-label="关闭"><i data-icon="close"></i></button>
+    <dialog id="project" data-glass-skip aria-labelledby="title">
+      <button id="close" aria-label="关闭" data-label="Close">
+        <i data-icon="close"></i>
+      </button>
       <div id="detail"></div>
+      <div id="feedback" role="status"></div>
     </dialog>
     <div id="notice" role="status"></div>
+    <dialog id="copybox" data-glass-skip>
+      <form method="dialog">
+        <button aria-label="关闭" data-label="Close">×</button
+        ><label for="manual" data-en="Copy this text">请手动复制</label
+        ><textarea id="manual" readonly></textarea>
+      </form>
+    </dialog>
   </body>
 </html>

@@ -1,5 +1,12 @@
 const $ = (s) => document.querySelector(s);
 const paths = {
+  spark: "M10 3Q10 12 2 12Q10 12 10 21Q10 12 18 12Q10 12 10 3ZM19 2v6M16 5h6",
+  share:
+    "M9 14l6-6M12 5l1-1a5 5 0 0 1 7 7l-3 3a5 5 0 0 1-7 0M12 19l-1 1a5 5 0 0 1-7-7l3-3a5 5 0 0 1 7 0",
+  copy: "M8 8h13v13H8ZM4 15H3V3h12v1",
+  next: "M5 12h14m-6-6 6 6-6 6",
+  prev: "M19 12H5m6-6-6 6 6 6",
+
   compass:
     "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 8l-2.2 5.8L8 16l2.2-5.8Z",
   search: "M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6",
@@ -44,17 +51,27 @@ const meta = (w) =>
   logo(w.platform) +
   w.platform +
   '</span><span class="dot"></span>' +
-  esc(w.category) +
+  esc(labelFor(w.category)) +
   '<span class="dot"></span>' +
-  esc(w.tags) +
+  esc(labelFor(w.tags)) +
   "</div>";
+let prompts = Object.create(null);
+const ideaFor = (w) => prompts[w.id];
+const titleFor = (w) => (!chinese && ideaFor(w)?.title) || w.title;
 let works = [],
   visible = [],
-  platform = "",
-  favorites = false,
+  platform = Object.hasOwn(brands, initial.get("platform"))
+    ? initial.get("platform")
+    : "",
+  view =
+    initial.get("prompts") === "1"
+      ? "ideas"
+      : initial.get("view") === "saved"
+        ? "saved"
+        : "all",
   marks = new Set(),
   timer;
-const modal = $("dialog"),
+const modal = $("#project"),
   query = $("#q"),
   kind = $("#kind"),
   storage = "creative-atlas:saved";
@@ -63,13 +80,58 @@ try {
 } catch {}
 function toast(message) {
   clearTimeout(timer);
-  $("#notice").textContent = message;
-  timer = setTimeout(() => ($("#notice").textContent = ""), 2000);
+  const host = modal.open ? $("#feedback") : $("#notice");
+  $("#feedback").textContent = $("#notice").textContent = "";
+  host.textContent = message;
+  timer = setTimeout(() => (host.textContent = ""), 1900);
 }
+async function copy(value, message) {
+  try {
+    await navigator.clipboard.writeText(value);
+    toast(message);
+  } catch {
+    $("#manual").value = value;
+    $("#copybox").showModal();
+    $("#manual").select();
+  }
+}
+function changeURL() {
+  const u = new URL(location.href);
+  u.search = "";
+  const params = u.searchParams;
+  if (initial.has("lang")) params.set("lang", t("zh", "en"));
+  if (view === "ideas") params.set("prompts", "1");
+  if (view === "saved") params.set("view", "saved");
+  if (platform) params.set("platform", platform);
+  if (kind.value) params.set("type", typeKey(kind.value));
+  if (direct.checked) params.set("direct", "1");
+  if (query.value.trim()) params.set("q", query.value.trim());
+  if (u.href !== location.href) history.replaceState(null, "", u);
+  // The language switch is on the gallery behind the dialog. A deep link
+  // must not reopen a project that the visitor has already dismissed.
+  u.hash = "";
+  u.searchParams.set("lang", t("en", "zh"));
+  $("#lang").href = u.href;
+  $(".logo").href = initial.has("lang") ? "?lang=" + t("zh", "en") : "./";
+}
+function share(id) {
+  const u = new URL(location.href);
+  if (id) {
+    u.search = "";
+    u.hash = id;
+  }
+  // A shared project never includes the sender's search history or saved items.
+  u.searchParams.set("lang", t("zh", "en"));
+  copy(u.href, t("链接已复制", "Link copied"));
+}
+$("#share").onclick = () => share();
+$("#share").title = $("#share").getAttribute("aria-label");
 const batchSize = 24;
 const direct = $("#direct");
 const more = $("#more");
 let shown = 0;
+query.value = (initial.get("q") || "").slice(0, 150);
+direct.checked = initial.get("direct") === "1";
 const palettes = [
   ["#f5d8bb", "#83303c"],
   ["#cee8fc", "#264599"],
@@ -85,7 +147,7 @@ function poster(w, full = false) {
   );
   const [bg, ink] = palettes[hash % palettes.length];
   const src = w.illustration ? "covers/" + w.id + ".webp" : w.cover;
-  const letters = w.title
+  const letters = titleFor(w)
     .split(/\s+/)
     .slice(0, 2)
     .map((s) => s[0])
@@ -96,14 +158,14 @@ function poster(w, full = false) {
       ? '<div class="bot" aria-hidden="true"><span></span></div>'
       : "<strong>" + esc(letters) + "</strong>";
   const fallback =
-    '<div class="type-art" style="--bg:' +
+    '<div class="type-art" aria-hidden="true" style="--bg:' +
     bg +
     ";--ink:" +
     ink +
     '">' +
     face +
     "<span>" +
-    esc(w.title) +
+    esc(titleFor(w)) +
     "</span></div>";
   const img = src
     ? "<img " +
@@ -116,7 +178,16 @@ function poster(w, full = false) {
     '<div class="poster">' +
     fallback +
     img +
-    (w.indirect ? '<span class="indirect">平台内查找</span>' : "") +
+    (w.indirect
+      ? '<span class="indirect">' +
+        t("平台内查找", "Find on platform") +
+        "</span>"
+      : !full && ideaFor(w)
+        ? '<span class="recipe">' +
+          icon("spark") +
+          t("提示词", "Prompt") +
+          "</span>"
+        : "") +
     "</div>"
   );
 }
@@ -136,15 +207,16 @@ function card(w) {
     '">' +
     poster(w) +
     '<div class="title"><h3>' +
-    esc(w.title) +
+    esc(titleFor(w)) +
     "</h3>" +
     icon("arrow") +
     "</div>" +
     meta(w) +
     '</a><button class="save" data-save="' +
     w.id +
-    '" aria-label="收藏 ' +
-    esc(w.title) +
+    '" aria-label="' +
+    t("收藏 ", "Save ") +
+    esc(titleFor(w)) +
     '" aria-pressed="' +
     marks.has(w.id) +
     '">' +
@@ -158,7 +230,7 @@ function appendBatch(count = batchSize) {
   shown += rows.length;
   more.hidden = shown >= visible.length;
   more.querySelector("span").textContent =
-    "加载更多 · " + shown + " / " + visible.length;
+    t("加载更多 · ", "Load more · ") + shown + " / " + visible.length;
 }
 more.onclick = () => appendBatch();
 function selectRadio(button, selected) {
@@ -187,11 +259,16 @@ document.querySelectorAll('[role="radiogroup"]').forEach((group) => {
 });
 function render(keepPage = false) {
   const limit = keepPage === true ? Math.max(batchSize, shown) : batchSize;
-  for (const item of document.querySelectorAll(".views button")) {
-    const selected = (item.id === "saved") === favorites;
-    selectRadio(item, selected);
-  }
-  $("h1").textContent = favorites ? "我的收藏" : "AI 创意作品库";
+  const favorites = view === "saved";
+  for (const item of document.querySelectorAll(".views button"))
+    selectRadio(item, item.id === view);
+  $("h1").textContent = favorites
+    ? t("我的收藏", "Saved projects")
+    : view === "ideas"
+      ? t("创作提示词", "Starter prompts")
+      : t("AI 创意作品库", "Awesome AI Showcase");
+  $("#share").hidden = favorites;
+  changeURL();
   const terms = query.value.trim().toLowerCase().split(/\s+/);
   const candidates = works.filter((w) => {
     const text = [
@@ -201,6 +278,12 @@ function render(keepPage = false) {
       w.category,
       w.tags,
       w.note,
+      ideaFor(w)?.title,
+      ideaFor(w)?.note,
+      ideaFor(w)?.zh,
+      ideaFor(w)?.en,
+      labels[w.category],
+      labels[w.tags],
       w.source,
       w.platform === "ChatGPT" ? "OpenAI" : "",
       w.url,
@@ -209,6 +292,7 @@ function render(keepPage = false) {
       .toLowerCase();
     return (
       (!favorites || marks.has(w.id)) &&
+      (view !== "ideas" || ideaFor(w)) &&
       (!direct.checked || !w.indirect) &&
       (!kind.value || kind.value === w.category) &&
       terms.every((t) => text.includes(t))
@@ -216,23 +300,34 @@ function render(keepPage = false) {
   });
   visible = candidates.filter((w) => !platform || w.platform === platform);
   const directCount = visible.filter((w) => !w.indirect).length;
-  const label = favorites
-    ? "收藏"
-    : platform || kind.value || query.value || direct.checked
-      ? "找到"
-      : "收录";
+  const total = visible.length;
+  const count = total + t(" 项作品", total === 1 ? " project" : " projects");
   $("#summary").textContent =
-    label +
-    " " +
-    visible.length +
-    " 项" +
-    (visible.length > directCount
-      ? " · " +
-        directCount +
-        " 项可直达，" +
-        (visible.length - directCount) +
-        " 项需在平台内查找"
-      : "");
+    view === "ideas"
+      ? total +
+        t(
+          " 份原创提示词，受精选作品启发。",
+          total === 1
+            ? " original prompt inspired by a featured project."
+            : " original prompts inspired by the featured projects.",
+        )
+      : count +
+        (total > directCount
+          ? " · " +
+            directCount +
+            t(
+              " 项可直达",
+              directCount === 1 ? " direct link" : " direct links",
+            ) +
+            " · " +
+            (total - directCount) +
+            t(
+              " 项需在平台内查找",
+              total - directCount === 1
+                ? " in a collection"
+                : " in collections",
+            )
+          : "");
   $("#random").disabled = !visible.length;
   document.querySelectorAll(".choice").forEach((b) => {
     const name = b.dataset.p;
@@ -246,28 +341,35 @@ function render(keepPage = false) {
   appendBatch(limit);
   $("#status").innerHTML = visible.length
     ? ""
-    : (favorites && !marks.size ? "还没有收藏作品" : "没有匹配的作品") +
-      "<button>查看全部作品</button>";
+    : (favorites && !marks.size
+        ? t("还没有收藏作品", "No saved projects yet.")
+        : t("没有匹配的作品", "No matches.")) +
+      "<button>" +
+      t("查看全部作品", "Browse all projects") +
+      "</button>";
 }
-function reset(saved) {
-  favorites = saved;
+function reset(next) {
+  view = next;
   direct.checked = false;
   query.value = kind.value = platform = "";
   render();
 }
+const saveLabel = (id) =>
+  marks.has(id) ? t("取消收藏", "Unsave") : t("加入收藏", "Save");
 function mark(id) {
   if (marks.has(id)) marks.delete(id);
   else marks.add(id);
   try {
     localStorage.setItem(storage, JSON.stringify([...marks]));
   } catch {
-    toast("浏览器存储不可用，仅本次有效");
+    toast(t("浏览器存储不可用，仅本次有效", "Saved for this session only"));
   }
   const b = document.querySelector('[data-save="' + id + '"]');
-  if (favorites) render(true);
-  else if (b) b.setAttribute("aria-pressed", marks.has(id));
-  if (modal.open)
-    $("#toggle").textContent = marks.has(id) ? "取消收藏" : "加入收藏";
+  if (view === "saved") {
+    render(true);
+    if (modal.open) detail();
+  } else if (b) b.setAttribute("aria-pressed", marks.has(id));
+  if (modal.open) $("#toggle").textContent = saveLabel(id);
 }
 function detail() {
   const w = works.find((item) => item.id === location.hash.slice(1));
@@ -283,54 +385,117 @@ function detail() {
     '" target="_blank" rel="noopener noreferrer">' +
     esc(name) +
     " ↗</a>";
+  const idea = ideaFor(w);
+  const prompt = idea && (chinese ? idea.zh : idea.en);
+  const credit = chinese ? w.credit : w.credit?.replace(/ 秒$/, "s");
+  const creditLine = [
+    credit,
+    sources(w.source),
+    w.illustration
+      ? t("原创示意插画", "Editorial illustration")
+      : w.cover
+        ? t("平台预览", "Platform preview")
+        : t("站内题图", "Title card"),
+  ]
+    .filter(Boolean)
+    .join(" · ");
+  const openLabel = w.indirect
+    ? t("打开所在分类", "Open collection")
+    : w.source.includes("源码")
+      ? t("查看源码", "Source code")
+      : w.platform === "Gemini"
+        ? t("打开应用", "Open app")
+        : t("打开原作", "Open original");
+  const index = visible.findIndex((item) => item.id === w.id);
+  const navigate = index !== -1 && visible.length > 1;
   $("#detail").innerHTML =
     poster(w, true) +
     '<div class="info">' +
     meta(w) +
     '<h2 id="title">' +
-    esc(w.title) +
+    esc(titleFor(w)) +
     "</h2><small>" +
-    esc(
-      [
-        w.credit,
-        w.source,
-        w.illustration ? "原创示意插画" : w.cover ? "平台预览" : "站内题图",
-      ]
-        .filter(Boolean)
-        .join(" · "),
-    ) +
-    "</small><p>" +
-    esc(
-      w.note ||
-        (w.platform === "Gemini"
-          ? "在 Google AI Studio 中打开应用预览，部分功能需要登录 Google 账号。"
-          : w.category === "机器人"
-            ? "在 Grok 的机器人详情页查看功能说明、作者和使用方式。"
-            : "进入原作页面，查看完整的作品介绍与演示。"),
-    ) +
-    '</p><div class="actions">' +
-    link(
-      w.url,
-      w.indirect
-        ? "打开所在分类"
-        : w.source.includes("源码")
-          ? "查看源码"
-          : w.platform === "Gemini"
-            ? "打开应用"
-            : "打开原作",
-      "primary",
-    ) +
-    (w.code ? link(w.code, "社区源码") : "") +
-    (w.reference
-      ? link(w.reference, w.id === "dj" ? "项目介绍" : "示例源码")
-      : "") +
-    (!w.indirect ? link(platforms[w.platform], "平台入口") : "") +
+    esc(creditLine) +
+    "</small>" +
+    "<p>" +
+    esc(describe(w, idea)) +
+    "</p>" +
+    '<div class="actions">' +
+    link(w.url, openLabel, "primary") +
     '<button id="toggle">' +
-    (marks.has(w.id) ? "取消收藏" : "加入收藏") +
-    "</button></div></div>";
+    saveLabel(w.id) +
+    "</button>" +
+    '<button id="copy-link">' +
+    icon("share") +
+    t("分享", "Share") +
+    "</button></div>" +
+    (prompt
+      ? '<section class="prompt"><div><h3>' +
+        icon("spark") +
+        t("创作提示词", "Starter prompt") +
+        '</h3><button id="copy-prompt">' +
+        icon("copy") +
+        t("复制", "Copy") +
+        "</button></div><p>" +
+        esc(prompt) +
+        "</p><small>" +
+        t(
+          "灵感集原创，灵感来自上方作品。",
+          "Written by Showcase for a new project inspired by this work.",
+        ) +
+        "</small></section>"
+      : "") +
+    '<div class="related">' +
+    (w.code ? link(w.code, t("社区源码", "Community code")) : "") +
+    (w.reference
+      ? link(
+          w.reference,
+          w.id === "dj"
+            ? t("项目介绍", "Project notes")
+            : t("示例源码", "Example code"),
+        )
+      : "") +
+    (!w.indirect
+      ? link(platforms[w.platform], t("平台入口", "Platform"))
+      : "") +
+    (navigate
+      ? '<div class="stepper"><button id="prev" aria-label="' +
+        t("上一项", "Previous") +
+        '">' +
+        icon("prev") +
+        "</button><span>" +
+        (index + 1) +
+        " / " +
+        visible.length +
+        '</span><button id="next" aria-label="' +
+        t("下一项", "Next") +
+        '">' +
+        icon("next") +
+        "</button></div>"
+      : "") +
+    "</div></div>";
   $("#toggle").onclick = () => mark(w.id);
-  modal.showModal();
-  modal.scrollTop = 0;
+  $("#copy-link").onclick = () => share(w.id);
+  if (prompt)
+    $("#copy-prompt").onclick = () =>
+      copy(prompt, t("提示词已复制", "Prompt copied"));
+  if (navigate) {
+    for (const [id, step] of [
+      ["#prev", -1],
+      ["#next", 1],
+    ]) {
+      $(id).onclick = () => {
+        const next = visible[(index + step + visible.length) % visible.length];
+        if (!next) return;
+        history.replaceState(null, "", "#" + next.id);
+        detail();
+        $(id)?.focus({ preventScroll: true });
+      };
+    }
+  }
+  $("#feedback").textContent = "";
+  if (!modal.open) modal.showModal();
+  $("#detail").scrollTop = 0;
 }
 function closeDetail() {
   modal.close();
@@ -346,6 +511,12 @@ modal.onclick = (e) => {
 };
 window.onhashchange = detail;
 window.onkeydown = (e) => {
+  if ($("#copybox").open || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (modal.open && ["ArrowLeft", "ArrowRight"].includes(e.key)) {
+    e.preventDefault();
+    $(e.key === "ArrowLeft" ? "#prev" : "#next")?.click();
+    return;
+  }
   if (
     e.key === "/" &&
     !modal.open &&
@@ -357,8 +528,11 @@ window.onkeydown = (e) => {
     query.focus();
   }
 };
-$("#all").onclick = $("#status").onclick = () => reset(false);
-$("#saved").onclick = () => reset(true);
+for (const button of document.querySelectorAll(".views button"))
+  button.onclick = () => reset(button.id);
+$("#status").onclick = (e) => {
+  if (e.target.closest("button")) reset("all");
+};
 $("#tabs").onclick = (e) => {
   const b = e.target.closest("button");
   if (b) {
@@ -403,7 +577,13 @@ async function catalog(url) {
   return data;
 }
 function install(data) {
-  works = data;
+  const first = !works.length;
+  const featured = ["wild", "dj", "rain", "quarterly", "vesper", "kat"];
+  const byId = new Map(data.map((w) => [w.id, w]));
+  works = [
+    ...featured.map((id) => byId.get(id)).filter(Boolean),
+    ...data.filter((w) => !featured.includes(w.id)),
+  ];
   if (!$("#tabs button"))
     $("#tabs").insertAdjacentHTML(
       "beforeend",
@@ -413,7 +593,7 @@ function install(data) {
             '<button class="choice" role="radio" data-p="' +
             p +
             '">' +
-            (p ? logo(p) + p : icon("grid") + "全部") +
+            (p ? logo(p) + p : icon("grid") + t("全部", "All")) +
             '<span class="count"></span></button>',
         )
         .join(""),
@@ -421,8 +601,12 @@ function install(data) {
   const previous = kind.value;
   kind.length = 1;
   for (const c of new Set(works.map((w) => w.category)))
-    kind.add(new Option(c, c));
-  kind.value = previous;
+    kind.add(new Option(labelFor(c), c));
+  kind.value = first
+    ? [...kind.options].find((o) => typeKey(o.value) === initial.get("type"))
+        ?.value || ""
+    : previous;
+  if (kind.selectedIndex < 0) kind.selectedIndex = 0;
   render(true);
   detail();
 }
@@ -434,10 +618,28 @@ async function start() {
   ].includes(location.hostname);
   const latest = production
     ? catalog(
-        "https://raw.githubusercontent.com/YuanyuanMa03/ai-creative-atlas/main/works.json",
+        "https://raw.githubusercontent.com/YuanyuanMa03/awesome-ai-showcase/main/works.json",
       ).catch(() => null)
     : null;
-  const local = await catalog("works.json").catch(() => null);
+  const [local, ideas] = await Promise.all([
+    catalog("works.json").catch(() => null),
+    fetch("prompts.json", { signal: AbortSignal.timeout(8000) })
+      .then((r) => r.json())
+      .catch(() => null),
+  ]);
+  if (ideas)
+    for (const [id, idea] of Object.entries(ideas)) {
+      if (
+        typeof idea?.en === "string" &&
+        typeof idea.zh === "string" &&
+        typeof idea.note === "string"
+      )
+        prompts[id] = idea;
+    }
+  if (!Object.keys(prompts).length) {
+    $("#ideas").hidden = true;
+    if (view === "ideas") view = "all";
+  }
   if (local) install(local);
   const updated = await latest;
   if (
@@ -451,5 +653,8 @@ async function start() {
 }
 start().catch((err) => {
   console.error(err);
-  $("#status").textContent = "作品库加载失败，请刷新重试。";
+  $("#status").textContent = t(
+    "作品库加载失败，请刷新重试。",
+    "Unable to load projects. Please refresh the page.",
+  );
 });

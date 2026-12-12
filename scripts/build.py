@@ -14,6 +14,9 @@ with TemporaryDirectory(dir=root) as folder:
         "app.js",
         "style.css",
         "works.json",
+        "prompts.json",
+        "language.js",
+        "social.png",
         "LICENSE",
         "ICON-LICENSE",
     ):

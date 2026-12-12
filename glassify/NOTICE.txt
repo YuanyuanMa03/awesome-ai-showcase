@@ -1,4 +1,4 @@
-Glassify • https://github.com/YuanyuanMa03/glassify
+Glassify • https://github.com/YuanyuanMa03/glassify-skill
 MIT License
 
 Copyright (c) 2026 YuanyuanMa03

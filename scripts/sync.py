@@ -11,6 +11,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from gallery_sources import claude, gemini
+from markdown_catalog import write_lists
 from public_sources import grok, openai
 
 BASE = Path(__file__).resolve().parents[1]
@@ -170,10 +171,15 @@ def main():
         type=Path,
         help="Replay downloaded pages or an exported public.json directory",
     )
-    parser.add_argument("--check", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--check", action="store_true")
+    mode.add_argument(
+        "--render", action="store_true", help="Rebuild GitHub lists offline"
+    )
     args = parser.parse_args()
     previous = load(CATALOG)
-    if args.check:
+    prompts = load(BASE / "prompts.json")
+    if args.check or args.render:
         assert_valid(previous)
         for item in previous:
             if (
@@ -181,6 +187,7 @@ def main():
                 and not (BASE / "covers" / (item["id"] + ".webp")).is_file()
             ):
                 raise ValueError(item["id"])
+        write_lists(BASE, FEEDS, previous, prompts, check=args.check)
         print(len(previous), Counter(x["platform"] for x in previous))
         return
     fresh = {}
@@ -210,6 +217,7 @@ def main():
     if not fresh:
         raise SystemExit("No successful imports")
     result = merge(previous, fresh)
+    write_lists(BASE, FEEDS, result, prompts)
     temp = CATALOG.with_suffix(".tmp")
     temp.write_text(
         json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
