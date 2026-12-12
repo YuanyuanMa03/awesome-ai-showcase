@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+    />
+    <title>公开画廊链接导入 · 灵感集</title>
+    <style>
+      body {
+        max-width: 680px;
+        padding: 30px 20px;
+        margin: auto;
+        font: 16px/1.7 system-ui;
+        color: #272330;
+      }
+      h1 {
+        font-size: 26px;
+      }
+      a {
+        color: #5537cc;
+      }
+      textarea {
+        box-sizing: border-box;
+        padding: 16px;
+        width: 100%;
+        height: 100px;
+        background: #f5f2ff;
+        border: 1px solid #b6a3fb;
+        border-radius: 10px;
+        font: inherit;
+      }
+      button {
+        padding: 8px 14px;
+        border: 0;
+        border-radius: 8px;
+        font: inherit;
+      }
+      #export {
+        background: #5537cc;
+        color: white;
+      }
+      button:disabled {
+        opacity: 0.45;
+      }
+      pre {
+        font-size: 12px;
+        overflow: auto;
+        max-height: 40vh;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>公开画廊链接导入</h1>
+    <p>
+      在
+      <a
+        href="https://aistudio.google.com/apps?source=showcase"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Google AI Studio 画廊</a
+      >选择 All apps，或打开
+      <a
+        href="https://claude.ai/explore"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Claude Explore</a
+      >。等作品加载完成，再全选并复制页面。只复制公开作品区域，请勿复制个人应用。
+    </p>
+    <textarea
+      placeholder="在这里粘贴网页选区，支持多次粘贴去重"
+      aria-label="粘贴公开画廊选区"
+    ></textarea>
+    <p id="stats" role="status">
+      只在本页处理富文本中的官方作品链接，不上传剪贴板内容。
+    </p>
+    <button id="export" disabled>保存 public.json</button>
+    <button id="reset">清空</button>
+    <pre></pre>
+    <script>
+      const records = new Map();
+      const save = document.querySelector("#export");
+      const report = document.querySelector("#stats");
+      const preview = document.querySelector("pre");
+      function update(added) {
+        const google = [...records.keys()].filter((url) =>
+          url.startsWith("https://aistudio.google.com/"),
+        ).length;
+        report.textContent =
+          "本次新增 " +
+          added +
+          " 项，合计 Gemini " +
+          google +
+          " 项，Claude " +
+          (records.size - google) +
+          " 项。请核对标题再保存。";
+        save.disabled = !records.size;
+        preview.textContent = records.size
+          ? JSON.stringify(Object.fromEntries(records), null, 2)
+          : "";
+      }
+      document.querySelector("textarea").addEventListener("paste", (event) => {
+        event.preventDefault();
+        const before = records.size;
+        const template = document.createElement("template");
+        // Parse only inert HTML. Clipboard nodes never enter the live document.
+        template.innerHTML = event.clipboardData.getData("text/html");
+        for (const a of template.content.querySelectorAll("a[href]")) {
+          const url = a.getAttribute("href").split(/[?#]/)[0];
+          const google =
+            /^https:\/\/aistudio\.google\.com\/apps\/bundled\/[a-zA-Z0-9_-]+$/.test(
+              url,
+            );
+          if (
+            !google &&
+            !/^https:\/\/claude\.ai\/artifact\/[a-zA-Z0-9_-]+$/.test(url)
+          )
+            continue;
+          const title = (
+            google
+              ? a.textContent.split(/remix/i)[0]
+              : a.getAttribute("aria-label") ||
+                a.querySelector("h2,h3")?.textContent ||
+                ""
+          )
+            .replace(/^Open: /, "")
+            .replace(/\s+/g, " ")
+            .trim()
+            .slice(0, 160);
+          if (!title || title === "Open") continue;
+          const image =
+            a.querySelector("img[src]") ||
+            a.parentElement?.querySelector("img[src]");
+          let src = (image?.getAttribute("src") || "").split(/[?#]/)[0];
+          const allowed = google
+            ? /^https:\/\/www\.gstatic\.com\/aistudio(?:-static)?\/[a-zA-Z0-9_.\/-]+\.(jpg|jpeg|png|webp)$/
+            : /^https:\/\/[0-9a-f-]{36}\.frame\.claudeusercontent\.com\/_f\/[a-zA-Z0-9_-]+\/_thumb\.img$/;
+          if (!allowed.test(src) || src.includes("..")) src = "";
+          records.set(url, [title, src || records.get(url)?.[1] || ""]);
+        }
+        update(records.size - before);
+        if (!records.size)
+          report.textContent =
+            "未找到带标题的公开应用链接。请在网页中全选复制，保留富文本格式。";
+      });
+      document.querySelector("#reset").onclick = () => {
+        records.clear();
+        update(0);
+      };
+      save.onclick = () => {
+        const url = URL.createObjectURL(
+          new Blob([preview.textContent], { type: "application/json" }),
+        );
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "public.json";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      };
+    </script>
+  </body>
+</html>

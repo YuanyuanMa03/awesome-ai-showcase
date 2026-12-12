@@ -1,36 +1,74 @@
 # 灵感集 · AI Creative Atlas
 
-[在线浏览](https://yuanyuanma03.github.io/ai-creative-atlas/) · [推荐作品](https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new)
+[Cloudflare 主站](https://ai-creative-atlas.yym290552.workers.dev/) · [GitHub Pages 镜像](https://yuanyuanma03.github.io/ai-creative-atlas/) · [采集记录](https://github.com/YuanyuanMa03/ai-creative-atlas/actions/workflows/sync.yml) · [推荐与纠错](https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new)
 
-一个独立维护的中文 AI 创意作品索引。每件作品附有原创导览插画、入选理由和出处。首批 16 件涵盖游戏、影像、音乐、设计和工具。点击卡片阅读点评，打开原站体验，或复制地址栏中的详情链接分享。
+一个开源的中文 AI 创作画廊。按平台、类型和关键词发现作品，勾选「仅看直达」可排除只有官网分类入口的条目。点卡片阅读来源和说明，再打开原作。按 / 搜索，Esc 关闭详情。收藏保存在当前站点的浏览器 localStorage，两个域名之间不共享。
 
-## 收录范围
+## 数据范围
 
-|平台入口|首批来源|
-|---|---|
-|[Claude](https://claude.ai/explore)|Anthropic 官方 Artifacts 产品演示|
-|[ChatGPT / OpenAI](https://developers.openai.com/showcase)|OpenAI 开发者 Showcase 短片，分类沿用平台名称，不推断作品由特定模型独立完成|
-|[Grok](https://grok.com/explore)|创作者公开的 grok.me 互动游戏，保留作者署名|
-|[Gemini](https://aistudio.google.com/apps)|Google Gemini 示例仓库、Magenta 项目介绍及单独标记的社区实现|
+下表是 2026-12-12 的首次扩展快照。按作品标识去重后共有 **511 项**，其中 **444 项有独立地址**。独立地址也可能需要原平台登录。数量是当前累计收录量，不代表平台总量。
 
-本项目人工选录，不自动同步平台榜单。外部作品可能需要登录、API 密钥或特定地区的访问权限。收藏仅保存在浏览器 localStorage，本站不收集浏览记录。
+|平台|本次采集|另保留的早期选录|合计|独立地址|
+|---|---:|---:|---:|---:|
+|[Claude Explore](https://claude.ai/explore)|28|4|32|24|
+|[OpenAI Showcase](https://developers.openai.com/showcase)|113|0|113|113|
+|[Grok Explore](https://grok.com/explore)|153|4|157|98|
+|[Google AI Studio Gallery](https://aistudio.google.com/apps?source=showcase)|208|1|209|209|
 
-## 本地运行
+- Claude 通过公开渲染页面取得 20 个 Artifact 链接，另有 8 个只出现在轮播和示例区的标题。后续分类可能要求验证。另收录 4 个 Anthropic 官方演示。
+- OpenAI 合并 5 个分区的 102 张卡片以及站点地图中的另外 11 个项目。平台栏沿用 ChatGPT 名称，不推断作品只由某个模型制作。
+- Grok 合并首页、8 个标签页和 Bot Marketplace 分类。94 个机器人有详情页，50 个模板和 9 个连接器只有分类入口。早期 4 个游戏保留创作者原站链接。未扩展到无关的独立插件市场。
+- Gemini 从 Gallery 的 All apps 区导入 208 个唯一 bundled 应用，仅处理 Google 公开模板。另保留一个官方示例源码。Gallery 可能需要登录，云端匿名采集遇限制会保留现有数据。
 
-无需构建或安装前端依赖。使用 HTTP 服务读取 JSON 数据。
+外部缩略图直接引用平台地址，不下载或转发完整游戏、应用及视频。早期选录使用站内原创导览插画。无图或请求失败时显示标题题图。浏览器会向图片来源和 GitHub 请求公开资源。标签包含基于标题的自动归类，可能有误。
+
+## 本地预览和采集
+
+使用 Python 3.12，网站无需前端依赖。新建环境后在项目根目录执行以下命令。
 
 ```sh
-git clone https://github.com/YuanyuanMa03/ai-creative-atlas.git
-cd ai-creative-atlas
-python3 -m http.server 8000 --bind 127.0.0.1
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r scripts/requirements.txt
+python -m playwright install chromium
+python scripts/sync.py --check
+python -m unittest discover -s scripts
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-打开 http://127.0.0.1:8000/ 。按 / 搜索，Esc 关闭详情。GitHub Pages 使用 main 分支根目录。
+浏览 http://127.0.0.1:8000/ 。单独运行网站只需最后一行。
 
-## 贡献
+```sh
+# 全部公开源或指定来源
+python scripts/sync.py
+python scripts/sync.py --only ChatGPT Grok
+```
 
-通过 Issue 推荐作品，请附标题、作者、可核对的公开链接和一处值得学习的细节。提交 PR 时，在 works.json 增加一条记录，沿用既有字段。id 必须唯一，用小写英文开头，只含小写字母、数字和短横线。提供对应的 covers/作品id.webp，比例 8:5，建议 960×600。仅提交原创或已获许可的导览插画。确认手机和桌面可读、原链接有效，且来源类型准确。
+[采集工作流](.github/workflows/sync.yml) 每天 UTC 03:17 尝试更新，也可在 Actions 手动触发。采集过程只读，独立发布任务只提交发生变化的 works.json。前端先展示随站数据，再从 GitHub main 核对更新，网络不通时继续使用随站快照。其他域名的自建站只读本地数据。
+
+每个平台独立导入，遇验证、登录、空页或异常时跳过该源。历史记录不会因榜单轮换自动删除。所有来源失败则任务报错。移除已失效条目需人工复核。seen 表示第一次收录日期。原 16 项的短 ID、收藏和点评由 scripts/editorial.json 保留。
+
+### 受登录限制的公开画廊
+
+本机打开 [公开链接导入工具](scripts/import-gallery.html)（下载后本地打开）。在 Google AI Studio Gallery 选择 All apps，或在 Claude Explore 等公开卡片加载完毕，复制公开作品区并粘贴到工具。只处理白名单链接，模板页面不发网络请求。核对结果后把 public.json 存放在仓库外的目录，再执行对应命令。
+
+```sh
+python scripts/sync.py --only Gemini --cache /path/to/export-folder
+python scripts/sync.py --only Claude --cache /path/to/export-folder
+```
+
+不要上传浏览器凭证、个人应用、原始 HTML 或会话数据。
+
+## 部署
+
+GitHub Pages 使用 main 分支根目录。Cloudflare 使用纯静态资源，不需要数据库、付费 API 或云端浏览器。以下命令使用 cf 1.1.0，默认按仓库目录命名。首次部署前用 cf auth whoami 核对账号。
+
+```sh
+python scripts/build.py
+cf deploy ./dist --dry-run
+cf deploy ./dist
+```
 
 ## 许可
 
-本站代码、原创导览插画与原创点评采用 [MIT](LICENSE)。作品、第三方代码、品牌和商标权利归各自权利人，本站许可不涵盖外链内容。平台图标来自 [Lobe Icons](https://github.com/lobehub/lobe-icons)，适用 [MIT](ICON-LICENSE)。GitHub 图标来自 [Simple Icons](https://github.com/simple-icons/simple-icons)，适用 CC0 1.0。本站与上述平台无隶属关系。如需更正署名或移除链接，请提交 Issue。
+本站代码、原创导览插画与原创点评采用 [MIT](LICENSE)。外链作品、作者署名、外部图片、品牌和商标归原权利人，不在本站许可范围。平台图标来自 [Lobe Icons](https://github.com/lobehub/lobe-icons)，适用 [MIT](ICON-LICENSE)。GitHub 图标来自 [Simple Icons](https://github.com/simple-icons/simple-icons)，适用 CC0 1.0。本站与各平台无隶属关系。

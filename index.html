@@ -2,11 +2,12 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
+    <meta name="referrer" content="no-referrer" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>灵感集 · AI 创意作品库</title>
     <meta
       name="description"
-      content="发现 Claude、ChatGPT、Grok 和 Gemini 的创意作品，浏览游戏、影像、设计、音乐和工具，阅读入选理由，直达原作。"
+      content="发现 Claude、ChatGPT、Grok 和 Gemini 的创意作品，浏览游戏、影像、设计、音乐和工具，按平台与类型筛选，查看原始出处。"
     />
     <link rel="icon" href="icons/mark.svg" />
     <link rel="stylesheet" href="style.css" />
@@ -42,7 +43,7 @@
       <section class="intro">
         <div>
           <h1>AI 创意作品库</h1>
-          <p id="summary">从四大 AI 平台精选值得拆解的创意作品。</p>
+          <p id="summary">浏览四个平台的公开作品和创作模板。</p>
         </div>
         <button id="random" disabled>
           <i data-icon="shuffle"></i>随机探索
@@ -50,17 +51,23 @@
       </section>
       <section class="controls" aria-label="筛选">
         <div id="tabs"></div>
-        <label class="select"
-          ><i data-icon="filter"></i
-          ><select id="kind" aria-label="作品类型">
-            <option value="">全部类型</option></select
-          ><i data-icon="down"></i
-        ></label>
+        <div class="filters">
+          <label class="direct"
+            ><input type="checkbox" id="direct" />仅看直达</label
+          >
+          <label class="select"
+            ><i data-icon="filter"></i
+            ><select id="kind" aria-label="作品类型">
+              <option value="">全部类型</option></select
+            ><i data-icon="down"></i
+          ></label>
+        </div>
       </section>
       <div id="status" role="status">正在载入作品…</div>
       <section id="grid" aria-label="作品列表"></section>
+      <div class="pager"><button id="more" hidden>加载更多</button></div>
       <footer>
-        灵感集 · 独立策展，封面为原创示意插画，作品权利归原作者。<a
+        灵感集 · 独立索引，原作和平台预览图归各自权利人。<a
           href="https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new"
           target="_blank"
           rel="noopener"

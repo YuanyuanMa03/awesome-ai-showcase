@@ -1,0 +1,52 @@
+name: Refresh public gallery
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gallery-sync
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -r scripts/requirements.txt
+          python -m playwright install --with-deps chromium
+      - run: |
+          python scripts/sync.py
+          python scripts/sync.py --check
+          python -m unittest discover -s scripts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog
+          path: works.json
+          retention-days: 1
+  publish:
+    needs: collect
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog
+      - name: Publish only a changed index
+        run: |
+          git diff --quiet -- works.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- works.json
+          git commit -m "Refresh public gallery index"
+          git push origin HEAD:main
