@@ -1,6 +1,6 @@
 # Gemini
 
-[All platforms · 全部平台](../README.md)  /  [View 209 in the gallery · 画廊](https://ai-creative-atlas.yym290552.workers.dev/?platform=Gemini)
+[All platforms · 全部平台](../README.md)  /  [View 209 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=Gemini)
 
 [Apps 76](#apps) · [Code samples 14](#code-samples) · [Design 33](#design) · [Film 6](#film) · [Games 25](#games) · [Music 17](#music) · [Tools 26](#tools) · [Websites 12](#websites)
 
@@ -188,7 +188,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 - [Lyria Studio](https://aistudio.google.com/apps/bundled/lyria-studio)
 - [Native Audio Function Call Sandbox](https://aistudio.google.com/apps/bundled/native_audio_function_call_sandbox)
 - [PromptDJ](https://aistudio.google.com/apps/bundled/promptdj)
-- [PromptDJ MIDI](https://aistudio.google.com/apps/bundled/promptdj-midi) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#dj)
+- [PromptDJ MIDI](https://aistudio.google.com/apps/bundled/promptdj-midi) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#dj)
 - [Retro Arcade Audio Generator](https://aistudio.google.com/apps/bundled/byte-beats)
 - [Score your video with Lyria](https://aistudio.google.com/apps/bundled/score_your_video_with_lyria)
 - [Side by Side Live Transcription](https://aistudio.google.com/apps/bundled/gemini-3-5-transcribe-live)
@@ -214,7 +214,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 - [Interactive Annual Report](https://aistudio.google.com/apps/bundled/interactive-annual-report)
 - [Interactive Data Dashboard](https://aistudio.google.com/apps/bundled/interactive-data-dashboard)
 - [Interactive Spatial Concept Canvas](https://aistudio.google.com/apps/bundled/gridscape)
-- [Map Explorer](https://aistudio.google.com/apps/bundled/maps_explorer) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#map)
+- [Map Explorer](https://aistudio.google.com/apps/bundled/maps_explorer) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#map)
 - [Maps Styling](https://aistudio.google.com/apps/bundled/maps_styling)
 - [Maps Travel Planner](https://aistudio.google.com/apps/bundled/maps-travel-planner)
 - [MCP Maps 3D](https://aistudio.google.com/apps/bundled/mcp_maps_3d)
@@ -222,8 +222,8 @@ A **Collection** link opens the platform section. Search for the title there. So
 - [Pet Grooming Route Optimizer](https://aistudio.google.com/apps/bundled/pet-grooming-route-optimizer)
 - [Research Visualization](https://aistudio.google.com/apps/bundled/research_visualization)
 - [Robotics Spatial Understanding](https://aistudio.google.com/apps/bundled/robotics-spatial-understanding)
-- [Spatial Understanding](https://github.com/google-gemini/starter-applets/tree/82a598ad721c5c5cff4b78d743de7062fde2f86a/spatial) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#spatial)
-- [Video Analyzer](https://aistudio.google.com/apps/bundled/video_analyzer) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#video)
+- [Spatial Understanding](https://github.com/google-gemini/starter-applets/tree/82a598ad721c5c5cff4b78d743de7062fde2f86a/spatial) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#spatial)
+- [Video Analyzer](https://aistudio.google.com/apps/bundled/video_analyzer) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#video)
 - [Weather Dashboard Agent](https://aistudio.google.com/apps/bundled/weather_dashboard_agent)
 
 ## Websites

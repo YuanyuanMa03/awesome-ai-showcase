@@ -1,6 +1,6 @@
 # Grok
 
-[All platforms · 全部平台](../README.md)  /  [View 157 in the gallery · 画廊](https://ai-creative-atlas.yym290552.workers.dev/?platform=Grok)
+[All platforms · 全部平台](../README.md)  /  [View 157 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=Grok)
 
 [Bots 94](#bots) · [Games 4](#games) · [Plugins 9](#plugins) · [Templates 50](#templates)
 
@@ -107,10 +107,10 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 ## Games
 
-- [Roadster](https://flyin-car.grok.me) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#roadster)
-- [Skee Flash](https://skee-flash.grok.me) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#skee)
-- [Where’s Kat](https://findkat.grok.me) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#kat)
-- [Wild Call](https://slate-shale-lion-flame.grok.me) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#wild)
+- [Roadster](https://flyin-car.grok.me) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#roadster)
+- [Skee Flash](https://skee-flash.grok.me) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#skee)
+- [Where’s Kat](https://findkat.grok.me) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#kat)
+- [Wild Call](https://slate-shale-lion-flame.grok.me) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#wild)
 
 ## Plugins
 

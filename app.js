@@ -114,13 +114,19 @@ function changeURL() {
   $("#lang").href = u.href;
   $(".logo").href = initial.has("lang") ? "?lang=" + t("zh", "en") : "./";
 }
+// Keep forks independent. Official mirrors share the same public URL and index.
+const officialGallery = [
+  "showcase.mayuanyuan.top",
+  "yuanyuanma03.github.io",
+  "ai-creative-atlas.yym290552.workers.dev",
+].includes(location.hostname);
 function share(id) {
-  const u = new URL(location.href);
-  if (id) {
-    u.search = "";
-    u.hash = id;
-  }
+  const u = new URL(
+    officialGallery ? $('link[rel="canonical"]').href : location.href,
+  );
   // A shared project never includes the sender's search history or saved items.
+  u.search = id ? "" : location.search;
+  u.hash = id || "";
   u.searchParams.set("lang", t("zh", "en"));
   copy(u.href, t("链接已复制", "Link copied"));
 }
@@ -611,12 +617,7 @@ function install(data) {
   detail();
 }
 async function start() {
-  // Self-hosted copies use their own local index. The two public mirrors also follow the repository feed.
-  const production = [
-    "yuanyuanma03.github.io",
-    "ai-creative-atlas.yym290552.workers.dev",
-  ].includes(location.hostname);
-  const latest = production
+  const latest = officialGallery
     ? catalog(
         "https://raw.githubusercontent.com/YuanyuanMa03/awesome-ai-showcase/main/works.json",
       ).catch(() => null)

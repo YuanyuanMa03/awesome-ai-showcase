@@ -1,6 +1,6 @@
 # Claude
 
-[All platforms · 全部平台](../README.md)  /  [View 32 in the gallery · 画廊](https://ai-creative-atlas.yym290552.workers.dev/?platform=Claude)
+[All platforms · 全部平台](../README.md)  /  [View 32 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=Claude)
 
 [Apps 16](#apps) · [Design 11](#design) · [Games 1](#games) · [Tools 4](#tools)
 
@@ -29,7 +29,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 ## Design
 
-- [30 秒季度简报](https://assets.claude.ai/brand/artifacts/product/artifacts/motion/quarterly-explainer.html) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#quarterly)
+- [30 秒季度简报](https://assets.claude.ai/brand/artifacts/product/artifacts/motion/quarterly-explainer.html) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#quarterly)
 - [Event Horizon](https://claude.ai/artifact/YLk8PESrskZLHiAiyqUZHN)
 - [Ink](https://claude.ai/artifact/WEmmb18oUbyCSkYyB1JMiB)
 - [Kerr Black Hole](https://claude.ai/artifact/TB7hdJp5NKHBG3hfWLGetB)
@@ -39,7 +39,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 - [Signable E-Card](https://claude.ai/artifact/LtfjLCCNdyZCXapJaUf131)
 - [Sticker Pack](https://claude.ai/artifact/1xVGyvoE7LC9N3m1VGaUF4)
 - [Vignette - Professional photo editor](https://claude.ai/explore#:~:text=Vignette%20-%20Professional%20photo%20editor) · **Collection / 分类**
-- [发布工作坊白板](https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/de80ad38bac4.html) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#launch)
+- [发布工作坊白板](https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/de80ad38bac4.html) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#launch)
 
 ## Games
 
@@ -49,7 +49,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 - [Deep Time - geological simulator](https://claude.ai/artifact/SpmmXzh6hLTm9xt6kUgeeh)
 - [Sheet City](https://claude.ai/artifact/VZ6Un8f7RzJArq7wqMrE72)
-- [带计算器的入职手册](https://assets.claude.ai/brand/artifacts/product/artifacts/docs/hr-onboarding.html) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#onboarding)
-- [年度预算模型](https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/bf0da32651a7.html) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#budget)
+- [带计算器的入职手册](https://assets.claude.ai/brand/artifacts/product/artifacts/docs/hr-onboarding.html) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#onboarding)
+- [年度预算模型](https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/bf0da32651a7.html) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#budget)
 
 [Sources and updates · 来源与更新](../docs/catalog.md)

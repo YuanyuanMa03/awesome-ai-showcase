@@ -20,7 +20,7 @@ The 12 December 2026 release snapshot contains **511 distinct entries**, includi
 
 [works.json](../works.json) contains public entries with stable `id` values. `seen` records the first import. `indirect: true` marks a collection link. [prompts.json](../prompts.json) maps each featured ID to `en` and `zh` prompts and an English editorial `note`. The original Chinese commentary and identifiers live in [editorial.json](../scripts/editorial.json). Some categories come from title matching. Corrections are welcome.
 
-The gallery loads the bundled index first. Our two public sites also check the main branch on GitHub for a newer snapshot. A self-hosted copy on another domain reads its local files. The browser requests external thumbnails from their source. A missing image falls back to a title card. We distribute links, metadata and original editorial artwork, without bundling third-party games, videos or apps.
+The gallery loads the bundled index first. The [main site](https://showcase.mayuanyuan.top/) and its mirrors also check the main branch on GitHub for a newer snapshot. A self-hosted copy on another domain reads its local files. The browser requests external thumbnails from their source. A missing image falls back to a title card. We distribute links, metadata and original editorial artwork, without bundling third-party games, videos or apps.
 
 ## Set up the importer
 
@@ -74,6 +74,8 @@ cf auth whoami
 cf deploy ./dist --dry-run
 cf deploy ./dist
 ```
+
+The upstream deployment uses `cf deploy ./dist --mode showcase` to keep the [custom domain](https://showcase.mayuanyuan.top/) and the original [workers.dev address](https://ai-creative-atlas.yym290552.workers.dev/) on one Worker. Forks can use the default commands above. The [domain configuration](../cloudflare.config.ts) only applies in that mode.
 
 ## Credits
 

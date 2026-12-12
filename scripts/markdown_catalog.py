@@ -5,7 +5,7 @@ from html import escape
 from re import sub
 from urllib.parse import quote
 
-SITE = "https://ai-creative-atlas.yym290552.workers.dev/"
+SITE = "https://showcase.mayuanyuan.top/"
 CATEGORIES = {
     "应用": "Apps",
     "机器人": "Bots",

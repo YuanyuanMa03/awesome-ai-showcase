@@ -1,6 +1,6 @@
 # ChatGPT
 
-[All platforms · 全部平台](../README.md)  /  [View 113 in the gallery · 画廊](https://ai-creative-atlas.yym290552.workers.dev/?platform=ChatGPT)
+[All platforms · 全部平台](../README.md)  /  [View 113 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=ChatGPT)
 
 [Apps 32](#apps) · [Code samples 12](#code-samples) · [Creative projects 10](#creative-projects) · [Film 5](#film) · [Games 32](#games) · [Prototypes 1](#prototypes) · [Websites 21](#websites)
 
@@ -73,11 +73,11 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 ## Film
 
-- [After the Rain](https://developers.openai.com/showcase/after-the-rain) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#rain)
-- [Strata](https://developers.openai.com/showcase/strata) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#strata)
+- [After the Rain](https://developers.openai.com/showcase/after-the-rain) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#rain)
+- [Strata](https://developers.openai.com/showcase/strata) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#strata)
 - [The Little Door](https://developers.openai.com/showcase/the-little-door)
-- [Two Taps](https://developers.openai.com/showcase/two-taps) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#taps)
-- [Vesper House](https://developers.openai.com/showcase/vesper-house) · [Prompt / 提示词](https://ai-creative-atlas.yym290552.workers.dev/?prompts=1#vesper)
+- [Two Taps](https://developers.openai.com/showcase/two-taps) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#taps)
+- [Vesper House](https://developers.openai.com/showcase/vesper-house) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#vesper)
 
 ## Games
 

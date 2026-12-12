@@ -78,6 +78,8 @@ cf deploy ./dist --dry-run
 cf deploy ./dist
 ```
 
+主站使用 `cf deploy ./dist --mode showcase` 将[自定义域名](https://showcase.mayuanyuan.top/)和[原 workers.dev 地址](https://ai-creative-atlas.yym290552.workers.dev/)绑定到同一个 Worker。[主站域名配置](../cloudflare.config.ts)仅在此模式生效。自行部署时使用上方默认命令即可。
+
 ## 许可
 
 本站代码、原创导览插画、提示词与原创点评采用 [MIT](../LICENSE)。外链作品、作者署名、外部图片、品牌和商标归原权利人，不在本站许可范围。平台图标来自 [Lobe Icons](https://github.com/lobehub/lobe-icons)，适用 [MIT](../ICON-LICENSE)。GitHub 图标来自 [Simple Icons](https://github.com/simple-icons/simple-icons)，适用 CC0 1.0。本站与各平台无隶属关系。
