@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>灵感集 · AI 创意作品库</title>
+    <meta
+      name="description"
+      content="发现 Claude、ChatGPT、Grok 和 Gemini 的创意作品，浏览游戏、影像、设计、音乐和工具，阅读入选理由，直达原作。"
+    />
+    <link rel="icon" href="icons/mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="./"><img src="icons/mark.svg" alt="" />灵感集</a>
+        <nav>
+          <button id="all" class="on">发现作品</button
+          ><button id="saved">我的收藏</button>
+        </nav>
+        <label class="search"
+          ><i data-icon="search"></i
+          ><input
+            id="q"
+            type="search"
+            aria-label="搜索作品"
+            placeholder="搜索作品、作者、关键词"
+          /><kbd>/</kbd></label
+        >
+        <a
+          class="git"
+          href="https://github.com/YuanyuanMa03/ai-creative-atlas"
+          target="_blank"
+          rel="noopener"
+          ><img src="icons/github.svg" alt="" />GitHub</a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="intro">
+        <div>
+          <h1>AI 创意作品库</h1>
+          <p id="summary">从四大 AI 平台精选值得拆解的创意作品。</p>
+        </div>
+        <button id="random" disabled>
+          <i data-icon="shuffle"></i>随机探索
+        </button>
+      </section>
+      <section class="controls" aria-label="筛选">
+        <div id="tabs"></div>
+        <label class="select"
+          ><i data-icon="filter"></i
+          ><select id="kind" aria-label="作品类型">
+            <option value="">全部类型</option></select
+          ><i data-icon="down"></i
+        ></label>
+      </section>
+      <div id="status" role="status">正在载入作品…</div>
+      <section id="grid" aria-label="作品列表"></section>
+      <footer>
+        灵感集 · 独立策展，封面为原创示意插画，作品权利归原作者。<a
+          href="https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new"
+          target="_blank"
+          rel="noopener"
+          >推荐作品 ↗</a
+        >
+      </footer>
+    </main>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="关闭"><i data-icon="close"></i></button>
+      <div id="detail"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>

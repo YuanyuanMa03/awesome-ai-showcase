@@ -1,0 +1,171 @@
+[
+  {
+    "id": "wild",
+    "title": "Wild Call",
+    "platform": "Grok",
+    "category": "游戏",
+    "tags": "丛林冒险",
+    "note": "追踪者、医生、学者、飞行员带着不同的属性进入同一场丛林冒险。值得看短文本、角色选择和数值怎样共同承担叙事。",
+    "url": "https://slate-shale-lion-flame.grok.me",
+    "source": "游戏原站",
+    "credit": "@tim62646"
+  },
+  {
+    "id": "dj",
+    "title": "PromptDJ MIDI",
+    "platform": "Gemini",
+    "category": "音乐",
+    "tags": "实时混音",
+    "note": "每个旋钮控制一个音乐描述的权重。转动几个旋钮，相当于连续改变风格配比。",
+    "url": "https://magenta.withgoogle.com/lyria-realtime",
+    "source": "Google 项目介绍",
+    "code": "https://github.com/lcsouzamenezes/PromptDJ-MIDI/tree/5d67399802f39e87a5031656d958225ca9e7088b"
+  },
+  {
+    "id": "rain",
+    "title": "After the Rain",
+    "platform": "ChatGPT",
+    "category": "影像",
+    "tags": "锦鲤动画",
+    "note": "瓷面上的金色裂纹、釉色和水里的鱼共用同一组视觉线索。看锦鲤从平面图案变成立体角色时，画面如何让观众跟上。",
+    "url": "https://developers.openai.com/showcase/after-the-rain",
+    "source": "OpenAI Showcase",
+    "credit": "76 秒"
+  },
+  {
+    "id": "quarterly",
+    "title": "30 秒季度简报",
+    "platform": "Claude",
+    "category": "设计",
+    "tags": "数据动效",
+    "note": "把收入、客户和留存拆成一条 30 秒时间线。拖到中段看图表怎样接上下一句，再改左侧场景对应的文字。适合拆解数字汇报的节奏。",
+    "url": "https://assets.claude.ai/brand/artifacts/product/artifacts/motion/quarterly-explainer.html",
+    "source": "官方演示"
+  },
+  {
+    "id": "vesper",
+    "title": "Vesper House",
+    "platform": "ChatGPT",
+    "category": "影像",
+    "tags": "建筑漫游",
+    "note": "镜头从暮色中的住宅外部进入有壁炉的室内。玻璃反射、窗框和冷暖光说明镜头所在的位置，适合学建筑漫游的空间连续性。片源无声。",
+    "url": "https://developers.openai.com/showcase/vesper-house",
+    "source": "OpenAI Showcase",
+    "credit": "50 秒"
+  },
+  {
+    "id": "skee",
+    "title": "Skee Flash",
+    "platform": "Grok",
+    "category": "游戏",
+    "tags": "街机投球",
+    "note": "九次掷球，横向调整方向，向后拉再松手。一个拖动手势同时表达方向和力量，计分环立刻反馈结果。",
+    "url": "https://skee-flash.grok.me",
+    "source": "游戏原站",
+    "credit": "@shortsbydaryl"
+  },
+  {
+    "id": "spatial",
+    "title": "Spatial Understanding",
+    "platform": "Gemini",
+    "category": "工具",
+    "tags": "空间识别",
+    "note": "把模型给出的二维或三维框画回原图。“模型指的是哪一个物体”能直接用眼睛核对；适合研究怎样呈现模型判断，也能看见定位错误。",
+    "url": "https://github.com/google-gemini/starter-applets/tree/82a598ad721c5c5cff4b78d743de7062fde2f86a/spatial",
+    "source": "Google 示例源码"
+  },
+  {
+    "id": "strata",
+    "title": "Strata",
+    "platform": "ChatGPT",
+    "category": "影像",
+    "tags": "微观世界",
+    "note": "从质子内部拉远，芯片、机架、园区依次出现。适合逐帧看上一层结构如何成为下一层画面的一部分。这里是官方提供下载的无声片段。",
+    "url": "https://developers.openai.com/showcase/strata",
+    "source": "OpenAI Showcase",
+    "credit": "12 秒"
+  },
+  {
+    "id": "launch",
+    "title": "发布工作坊白板",
+    "platform": "Claude",
+    "category": "设计",
+    "tags": "协作白板",
+    "note": "受众、产品承诺、渠道和风险分别摆在画布上。看便签怎样归组，再看讨论怎样落到上线计划，可以顺着便签追溯团队的选择。",
+    "url": "https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/de80ad38bac4.html",
+    "source": "官方演示"
+  },
+  {
+    "id": "kat",
+    "title": "Where’s Kat",
+    "platform": "Grok",
+    "category": "游戏",
+    "tags": "寻物解谜",
+    "note": "用橙色墨镜、拼色夹克等线索，在三幅 1980 年代人群场景中找同一个人。选它看角色设计怎样转化成可辨认、又不至于一眼找到的视觉线索。",
+    "url": "https://findkat.grok.me",
+    "source": "游戏原站",
+    "credit": "@Adamwalkercodes"
+  },
+  {
+    "id": "map",
+    "title": "Map Explorer",
+    "platform": "Gemini",
+    "category": "工具",
+    "tags": "地图探索",
+    "note": "从“想去一个偏远的地方”之类的意图出发，让模型选择地点，并把位置与说明交给地图显示。值得拆的是语言描述和地理坐标之间的转换。",
+    "url": "https://github.com/google-gemini/starter-applets/tree/82a598ad721c5c5cff4b78d743de7062fde2f86a/maps",
+    "source": "Google 示例源码"
+  },
+  {
+    "id": "taps",
+    "title": "Two Taps",
+    "platform": "ChatGPT",
+    "category": "影像",
+    "tags": "机器人",
+    "note": "两台农场机器人用专属问候建立关系。机械手和叶片的近景、田埂的远景、夜间门口的停顿，让简单动作有了情绪。",
+    "url": "https://developers.openai.com/showcase/two-taps",
+    "source": "OpenAI Showcase",
+    "credit": "90 秒"
+  },
+  {
+    "id": "onboarding",
+    "title": "带计算器的入职手册",
+    "platform": "Claude",
+    "category": "工具",
+    "tags": "福利试算",
+    "note": "读到福利条款就能改工资和缴存比例，页面同时给出个人与雇主的金额。它把最容易读过就忘的一段说明变成了一个可以试算的问题。",
+    "url": "https://assets.claude.ai/brand/artifacts/product/artifacts/docs/hr-onboarding.html",
+    "source": "官方演示"
+  },
+  {
+    "id": "roadster",
+    "title": "Roadster",
+    "platform": "Grok",
+    "category": "游戏",
+    "tags": "驾驶特技",
+    "note": "盐滩留出大块空白，让人看清汽车起跳、翻转、着地的姿态。和 Skee Flash 放在一起看，能比较拖动投掷与键盘连续控制的手感。",
+    "url": "https://flyin-car.grok.me",
+    "source": "游戏原站",
+    "credit": "@realMattDeaton"
+  },
+  {
+    "id": "budget",
+    "title": "年度预算模型",
+    "platform": "Claude",
+    "category": "工具",
+    "tags": "财务预测",
+    "note": "演示在假设表和预算表之间切换。先看订阅增长率，再看季度数字及公式栏，能追到一个预测背后的假设。",
+    "url": "https://assets.claude.ai/brand/artifacts/product/artifacts/c5ac2de39e/bf0da32651a7.html",
+    "source": "官方演示"
+  },
+  {
+    "id": "video",
+    "title": "Video Analyzer",
+    "platform": "Gemini",
+    "category": "工具",
+    "tags": "视频分析",
+    "note": "把视频事件、出现的物体或数值对应到时间码，点结果就跳回原画面。剪辑时查找镜头、复核自动摘要，都可以借用这个交互。",
+    "url": "https://github.com/google-gemini/starter-applets/tree/82a598ad721c5c5cff4b78d743de7062fde2f86a/video",
+    "source": "Google 示例源码"
+  }
+]
