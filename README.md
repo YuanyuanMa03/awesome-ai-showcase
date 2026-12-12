@@ -4,6 +4,12 @@
 
 一个开源的中文 AI 创作画廊。按平台、类型和关键词发现作品，勾选「仅看直达」可排除只有官网分类入口的条目。点卡片阅读来源和说明，再打开原作。按 / 搜索，Esc 关闭详情。收藏保存在当前站点的浏览器 localStorage，两个域名之间不共享。
 
+## 液态玻璃界面
+
+本站使用 [Glassify](https://github.com/YuanyuanMa03/glassify) 的静态网页版本。搜索与类型筛选使用磨砂折射，平台和收藏切换使用滑动透镜。方向键可切换同组按钮。作品卡片和详情弹窗使用 CSS，浏览器选择减少动态效果或不支持 WebGL2 时也可以使用所有功能。
+
+`glassify/` 含已打包的浏览器脚本、样式和[第三方许可](glassify/NOTICE.txt)。底层引擎为 Bilal Abdullah Gürşen 的 [Liquid Glass UI](https://github.com/bilalgursen/liquid-glass)。更新时从 Glassify 的 `skills/glassify/assets/browser/` 同步三个文件，本站无需另装 npm 依赖。
+
 ## 数据范围
 
 下表是 2026-12-12 的首次扩展快照。按作品标识去重后共有 **511 项**，其中 **444 项有独立地址**。独立地址也可能需要原平台登录。数量是当前累计收录量，不代表平台总量。
@@ -24,7 +30,7 @@
 
 ## 本地预览和采集
 
-使用 Python 3.12，网站无需前端依赖。新建环境后在项目根目录执行以下命令。
+使用 Python 3.12，本地预览无需前端构建。新建环境后在项目根目录执行以下命令。
 
 ```sh
 python3 -m venv .venv

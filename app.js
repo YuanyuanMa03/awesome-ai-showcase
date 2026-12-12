@@ -1,5 +1,7 @@
 const $ = (s) => document.querySelector(s);
 const paths = {
+  compass:
+    "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M16 8l-2.2 5.8L8 16l2.2-5.8Z",
   search: "M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6",
   shuffle:
     "M3 6h3c6 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3",
@@ -155,13 +157,40 @@ function appendBatch(count = batchSize) {
   $("#grid").insertAdjacentHTML("beforeend", rows.map(card).join(""));
   shown += rows.length;
   more.hidden = shown >= visible.length;
-  more.textContent = "加载更多 · " + shown + " / " + visible.length;
+  more.querySelector("span").textContent =
+    "加载更多 · " + shown + " / " + visible.length;
 }
 more.onclick = () => appendBatch();
+function selectRadio(button, selected) {
+  button.setAttribute("aria-checked", String(selected));
+  button.tabIndex = selected ? 0 : -1;
+}
+document.querySelectorAll('[role="radiogroup"]').forEach((group) => {
+  group.onkeydown = (event) => {
+    const buttons = [...group.querySelectorAll('[role="radio"]')];
+    const index = buttons.indexOf(event.target);
+    if (index === -1) return;
+    const next = {
+      ArrowLeft: index - 1,
+      ArrowRight: index + 1,
+      ArrowDown: index + 1,
+      ArrowUp: index - 1,
+      Home: 0,
+      End: buttons.length - 1,
+    }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    const button = buttons[(next + buttons.length) % buttons.length];
+    button.focus();
+    button.click();
+  };
+});
 function render(keepPage = false) {
   const limit = keepPage === true ? Math.max(batchSize, shown) : batchSize;
-  $("#all").classList.toggle("on", !favorites);
-  $("#saved").classList.toggle("on", favorites);
+  for (const item of document.querySelectorAll(".views button")) {
+    const selected = (item.id === "saved") === favorites;
+    selectRadio(item, selected);
+  }
   $("h1").textContent = favorites ? "我的收藏" : "AI 创意作品库";
   const terms = query.value.trim().toLowerCase().split(/\s+/);
   const candidates = works.filter((w) => {
@@ -207,8 +236,7 @@ function render(keepPage = false) {
   $("#random").disabled = !visible.length;
   document.querySelectorAll(".choice").forEach((b) => {
     const name = b.dataset.p;
-    b.classList.toggle("active", name === platform);
-    b.setAttribute("aria-pressed", name === platform);
+    selectRadio(b, name === platform);
     b.querySelector(".count").textContent = name
       ? candidates.filter((w) => w.platform === name).length
       : candidates.length;
@@ -376,16 +404,20 @@ async function catalog(url) {
 }
 function install(data) {
   works = data;
-  $("#tabs").innerHTML = ["", ...Object.keys(brands)]
-    .map(
-      (p) =>
-        '<button class="choice" data-p="' +
-        p +
-        '">' +
-        (p ? logo(p) + p : icon("grid") + "全部") +
-        '<span class="count"></span></button>',
-    )
-    .join("");
+  if (!$("#tabs button"))
+    $("#tabs").insertAdjacentHTML(
+      "beforeend",
+      ["", ...Object.keys(brands)]
+        .map(
+          (p) =>
+            '<button class="choice" role="radio" data-p="' +
+            p +
+            '">' +
+            (p ? logo(p) + p : icon("grid") + "全部") +
+            '<span class="count"></span></button>',
+        )
+        .join(""),
+    );
   const previous = kind.value;
   kind.length = 1;
   for (const c of new Set(works.map((w) => w.category)))

@@ -10,18 +10,29 @@
       content="发现 Claude、ChatGPT、Grok 和 Gemini 的创意作品，浏览游戏、影像、设计、音乐和工具，按平台与类型筛选，查看原始出处。"
     />
     <link rel="icon" href="icons/mark.svg" />
+    <link rel="stylesheet" href="glassify/glassify.css" />
     <link rel="stylesheet" href="style.css" />
+    <script defer src="glassify/glassify.js"></script>
     <script defer src="app.js"></script>
   </head>
   <body>
+    <img class="prism" src="icons/prism.svg" alt="" fetchpriority="high" />
     <header>
       <div class="wrap bar">
         <a class="logo" href="./"><img src="icons/mark.svg" alt="" />灵感集</a>
-        <nav>
-          <button id="all" class="on">发现作品</button
-          ><button id="saved">我的收藏</button>
-        </nav>
-        <label class="search"
+        <div
+          class="views"
+          role="radiogroup"
+          aria-label="作品范围"
+          data-glassify="lens"
+        >
+          <button id="all" role="radio" aria-checked="true">
+            <i data-icon="compass"></i>发现作品</button
+          ><button id="saved" role="radio" aria-checked="false" tabindex="-1">
+            <i data-icon="save"></i>我的收藏
+          </button>
+        </div>
+        <label class="search" data-glassify="surface"
           ><i data-icon="search"></i
           ><input
             id="q"
@@ -32,6 +43,8 @@
         >
         <a
           class="git"
+          aria-label="GitHub 开源仓库"
+          data-glassify="button"
           href="https://github.com/YuanyuanMa03/ai-creative-atlas"
           target="_blank"
           rel="noopener"
@@ -43,19 +56,26 @@
       <section class="intro">
         <div>
           <h1>AI 创意作品库</h1>
-          <p id="summary">浏览四个平台的公开作品和创作模板。</p>
+          <p id="summary" aria-live="polite">
+            浏览四个平台的公开作品和创作模板。
+          </p>
         </div>
-        <button id="random" disabled>
+        <button id="random" data-glassify="tinted" disabled>
           <i data-icon="shuffle"></i>随机探索
         </button>
       </section>
       <section class="controls" aria-label="筛选">
-        <div id="tabs"></div>
+        <div
+          id="tabs"
+          role="radiogroup"
+          aria-label="作品平台"
+          data-glassify="lens"
+        ></div>
         <div class="filters">
           <label class="direct"
-            ><input type="checkbox" id="direct" />仅看直达</label
+            ><input type="checkbox" id="direct" role="switch" />仅看直达</label
           >
-          <label class="select"
+          <label class="select" data-glassify="surface"
             ><i data-icon="filter"></i
             ><select id="kind" aria-label="作品类型">
               <option value="">全部类型</option></select
@@ -64,10 +84,20 @@
         </div>
       </section>
       <div id="status" role="status">正在载入作品…</div>
-      <section id="grid" aria-label="作品列表"></section>
-      <div class="pager"><button id="more" hidden>加载更多</button></div>
+      <section id="grid" data-glass-skip aria-label="作品列表"></section>
+      <div class="pager">
+        <button id="more" data-glassify="button" hidden>
+          <span>加载更多</span>
+        </button>
+      </div>
       <footer>
-        灵感集 · 独立索引，原作和平台预览图归各自权利人。<a
+        <span>原作和预览图归各自权利人所有。</span>
+        <a
+          href="https://github.com/YuanyuanMa03/glassify"
+          target="_blank"
+          rel="noopener"
+          >Glassify ↗</a
+        ><a
           href="https://github.com/YuanyuanMa03/ai-creative-atlas/issues/new"
           target="_blank"
           rel="noopener"
@@ -75,7 +105,7 @@
         >
       </footer>
     </main>
-    <dialog aria-labelledby="title">
+    <dialog data-glass-skip aria-labelledby="title">
       <button id="close" aria-label="关闭"><i data-icon="close"></i></button>
       <div id="detail"></div>
     </dialog>
