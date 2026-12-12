@@ -1,6 +1,7 @@
 """Collect public OpenAI and Grok gallery cards. Pass a Path to replay HTML offline."""
 
 import json
+import logging
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -77,13 +78,19 @@ def _read(url, cache, name):
             time.sleep(2**attempt)
 
 
-def _pages(cache, jobs):
+def _pages(cache, jobs, *, optional=()):
     def fetch(job):
         key, url, name = job
-        html = _read(url, cache, name)
+        try:
+            html = _read(url, cache, name)
+        except OSError as exc:
+            if key not in optional:
+                raise
+            logging.warning("Skipping %s (%s)", url, type(exc).__name__)
+            return key, None
         return key, BeautifulSoup(html, "html.parser")
 
-    # Preserve source ordering, with bounded concurrency and no partial set on failure.
+    # Preserve source ordering. Required pages and unexpected redirects still fail closed.
     with ThreadPoolExecutor(max_workers=3) as pool:
         yield from pool.map(fetch, jobs)
 
@@ -230,11 +237,18 @@ def _bots(page, group=""):
         )
         if len(words) >= 3 and words[1] == "by":
             row["credit"] = words[2]
-        elif group and link.find_parent("li"):
+        elif link.find_parent("li"):
             text = list(link.find_parent("li").stripped_strings)
             if len(text) > 1 and text[0] == words[0]:
                 row["credit"] = text[1]
         yield row
+
+
+def _bot_groups(page):
+    for a in page.select('a[href^="/marketplace/"]'):
+        match = re.fullmatch("/marketplace/([a-z0-9-]+)", a["href"])
+        if match and match[1] not in {"plugins", "submit-a-plugin", "submit-a-bot"}:
+            yield match[1]
 
 
 def grok(cache=None):
@@ -247,7 +261,8 @@ def grok(cache=None):
         ("", GR + "/explore", "grok.com.html"),
         ("market", GR + "/marketplace", "marketplace"),
     ]
-    pages = dict(_pages(cache, jobs))
+    overviews = {"bots": "/explore/bots", "market": "/marketplace"}
+    pages = dict(_pages(cache, jobs, optional=overviews))
     result = {}
     for key in [*GR_TYPES, ""]:
         rows = list(_tiles(pages[key], key))
@@ -276,21 +291,35 @@ def grok(cache=None):
         )
 
     groups = set()
-    for page in [pages["bots"], pages["market"]]:
+    featured = {}
+    for key, path in overviews.items():
+        page = pages[key]
+        if page is None:
+            continue
         rows = list(_bots(page))
         if not rows:
-            raise ValueError("Grok bot overview missing")
+            logging.warning("Skipping Grok %s (no public bot cards)", path)
+            continue
         for row in rows:
-            result.setdefault(row["id"], row)
-        for a in page.select('a[href^="/marketplace/"]'):
-            match = re.fullmatch("/marketplace/([a-z0-9-]+)", a["href"])
-            if match and match[1] not in {"plugins", "submit-a-plugin", "submit-a-bot"}:
-                groups.add(match[1])
+            featured.setdefault(row["id"], row)
+        groups.update(_bot_groups(page))
     if not groups:
-        raise ValueError("Grok bot categories missing")
-    jobs = [(g, GR + "/marketplace/" + g, "bot-" + g) for g in sorted(groups)]
-    for group, page in _pages(cache, jobs):
-        rows = list(_bots(page, group))
+        # Bare overview cards would replace the richer category records during merge.
+        logging.warning("Grok bot categories missing, retaining previous bots")
+        return list(result.values())
+    result.update(featured)
+
+    def categories(names):
+        jobs = [(g, GR + "/marketplace/" + g, "bot-" + g) for g in sorted(names)]
+        return _pages(cache, jobs)
+
+    sections = dict(categories(groups))
+    # Explore omits some categories. Follow one level of public category navigation.
+    linked = {g for page in sections.values() for g in _bot_groups(page)}
+    if extra := (linked & BOT_TAGS.keys()) - groups:
+        sections.update(categories(extra))
+    for group in sorted(sections):
+        rows = list(_bots(sections[group], group))
         if not rows:
             raise ValueError(f"No bots in {group}")
         for row in rows:
