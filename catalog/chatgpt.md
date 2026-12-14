@@ -1,8 +1,8 @@
 # ChatGPT
 
-[All platforms · 全部平台](../README.md)  /  [View 113 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=ChatGPT)
+[All platforms · 全部平台](../README.md)  /  [View 114 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=ChatGPT)
 
-[Apps 32](#apps) · [Code samples 12](#code-samples) · [Creative projects 10](#creative-projects) · [Film 5](#film) · [Games 32](#games) · [Prototypes 1](#prototypes) · [Websites 21](#websites)
+[Apps 32](#apps) · [Code samples 12](#code-samples) · [Creative projects 10](#creative-projects) · [Film 5](#film) · [Games 33](#games) · [Prototypes 1](#prototypes) · [Websites 21](#websites)
 
 A **Collection** link opens the platform section. Search for the title there. Some destinations require sign-in.
 
@@ -83,6 +83,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 - [Abyss](https://developers.openai.com/showcase/abyss)
 - [Abyssal](https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem)
+- [Afterlight](https://developers.openai.com/showcase/afterlight)
 - [Asterism](https://developers.openai.com/showcase/asterism)
 - [Backroom Center: Corrupted](https://developers.openai.com/showcase/backroom-center-corrupted)
 - [Brick Platformer](https://developers.openai.com/showcase/brick-platformer)

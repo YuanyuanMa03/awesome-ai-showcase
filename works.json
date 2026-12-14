@@ -1810,16 +1810,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-void-explorer",
+    "id": "oa-afterlight",
     "platform": "ChatGPT",
-    "title": "Void Explorer",
-    "url": "https://developers.openai.com/showcase/void-explorer",
+    "title": "Afterlight",
+    "url": "https://developers.openai.com/showcase/afterlight",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/void-explorer/launch-cover-four-wing.webp",
-    "seen": "2026-12-12"
+    "note": "项目使用了 Three.js、WebGL、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/afterlight/hall.webp",
+    "seen": "2026-12-14"
   },
   {
     "id": "gm-983495333f981b78",
@@ -1846,15 +1846,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-sunwake",
+    "id": "oa-void-explorer",
     "platform": "ChatGPT",
-    "title": "Sunwake",
-    "url": "https://developers.openai.com/showcase/sunwake",
+    "title": "Void Explorer",
+    "url": "https://developers.openai.com/showcase/void-explorer",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/sunwake/gameplay-sailing.webp",
+    "cover": "https://developers.openai.com/showcase/void-explorer/launch-cover-four-wing.webp",
     "seen": "2026-12-12"
   },
   {
@@ -1882,15 +1882,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-little-ritual",
+    "id": "oa-sunwake",
     "platform": "ChatGPT",
-    "title": "Little Ritual",
-    "url": "https://developers.openai.com/showcase/little-ritual",
+    "title": "Sunwake",
+    "url": "https://developers.openai.com/showcase/sunwake",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、Three.js、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/little-ritual/cover-generated-sep4.webp",
+    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/sunwake/gameplay-sailing.webp",
     "seen": "2026-12-12"
   },
   {
@@ -1918,15 +1918,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-glass-towers",
+    "id": "oa-little-ritual",
     "platform": "ChatGPT",
-    "title": "Glass Towers",
-    "url": "https://developers.openai.com/showcase/glass-towers",
+    "title": "Little Ritual",
+    "url": "https://developers.openai.com/showcase/little-ritual",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript、Three.js。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-glass-towers.webp",
+    "note": "项目使用了 TypeScript、Three.js、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/little-ritual/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -1954,14 +1954,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-minitown",
+    "id": "oa-glass-towers",
     "platform": "ChatGPT",
-    "title": "MiniTown",
-    "url": "https://developers.openai.com/showcase/minitown",
+    "title": "Glass Towers",
+    "url": "https://developers.openai.com/showcase/glass-towers",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-minitown.webp",
+    "note": "项目使用了 React、TypeScript、Three.js。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-glass-towers.webp",
     "seen": "2026-12-12"
   },
   {
@@ -1989,15 +1990,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-hollowflux",
+    "id": "oa-minitown",
     "platform": "ChatGPT",
-    "title": "Hollowflux",
-    "url": "https://developers.openai.com/showcase/hollowflux",
+    "title": "MiniTown",
+    "url": "https://developers.openai.com/showcase/minitown",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、WebGL、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/hollowflux/final.webp",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-minitown.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2025,14 +2025,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-escapement",
+    "id": "oa-hollowflux",
     "platform": "ChatGPT",
-    "title": "Escapement",
-    "url": "https://developers.openai.com/showcase/escapement",
+    "title": "Hollowflux",
+    "url": "https://developers.openai.com/showcase/hollowflux",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/escapement/gallery-cover.webp",
+    "note": "项目使用了 TypeScript、WebGL、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/hollowflux/final.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2060,15 +2061,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-paris-atlas",
+    "id": "oa-escapement",
     "platform": "ChatGPT",
-    "title": "Paris Atlas",
-    "url": "https://developers.openai.com/showcase/paris-atlas",
+    "title": "Escapement",
+    "url": "https://developers.openai.com/showcase/escapement",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js、Blender。",
-    "cover": "https://developers.openai.com/showcase/paris-atlas/gallery-cover.webp",
+    "cover": "https://developers.openai.com/showcase/escapement/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2096,15 +2096,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-notre-damn",
+    "id": "oa-paris-atlas",
     "platform": "ChatGPT",
-    "title": "Notre Damn",
-    "url": "https://developers.openai.com/showcase/notre-damn",
+    "title": "Paris Atlas",
+    "url": "https://developers.openai.com/showcase/paris-atlas",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、Three.js、WebGL。",
-    "cover": "https://developers.openai.com/showcase/notre-damn/gallery-cover.webp",
+    "note": "项目使用了 Three.js、Blender。",
+    "cover": "https://developers.openai.com/showcase/paris-atlas/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2132,15 +2132,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-forest-walks",
+    "id": "oa-notre-damn",
     "platform": "ChatGPT",
-    "title": "Forest Walks",
-    "url": "https://developers.openai.com/showcase/forest-walks",
+    "title": "Notre Damn",
+    "url": "https://developers.openai.com/showcase/notre-damn",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/forest-walks/gallery-cover.webp",
+    "note": "项目使用了 JavaScript、Three.js、WebGL。",
+    "cover": "https://developers.openai.com/showcase/notre-damn/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2167,14 +2167,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-light-and-matter",
+    "id": "oa-forest-walks",
     "platform": "ChatGPT",
-    "title": "Light & Matter",
-    "url": "https://developers.openai.com/showcase/light-and-matter",
+    "title": "Forest Walks",
+    "url": "https://developers.openai.com/showcase/forest-walks",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/light-and-matter/gallery-cover.webp",
+    "note": "项目使用了 JavaScript、Three.js、WebGL、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/forest-walks/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2201,15 +2202,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-dot-rumble",
+    "id": "oa-light-and-matter",
     "platform": "ChatGPT",
-    "title": "Dot Rumble",
-    "url": "https://developers.openai.com/showcase/dot-rumble",
+    "title": "Light & Matter",
+    "url": "https://developers.openai.com/showcase/light-and-matter",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/dot-rumble/gallery-cover.webp",
+    "cover": "https://developers.openai.com/showcase/light-and-matter/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2237,15 +2237,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-velocity-loop",
+    "id": "oa-dot-rumble",
     "platform": "ChatGPT",
-    "title": "Velocity Loop",
-    "url": "https://developers.openai.com/showcase/velocity-loop",
+    "title": "Dot Rumble",
+    "url": "https://developers.openai.com/showcase/dot-rumble",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript、Three.js。",
-    "cover": "https://developers.openai.com/showcase/velocity-loop/cover-generated-sep4.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/dot-rumble/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2272,15 +2272,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-abyssal-bioluminescent-ecosystem",
+    "id": "oa-velocity-loop",
     "platform": "ChatGPT",
-    "title": "Abyssal",
-    "url": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem",
+    "title": "Velocity Loop",
+    "url": "https://developers.openai.com/showcase/velocity-loop",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem/cover-generated-sep4.webp",
+    "note": "项目使用了 React、TypeScript、Three.js。",
+    "cover": "https://developers.openai.com/showcase/velocity-loop/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2307,15 +2307,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-impossible-kinetic-architecture",
+    "id": "oa-abyssal-bioluminescent-ecosystem",
     "platform": "ChatGPT",
-    "title": "Clockwork Observatory",
-    "url": "https://developers.openai.com/showcase/impossible-kinetic-architecture",
+    "title": "Abyssal",
+    "url": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/impossible-kinetic-architecture/cover-generated-sep4.webp",
+    "cover": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2342,15 +2342,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-living-cell-cross-section",
+    "id": "oa-impossible-kinetic-architecture",
     "platform": "ChatGPT",
-    "title": "Living Cell",
-    "url": "https://developers.openai.com/showcase/living-cell-cross-section",
+    "title": "Clockwork Observatory",
+    "url": "https://developers.openai.com/showcase/impossible-kinetic-architecture",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/living-cell-cross-section/cover-generated-sep4.webp",
+    "cover": "https://developers.openai.com/showcase/impossible-kinetic-architecture/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2377,15 +2377,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-physics-museum",
+    "id": "oa-living-cell-cross-section",
     "platform": "ChatGPT",
-    "title": "Physics museum",
-    "url": "https://developers.openai.com/showcase/physics-museum",
+    "title": "Living Cell",
+    "url": "https://developers.openai.com/showcase/living-cell-cross-section",
     "category": "游戏",
-    "tags": "教育",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React、Three.js、Blender。",
-    "cover": "https://developers.openai.com/showcase/physics-museum/cover-generated-sep4.webp",
+    "note": "项目使用了 CSS、JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/living-cell-cross-section/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2412,15 +2412,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-tidegarden",
+    "id": "oa-physics-museum",
     "platform": "ChatGPT",
-    "title": "Tidegarden",
-    "url": "https://developers.openai.com/showcase/tidegarden",
+    "title": "Physics museum",
+    "url": "https://developers.openai.com/showcase/physics-museum",
     "category": "游戏",
-    "tags": "互动体验",
+    "tags": "教育",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Blender。",
-    "cover": "https://developers.openai.com/showcase/tidegarden/cover-generated.webp",
+    "note": "项目使用了 TypeScript、React、Three.js、Blender。",
+    "cover": "https://developers.openai.com/showcase/physics-museum/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2447,15 +2447,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-asterism",
+    "id": "oa-tidegarden",
     "platform": "ChatGPT",
-    "title": "Asterism",
-    "url": "https://developers.openai.com/showcase/asterism",
+    "title": "Tidegarden",
+    "url": "https://developers.openai.com/showcase/tidegarden",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、React。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-asterism.webp",
+    "note": "项目使用了 Blender。",
+    "cover": "https://developers.openai.com/showcase/tidegarden/cover-generated.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2482,15 +2482,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-codex-pet-arena",
+    "id": "oa-asterism",
     "platform": "ChatGPT",
-    "title": "Codex Pet Arena",
-    "url": "https://developers.openai.com/showcase/codex-pet-arena",
+    "title": "Asterism",
+    "url": "https://developers.openai.com/showcase/asterism",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React。",
-    "cover": "https://developers.openai.com/showcase/codex-pet-arena.webp",
+    "note": "项目使用了 Next.js、React。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-asterism.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2517,15 +2517,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-backroom-center-corrupted",
+    "id": "oa-codex-pet-arena",
     "platform": "ChatGPT",
-    "title": "Backroom Center: Corrupted",
-    "url": "https://developers.openai.com/showcase/backroom-center-corrupted",
+    "title": "Codex Pet Arena",
+    "url": "https://developers.openai.com/showcase/codex-pet-arena",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-backroom-center-corrupted.webp",
+    "note": "项目使用了 React。",
+    "cover": "https://developers.openai.com/showcase/codex-pet-arena.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2552,15 +2552,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-phantasy-codex-adventure",
+    "id": "oa-backroom-center-corrupted",
     "platform": "ChatGPT",
-    "title": "Phantasy Codex Adventure",
-    "url": "https://developers.openai.com/showcase/phantasy-codex-adventure",
+    "title": "Backroom Center: Corrupted",
+    "url": "https://developers.openai.com/showcase/backroom-center-corrupted",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-phantasy-codex-adventure.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-backroom-center-corrupted.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2587,15 +2587,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-tiny-rails-rollercoaster",
+    "id": "oa-phantasy-codex-adventure",
     "platform": "ChatGPT",
-    "title": "Tiny Rails Rollercoaster",
-    "url": "https://developers.openai.com/showcase/tiny-rails-rollercoaster",
+    "title": "Phantasy Codex Adventure",
+    "url": "https://developers.openai.com/showcase/phantasy-codex-adventure",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/tiny-rails-rollercoaster/cover-generated-sep4.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-phantasy-codex-adventure.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2622,15 +2622,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-paper-glider",
+    "id": "oa-tiny-rails-rollercoaster",
     "platform": "ChatGPT",
-    "title": "Paper Glider",
-    "url": "https://developers.openai.com/showcase/paper-glider",
+    "title": "Tiny Rails Rollercoaster",
+    "url": "https://developers.openai.com/showcase/tiny-rails-rollercoaster",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-paper-glider.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/tiny-rails-rollercoaster/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2657,14 +2657,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-time-to-fly",
+    "id": "oa-paper-glider",
     "platform": "ChatGPT",
-    "title": "Time to Fly",
-    "url": "https://developers.openai.com/showcase/time-to-fly",
+    "title": "Paper Glider",
+    "url": "https://developers.openai.com/showcase/paper-glider",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/time-to-fly.webp",
+    "note": "项目使用了 JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-paper-glider.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2690,15 +2691,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-brick-platformer",
+    "id": "oa-time-to-fly",
     "platform": "ChatGPT",
-    "title": "Brick Platformer",
-    "url": "https://developers.openai.com/showcase/brick-platformer",
+    "title": "Time to Fly",
+    "url": "https://developers.openai.com/showcase/time-to-fly",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/brick-platformer.webp",
+    "cover": "https://developers.openai.com/showcase/time-to-fly.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2724,15 +2724,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-turn-based-rpg",
+    "id": "oa-brick-platformer",
     "platform": "ChatGPT",
-    "title": "Turn-based RPG",
-    "url": "https://developers.openai.com/showcase/turn-based-rpg",
+    "title": "Brick Platformer",
+    "url": "https://developers.openai.com/showcase/brick-platformer",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/trpg.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/brick-platformer.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2758,15 +2758,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-rift-vox",
+    "id": "oa-turn-based-rpg",
     "platform": "ChatGPT",
-    "title": "Neon FPS",
-    "url": "https://developers.openai.com/showcase/rift-vox",
+    "title": "Turn-based RPG",
+    "url": "https://developers.openai.com/showcase/turn-based-rpg",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/neon-fps.webp",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/trpg.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2792,15 +2792,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-theme-park-builder",
+    "id": "oa-rift-vox",
     "platform": "ChatGPT",
-    "title": "Theme Park Builder",
-    "url": "https://developers.openai.com/showcase/theme-park-builder",
+    "title": "Neon FPS",
+    "url": "https://developers.openai.com/showcase/rift-vox",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/theme-park.webp",
+    "cover": "https://developers.openai.com/showcase/neon-fps.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2826,15 +2826,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-the-little-door",
+    "id": "oa-theme-park-builder",
     "platform": "ChatGPT",
-    "title": "The Little Door",
-    "url": "https://developers.openai.com/showcase/the-little-door",
-    "category": "影像",
-    "tags": "创作工具",
+    "title": "Theme Park Builder",
+    "url": "https://developers.openai.com/showcase/theme-park-builder",
+    "category": "游戏",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Metal。",
-    "cover": "https://developers.openai.com/showcase/the-little-door/passage.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/theme-park.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2860,15 +2860,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-zupp",
+    "id": "oa-the-little-door",
     "platform": "ChatGPT",
-    "title": "ZUPP",
-    "url": "https://developers.openai.com/showcase/zupp",
-    "category": "网站",
-    "tags": "落地页",
+    "title": "The Little Door",
+    "url": "https://developers.openai.com/showcase/the-little-door",
+    "category": "影像",
+    "tags": "创作工具",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/zupp/cover.webp",
+    "note": "项目使用了 Metal。",
+    "cover": "https://developers.openai.com/showcase/the-little-door/passage.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2883,14 +2883,48 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-seo-aeo-desk",
-    "title": "SEO & AEO Desk",
+    "id": "gr-bot-researchy",
+    "title": "Researchy",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/seo-aeo-desk",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/researchy",
     "source": "Grok Bot Marketplace",
-    "credit": "Adam Tanguay",
+    "credit": "Farzad",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-zupp",
+    "platform": "ChatGPT",
+    "title": "ZUPP",
+    "url": "https://developers.openai.com/showcase/zupp",
+    "category": "网站",
+    "tags": "落地页",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/zupp/cover.webp",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gm-619bd71192aa66b0",
+    "title": "AI & Tech News Website",
+    "url": "https://aistudio.google.com/apps/bundled/ai-tech-news-website",
+    "platform": "Gemini",
+    "category": "网站",
+    "tags": "网页设计",
+    "source": "Google AI Studio Gallery",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/ai-tech-news-website/image_1.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-engineer-bot",
+    "title": "Lingxi's Engineer Bot",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/engineer-bot",
+    "source": "Grok Bot Marketplace",
+    "credit": "Lingxi Li",
     "seen": "2026-12-12"
   },
   {
@@ -2906,25 +2940,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-619bd71192aa66b0",
-    "title": "AI & Tech News Website",
-    "url": "https://aistudio.google.com/apps/bundled/ai-tech-news-website",
+    "id": "gm-54a9143273691267",
+    "title": "Interior Architect Portfolio",
+    "url": "https://aistudio.google.com/apps/bundled/interior-architect-portfolio-2",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/ai-tech-news-website/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/interior-architect-portfolio-2/image_1.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-haggle-bot",
-    "title": "Haggle Bot",
+    "id": "gr-bot-tinkabot",
+    "title": "tinkabot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/haggle-bot",
+    "url": "https://grok.com/marketplace/bots/tinkabot",
     "source": "Grok Bot Marketplace",
-    "credit": "Daniel Gartshein",
+    "credit": "Lauren Tan",
     "seen": "2026-12-12"
   },
   {
@@ -2940,25 +2974,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-54a9143273691267",
-    "title": "Interior Architect Portfolio",
-    "url": "https://aistudio.google.com/apps/bundled/interior-architect-portfolio-2",
+    "id": "gm-6be4b7e7cbb26572",
+    "title": "Wellness & Fitness Studio Website",
+    "url": "https://aistudio.google.com/apps/bundled/wellness-fitness-studio-website",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/interior-architect-portfolio-2/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/wellness-fitness-studio-website/image_2.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-researchy",
-    "title": "Researchy",
+    "id": "gr-bot-follow-through-agent",
+    "title": "GTM Loop Closer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/researchy",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/follow-through-agent",
     "source": "Grok Bot Marketplace",
-    "credit": "Farzad",
+    "credit": "Jon Grigull",
     "seen": "2026-12-12"
   },
   {
@@ -2974,25 +3008,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-6be4b7e7cbb26572",
-    "title": "Wellness & Fitness Studio Website",
-    "url": "https://aistudio.google.com/apps/bundled/wellness-fitness-studio-website",
+    "id": "gm-50b7b33a49a13577",
+    "title": "Architects Website Template",
+    "url": "https://aistudio.google.com/apps/bundled/architects-website-template",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/wellness-fitness-studio-website/image_2.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/architects-website-template/image_2.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-engineer-bot",
-    "title": "Lingxi's Engineer Bot",
+    "id": "gr-bot-sales-call-coach",
+    "title": "Sales Call Coach",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/engineer-bot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/sales-call-coach",
     "source": "Grok Bot Marketplace",
-    "credit": "Lingxi Li",
+    "credit": "Daniel Brill",
     "seen": "2026-12-12"
   },
   {
@@ -3008,25 +3042,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-50b7b33a49a13577",
-    "title": "Architects Website Template",
-    "url": "https://aistudio.google.com/apps/bundled/architects-website-template",
+    "id": "gm-f7c62ebeef6c5b41",
+    "title": "Wedding Invite Website Template",
+    "url": "https://aistudio.google.com/apps/bundled/wedding-invite-website-template",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/architects-website-template/image_2.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/wedding-invite-website-template/image_2.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-tinkabot",
-    "title": "tinkabot",
+    "id": "gr-bot-echo",
+    "title": "Meeting Recap Deck",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/tinkabot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/echo",
     "source": "Grok Bot Marketplace",
-    "credit": "Lauren Tan",
+    "credit": "Krista Letz",
     "seen": "2026-12-12"
   },
   {
@@ -3042,25 +3076,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-f7c62ebeef6c5b41",
-    "title": "Wedding Invite Website Template",
-    "url": "https://aistudio.google.com/apps/bundled/wedding-invite-website-template",
+    "id": "gm-340113899cc0906b",
+    "title": "Editorial Author Portfolio Template",
+    "url": "https://aistudio.google.com/apps/bundled/editorial-author-portfolio-template",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/wedding-invite-website-template/image_2.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/editorial-author-portfolio-template/image_1.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-qa-bot",
-    "title": "QA bot",
+    "id": "gr-bot-seo-aeo-desk",
+    "title": "SEO & AEO Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/qa-bot",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/seo-aeo-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Ulysses Ng",
+    "credit": "Adam Tanguay",
     "seen": "2026-12-12"
   },
   {
@@ -3076,25 +3110,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-340113899cc0906b",
-    "title": "Editorial Author Portfolio Template",
-    "url": "https://aistudio.google.com/apps/bundled/editorial-author-portfolio-template",
+    "id": "gm-ca5fedfc571e407a",
+    "title": "Restaurant Website Template",
+    "url": "https://aistudio.google.com/apps/bundled/restaurant-website-template-2",
     "platform": "Gemini",
     "category": "网站",
     "tags": "网页设计",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/editorial-author-portfolio-template/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/restaurant-website-template-2/image_1.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-follow-through-agent",
-    "title": "GTM Loop Closer",
+    "id": "gr-bot-image-gen-bot",
+    "title": "Stills & Clips Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/follow-through-agent",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/image-gen-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Jon Grigull",
+    "credit": "Matt Palmer",
     "seen": "2026-12-12"
   },
   {
@@ -3110,25 +3144,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-ca5fedfc571e407a",
-    "title": "Restaurant Website Template",
-    "url": "https://aistudio.google.com/apps/bundled/restaurant-website-template-2",
+    "id": "gm-a62ea81e4b8ca5be",
+    "title": "Museum of Art",
+    "url": "https://aistudio.google.com/apps/bundled/museum-of-art",
     "platform": "Gemini",
-    "category": "网站",
-    "tags": "网页设计",
+    "category": "设计",
+    "tags": "沉浸空间",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/restaurant-website-template-2/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/museum-of-art/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sales-call-coach",
-    "title": "Sales Call Coach",
+    "id": "gr-bot-clip-bot",
+    "title": "Clip Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/sales-call-coach",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/clip-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Daniel Brill",
+    "credit": "This Week in AI",
     "seen": "2026-12-12"
   },
   {
@@ -3144,25 +3178,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-a62ea81e4b8ca5be",
-    "title": "Museum of Art",
-    "url": "https://aistudio.google.com/apps/bundled/museum-of-art",
+    "id": "gm-a4dc77ce328be775",
+    "title": "Ensemble",
+    "url": "https://aistudio.google.com/apps/bundled/ensemble-video",
     "platform": "Gemini",
-    "category": "设计",
-    "tags": "沉浸空间",
+    "category": "应用",
+    "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/museum-of-art/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/ensemble-video/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-echo",
-    "title": "Meeting Recap Deck",
+    "id": "gr-bot-human-copywriter",
+    "title": "Copy Humanizer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/echo",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/human-copywriter",
     "source": "Grok Bot Marketplace",
-    "credit": "Krista Letz",
+    "credit": "Massimo De Luisa",
     "seen": "2026-12-12"
   },
   {
@@ -3178,25 +3212,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-a4dc77ce328be775",
-    "title": "Ensemble",
-    "url": "https://aistudio.google.com/apps/bundled/ensemble-video",
+    "id": "gm-f28bbb6d19d890c4",
+    "title": "Chamonix Ski Sim",
+    "url": "https://aistudio.google.com/apps/bundled/chamonix_ski_sim",
     "platform": "Gemini",
-    "category": "应用",
-    "tags": "互动体验",
+    "category": "游戏",
+    "tags": "互动游戏",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/ensemble-video/image.png",
+    "cover": "https://www.gstatic.com/aistudio/starter-apps/thumbnails/chamonix_ski_sim.jpg",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-image-gen-bot",
-    "title": "Stills & Clips Desk",
+    "id": "gr-bot-imogen",
+    "title": "Imogen",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/image-gen-bot",
+    "tags": "设计",
+    "url": "https://grok.com/marketplace/bots/imogen",
     "source": "Grok Bot Marketplace",
-    "credit": "Matt Palmer",
+    "credit": "Kent C. Dodds",
     "seen": "2026-12-12"
   },
   {
@@ -3211,25 +3245,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-f28bbb6d19d890c4",
-    "title": "Chamonix Ski Sim",
-    "url": "https://aistudio.google.com/apps/bundled/chamonix_ski_sim",
+    "id": "gm-2fc48b3cad409534",
+    "title": "Gemini Decisions API Playground",
+    "url": "https://aistudio.google.com/apps/bundled/gemini-decisions-api-playground",
     "platform": "Gemini",
-    "category": "游戏",
-    "tags": "互动游戏",
+    "category": "应用",
+    "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio/starter-apps/thumbnails/chamonix_ski_sim.jpg",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/gemini-decision-api-playground/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-clip-bot",
-    "title": "Clip Bot",
+    "id": "gr-bot-figma-bro",
+    "title": "figma bro",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/clip-bot",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/figma-bro",
     "source": "Grok Bot Marketplace",
-    "credit": "This Week in AI",
+    "credit": "John Bai",
     "seen": "2026-12-12"
   },
   {
@@ -3245,25 +3279,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-2fc48b3cad409534",
-    "title": "Gemini Decisions API Playground",
-    "url": "https://aistudio.google.com/apps/bundled/gemini-decisions-api-playground",
+    "id": "gm-70d3f076f9b4d149",
+    "title": "Doorstep Parcels QA",
+    "url": "https://aistudio.google.com/apps/bundled/doorstep-parcels-qa",
     "platform": "Gemini",
     "category": "应用",
     "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/gemini-decision-api-playground/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/doorstep-parcels-qa/image_2.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-human-copywriter",
-    "title": "Copy Humanizer",
+    "id": "gr-bot-critiquito",
+    "title": "Critiquito: Design Critique",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/human-copywriter",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/critiquito",
     "source": "Grok Bot Marketplace",
-    "credit": "Massimo De Luisa",
+    "credit": "Manuel Muñoz Solera",
     "seen": "2026-12-12"
   },
   {
@@ -3279,25 +3313,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-70d3f076f9b4d149",
-    "title": "Doorstep Parcels QA",
-    "url": "https://aistudio.google.com/apps/bundled/doorstep-parcels-qa",
+    "id": "gm-723d84204cb6846b",
+    "title": "Find the Zoo Keeper",
+    "url": "https://aistudio.google.com/apps/bundled/find-the-zoo-keeper",
     "platform": "Gemini",
     "category": "应用",
     "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/doorstep-parcels-qa/image_2.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/find-the-zoo-keeper/image_1.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-imogen",
-    "title": "Imogen",
+    "id": "gr-bot-sable-game-art",
+    "title": "Game Art Director",
     "platform": "Grok",
     "category": "机器人",
     "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/imogen",
+    "url": "https://grok.com/marketplace/bots/sable-game-art",
     "source": "Grok Bot Marketplace",
-    "credit": "Kent C. Dodds",
+    "credit": "Danny Limanseta",
     "seen": "2026-12-12"
   },
   {
@@ -3313,25 +3347,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-723d84204cb6846b",
-    "title": "Find the Zoo Keeper",
-    "url": "https://aistudio.google.com/apps/bundled/find-the-zoo-keeper",
+    "id": "gm-0a4f3124866d52b2",
+    "title": "Speed Sketch",
+    "url": "https://aistudio.google.com/apps/bundled/speed-sketch",
     "platform": "Gemini",
-    "category": "应用",
-    "tags": "互动体验",
+    "category": "设计",
+    "tags": "视觉创作",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/find-the-zoo-keeper/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/speed-sketch/image_1.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-figma-bro",
-    "title": "figma bro",
+    "id": "gr-bot-credit-card-max",
+    "title": "Credit Card Max",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/figma-bro",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/credit-card-max",
     "source": "Grok Bot Marketplace",
-    "credit": "John Bai",
+    "credit": "Trevin Chow",
     "seen": "2026-12-12"
   },
   {
@@ -3347,25 +3381,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-0a4f3124866d52b2",
-    "title": "Speed Sketch",
-    "url": "https://aistudio.google.com/apps/bundled/speed-sketch",
+    "id": "gm-6c74d319e325a49e",
+    "title": "Omni Video Draft Studio",
+    "url": "https://aistudio.google.com/apps/bundled/omni-video-draft",
     "platform": "Gemini",
-    "category": "设计",
-    "tags": "视觉创作",
+    "category": "影像",
+    "tags": "视频创作",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/speed-sketch/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/omni-video-draft/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-critiquito",
-    "title": "Critiquito: Design Critique",
+    "id": "gr-bot-home-robots",
+    "title": "Home robots",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/critiquito",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/home-robots",
     "source": "Grok Bot Marketplace",
-    "credit": "Manuel Muñoz Solera",
+    "credit": "Sawyer Merritt",
     "seen": "2026-12-12"
   },
   {
@@ -3381,25 +3415,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-6c74d319e325a49e",
-    "title": "Omni Video Draft Studio",
-    "url": "https://aistudio.google.com/apps/bundled/omni-video-draft",
+    "id": "gm-b5f9814812c9e307",
+    "title": "Omni Property Listing Video Generator",
+    "url": "https://aistudio.google.com/apps/bundled/listing-walkin",
     "platform": "Gemini",
     "category": "影像",
     "tags": "视频创作",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/omni-video-draft/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/listing-walkin/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sable-game-art",
-    "title": "Game Art Director",
+    "id": "gr-bot-flora",
+    "title": "Flora: Plant Care Log",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/sable-game-art",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/flora",
     "source": "Grok Bot Marketplace",
-    "credit": "Danny Limanseta",
+    "credit": "Rich Silver",
     "seen": "2026-12-12"
   },
   {
@@ -3414,25 +3448,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-b5f9814812c9e307",
-    "title": "Omni Property Listing Video Generator",
-    "url": "https://aistudio.google.com/apps/bundled/listing-walkin",
+    "id": "gm-2189fe14323f0fd8",
+    "title": "Monologue",
+    "url": "https://aistudio.google.com/apps/bundled/monologue",
     "platform": "Gemini",
-    "category": "影像",
-    "tags": "视频创作",
+    "category": "应用",
+    "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/listing-walkin/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/monologue/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-credit-card-max",
-    "title": "Credit Card Max",
+    "id": "gr-bot-mr-toms",
+    "title": "Recruiting Coordinator",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/credit-card-max",
+    "tags": "招聘",
+    "url": "https://grok.com/marketplace/bots/mr-toms",
     "source": "Grok Bot Marketplace",
-    "credit": "Trevin Chow",
+    "credit": "Tommy Hansen",
     "seen": "2026-12-12"
   },
   {
@@ -3448,25 +3482,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-2189fe14323f0fd8",
-    "title": "Monologue",
-    "url": "https://aistudio.google.com/apps/bundled/monologue",
+    "id": "gm-05c482d090434c99",
+    "title": "Table Read",
+    "url": "https://aistudio.google.com/apps/bundled/table-read",
     "platform": "Gemini",
     "category": "应用",
     "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/monologue/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/table-read/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-home-robots",
-    "title": "Home robots",
+    "id": "gr-bot-sherlock",
+    "title": "Talent Discovery",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/home-robots",
+    "tags": "招聘",
+    "url": "https://grok.com/marketplace/bots/sherlock",
     "source": "Grok Bot Marketplace",
-    "credit": "Sawyer Merritt",
+    "credit": "Tommy Hansen",
     "seen": "2026-12-12"
   },
   {
@@ -3481,25 +3515,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-05c482d090434c99",
-    "title": "Table Read",
-    "url": "https://aistudio.google.com/apps/bundled/table-read",
+    "id": "gm-d8e3a4a8dfa35163",
+    "title": "Find Near Me – Store Locator",
+    "url": "https://aistudio.google.com/apps/bundled/store-locator",
     "platform": "Gemini",
-    "category": "应用",
-    "tags": "互动体验",
+    "category": "工具",
+    "tags": "空间探索",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/table-read/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/store-locator/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-flora",
-    "title": "Flora: Plant Care Log",
+    "id": "gr-bot-office-ops-desk",
+    "title": "Office Ops Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/flora",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/office-ops-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Rich Silver",
+    "credit": "Erika Cabrera",
     "seen": "2026-12-12"
   },
   {
@@ -3514,25 +3548,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-d8e3a4a8dfa35163",
-    "title": "Find Near Me – Store Locator",
-    "url": "https://aistudio.google.com/apps/bundled/store-locator",
+    "id": "gm-39431b4688663aa3",
+    "title": "Google Maps Weather Map & Forecast Explorer",
+    "url": "https://aistudio.google.com/apps/bundled/weather-forecast-explorer",
     "platform": "Gemini",
     "category": "工具",
     "tags": "空间探索",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/store-locator/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/google-maps-weather-map---forecast-explorer/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-mr-toms",
-    "title": "Recruiting Coordinator",
+    "id": "gr-bot-event-request-desk",
+    "title": "Event Request Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "招聘",
-    "url": "https://grok.com/marketplace/bots/mr-toms",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/event-request-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Tommy Hansen",
+    "credit": "Emma Weyrauch",
     "seen": "2026-12-12"
   },
   {
@@ -3548,39 +3582,6 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-39431b4688663aa3",
-    "title": "Google Maps Weather Map & Forecast Explorer",
-    "url": "https://aistudio.google.com/apps/bundled/weather-forecast-explorer",
-    "platform": "Gemini",
-    "category": "工具",
-    "tags": "空间探索",
-    "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/google-maps-weather-map---forecast-explorer/image.png",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gr-bot-sherlock",
-    "title": "Talent Discovery",
-    "platform": "Grok",
-    "category": "机器人",
-    "tags": "招聘",
-    "url": "https://grok.com/marketplace/bots/sherlock",
-    "source": "Grok Bot Marketplace",
-    "credit": "Tommy Hansen",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "oa-trips",
-    "platform": "ChatGPT",
-    "title": "Trips",
-    "url": "https://developers.openai.com/showcase/trips",
-    "category": "开发示例",
-    "tags": "效率",
-    "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/trips/cover.webp",
-    "seen": "2026-12-12"
-  },
-  {
     "id": "gm-07430a4bbe18f97f",
     "title": "City Immersive Tour",
     "url": "https://aistudio.google.com/apps/bundled/city-immersive-tour",
@@ -3589,72 +3590,6 @@
     "tags": "空间探索",
     "source": "Google AI Studio Gallery",
     "cover": "https://www.gstatic.com/aistudio-static/applets/city-immersive-tour/image.png",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gr-bot-office-ops-desk",
-    "title": "Office Ops Desk",
-    "platform": "Grok",
-    "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/office-ops-desk",
-    "source": "Grok Bot Marketplace",
-    "credit": "Erika Cabrera",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "oa-tempo",
-    "platform": "ChatGPT",
-    "title": "Tempo",
-    "url": "https://developers.openai.com/showcase/tempo",
-    "category": "开发示例",
-    "tags": "教育",
-    "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/tempo/cover.webp",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gm-f597d8964beb8efd",
-    "title": "Pet Grooming Route Optimizer",
-    "url": "https://aistudio.google.com/apps/bundled/pet-grooming-route-optimizer",
-    "platform": "Gemini",
-    "category": "工具",
-    "tags": "空间探索",
-    "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/pet-grooming-route-optimizer/image.png",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gr-bot-event-request-desk",
-    "title": "Event Request Desk",
-    "platform": "Grok",
-    "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/event-request-desk",
-    "source": "Grok Bot Marketplace",
-    "credit": "Emma Weyrauch",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "oa-facet",
-    "platform": "ChatGPT",
-    "title": "Facet",
-    "url": "https://developers.openai.com/showcase/facet",
-    "category": "开发示例",
-    "tags": "数据可视化",
-    "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/facet/cover.webp",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gm-68025bc370965705",
-    "title": "BreatheChicago",
-    "url": "https://aistudio.google.com/apps/bundled/breathechicago",
-    "platform": "Gemini",
-    "category": "应用",
-    "tags": "互动体验",
-    "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/breathechicago/image.png",
     "seen": "2026-12-12"
   },
   {
@@ -3669,25 +3604,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-folio",
+    "id": "oa-trips",
     "platform": "ChatGPT",
-    "title": "Folio",
-    "url": "https://developers.openai.com/showcase/folio",
+    "title": "Trips",
+    "url": "https://developers.openai.com/showcase/trips",
     "category": "开发示例",
-    "tags": "创作工具",
+    "tags": "效率",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/folio/cover.webp",
+    "cover": "https://developers.openai.com/showcase/trips/cover.webp",
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-a3aba5ad75a924a8",
-    "title": "TopoTanks",
-    "url": "https://aistudio.google.com/apps/bundled/topotanks",
+    "id": "gm-f597d8964beb8efd",
+    "title": "Pet Grooming Route Optimizer",
+    "url": "https://aistudio.google.com/apps/bundled/pet-grooming-route-optimizer",
     "platform": "Gemini",
-    "category": "应用",
-    "tags": "互动体验",
+    "category": "工具",
+    "tags": "空间探索",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/topotanks/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/pet-grooming-route-optimizer/image.png",
     "seen": "2026-12-12"
   },
   {
@@ -3702,25 +3637,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-lumen",
+    "id": "oa-tempo",
     "platform": "ChatGPT",
-    "title": "Lumen",
-    "url": "https://developers.openai.com/showcase/lumen",
+    "title": "Tempo",
+    "url": "https://developers.openai.com/showcase/tempo",
     "category": "开发示例",
-    "tags": "效率",
+    "tags": "教育",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/lumen/cover.webp",
+    "cover": "https://developers.openai.com/showcase/tempo/cover.webp",
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-65342ec17745302e",
-    "title": "3D Neighborhood Relocation Matcher",
-    "url": "https://aistudio.google.com/apps/bundled/relocation_matcher",
+    "id": "gm-68025bc370965705",
+    "title": "BreatheChicago",
+    "url": "https://aistudio.google.com/apps/bundled/breathechicago",
     "platform": "Gemini",
-    "category": "工具",
-    "tags": "空间探索",
+    "category": "应用",
+    "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/relocation_matcher/image_1.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/breathechicago/image.png",
     "seen": "2026-12-12"
   },
   {
@@ -3735,25 +3670,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-signal",
+    "id": "oa-facet",
     "platform": "ChatGPT",
-    "title": "Signal",
-    "url": "https://developers.openai.com/showcase/signal",
+    "title": "Facet",
+    "url": "https://developers.openai.com/showcase/facet",
     "category": "开发示例",
-    "tags": "互动体验",
+    "tags": "数据可视化",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/signal/cover.webp",
+    "cover": "https://developers.openai.com/showcase/facet/cover.webp",
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-d4d2009b7b0409c6",
-    "title": "Civil War Interactive Battlefield Tour",
-    "url": "https://aistudio.google.com/apps/bundled/civil_war_tour",
+    "id": "gm-a3aba5ad75a924a8",
+    "title": "TopoTanks",
+    "url": "https://aistudio.google.com/apps/bundled/topotanks",
     "platform": "Gemini",
-    "category": "工具",
-    "tags": "空间探索",
+    "category": "应用",
+    "tags": "互动体验",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/civil_war_tour/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/topotanks/image.png",
     "seen": "2026-12-12"
   },
   {
@@ -3768,14 +3703,80 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-loupe",
+    "id": "oa-folio",
     "platform": "ChatGPT",
-    "title": "Loupe",
-    "url": "https://developers.openai.com/showcase/loupe",
+    "title": "Folio",
+    "url": "https://developers.openai.com/showcase/folio",
     "category": "开发示例",
     "tags": "创作工具",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/loupe/cover.webp",
+    "cover": "https://developers.openai.com/showcase/folio/cover.webp",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gm-65342ec17745302e",
+    "title": "3D Neighborhood Relocation Matcher",
+    "url": "https://aistudio.google.com/apps/bundled/relocation_matcher",
+    "platform": "Gemini",
+    "category": "工具",
+    "tags": "空间探索",
+    "source": "Google AI Studio Gallery",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/relocation_matcher/image_1.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-pm-bot",
+    "title": "PM bot",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/pm-bot",
+    "source": "Grok Bot Marketplace",
+    "credit": "Ulysses Ng",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-lumen",
+    "platform": "ChatGPT",
+    "title": "Lumen",
+    "url": "https://developers.openai.com/showcase/lumen",
+    "category": "开发示例",
+    "tags": "效率",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/lumen/cover.webp",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gm-d4d2009b7b0409c6",
+    "title": "Civil War Interactive Battlefield Tour",
+    "url": "https://aistudio.google.com/apps/bundled/civil_war_tour",
+    "platform": "Gemini",
+    "category": "工具",
+    "tags": "空间探索",
+    "source": "Google AI Studio Gallery",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/civil_war_tour/image.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-hyperframes-video-studio",
+    "title": "Motion Video Editor",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "设计",
+    "url": "https://grok.com/marketplace/bots/hyperframes-video-studio",
+    "source": "Grok Bot Marketplace",
+    "credit": "James Russo",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-signal",
+    "platform": "ChatGPT",
+    "title": "Signal",
+    "url": "https://developers.openai.com/showcase/signal",
+    "category": "开发示例",
+    "tags": "互动体验",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/signal/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3790,14 +3791,47 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pm-bot",
-    "title": "PM bot",
+    "id": "gr-bot-qa-bot",
+    "title": "QA bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/pm-bot",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/qa-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Ulysses Ng",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-loupe",
+    "platform": "ChatGPT",
+    "title": "Loupe",
+    "url": "https://developers.openai.com/showcase/loupe",
+    "category": "开发示例",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/loupe/cover.webp",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gm-b630fd7ffbf1c0f9",
+    "title": "Side by Side Live Transcription",
+    "url": "https://aistudio.google.com/apps/bundled/gemini-3-5-transcribe-live",
+    "platform": "Gemini",
+    "category": "音乐",
+    "tags": "音乐与声音",
+    "source": "Google AI Studio Gallery",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/gemini-3-5-transcribe-live/image_2.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-engineering-lead",
+    "title": "Engineering Lead",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/engineering-lead",
+    "source": "Grok Bot Marketplace",
+    "credit": "Lauren Tan",
     "seen": "2026-12-12"
   },
   {
@@ -3813,25 +3847,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-b630fd7ffbf1c0f9",
-    "title": "Side by Side Live Transcription",
-    "url": "https://aistudio.google.com/apps/bundled/gemini-3-5-transcribe-live",
+    "id": "gm-5f937cfbba43f1d1",
+    "title": "Voice to Visual Moodboards",
+    "url": "https://aistudio.google.com/apps/bundled/visual-moodbard",
     "platform": "Gemini",
     "category": "音乐",
     "tags": "音乐与声音",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/gemini-3-5-transcribe-live/image_2.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/visual-moodbard/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-hyperframes-video-studio",
-    "title": "Motion Video Editor",
+    "id": "gr-bot-nightly-audit-engineer",
+    "title": "Nightly Audit Engineer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/hyperframes-video-studio",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/nightly-audit-engineer",
     "source": "Grok Bot Marketplace",
-    "credit": "James Russo",
+    "credit": "Lingxi Li",
     "seen": "2026-12-12"
   },
   {
@@ -3846,25 +3880,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-5f937cfbba43f1d1",
-    "title": "Voice to Visual Moodboards",
-    "url": "https://aistudio.google.com/apps/bundled/visual-moodbard",
+    "id": "gm-9dbf3ac98fe09cd9",
+    "title": "Interactive Annual Report",
+    "url": "https://aistudio.google.com/apps/bundled/interactive-annual-report",
     "platform": "Gemini",
-    "category": "音乐",
-    "tags": "音乐与声音",
+    "category": "工具",
+    "tags": "数据分析",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/visual-moodbard/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/interactive-annual-report/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-engineering-lead",
-    "title": "Engineering Lead",
+    "id": "gr-bot-seed-a91e4c",
+    "title": "SWE",
     "platform": "Grok",
     "category": "机器人",
     "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/engineering-lead",
+    "url": "https://grok.com/marketplace/bots/seed-a91e4c",
     "source": "Grok Bot Marketplace",
-    "credit": "Lauren Tan",
+    "credit": "Cursor",
     "seen": "2026-12-12"
   },
   {
@@ -3880,25 +3914,25 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gm-9dbf3ac98fe09cd9",
-    "title": "Interactive Annual Report",
-    "url": "https://aistudio.google.com/apps/bundled/interactive-annual-report",
+    "id": "gm-d8a50d6023c09197",
+    "title": "Dinosaur Fossil Map Explorer",
+    "url": "https://aistudio.google.com/apps/bundled/dinodraft",
     "platform": "Gemini",
     "category": "工具",
-    "tags": "数据分析",
+    "tags": "空间探索",
     "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/interactive-annual-report/image.png",
+    "cover": "https://www.gstatic.com/aistudio-static/applets/dinodraft/image.png",
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-nightly-audit-engineer",
-    "title": "Nightly Audit Engineer",
+    "id": "gr-bot-haggle-bot",
+    "title": "Haggle Bot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/nightly-audit-engineer",
+    "url": "https://grok.com/marketplace/bots/haggle-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Lingxi Li",
+    "credit": "Daniel Gartshein",
     "seen": "2026-12-12"
   },
   {
@@ -3911,40 +3945,6 @@
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 Next.js、TypeScript。",
     "cover": "https://developers.openai.com/showcase/solar-system-demo/cover.webp",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gm-d8a50d6023c09197",
-    "title": "Dinosaur Fossil Map Explorer",
-    "url": "https://aistudio.google.com/apps/bundled/dinodraft",
-    "platform": "Gemini",
-    "category": "工具",
-    "tags": "空间探索",
-    "source": "Google AI Studio Gallery",
-    "cover": "https://www.gstatic.com/aistudio-static/applets/dinodraft/image.png",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "gr-bot-seed-a91e4c",
-    "title": "SWE",
-    "platform": "Grok",
-    "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/seed-a91e4c",
-    "source": "Grok Bot Marketplace",
-    "credit": "Cursor",
-    "seen": "2026-12-12"
-  },
-  {
-    "id": "oa-chatkit-world",
-    "platform": "ChatGPT",
-    "title": "Chatkit.world",
-    "url": "https://developers.openai.com/showcase/chatkit-world",
-    "category": "开发示例",
-    "tags": "智能体",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript、Python。",
-    "cover": "https://developers.openai.com/showcase/chatkit-world/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3970,15 +3970,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-afterimage",
+    "id": "oa-chatkit-world",
     "platform": "ChatGPT",
-    "title": "Afterimage",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/afterimage/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/afterimage/festival-planners.webp",
+    "title": "Chatkit.world",
+    "url": "https://developers.openai.com/showcase/chatkit-world",
+    "category": "开发示例",
+    "tags": "智能体",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 Next.js、TypeScript、Python。",
+    "cover": "https://developers.openai.com/showcase/chatkit-world/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4004,15 +4004,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-golden-hour-house",
+    "id": "oa-afterimage",
     "platform": "ChatGPT",
-    "title": "Golden Hour House",
+    "title": "Afterimage",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/golden-hour-house/",
+    "url": "https://developers.openai.com/showcase/afterimage/",
     "source": "OpenAI Showcase · 站点地图",
     "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/golden-hour-house/project-views.webp",
+    "cover": "https://developers.openai.com/showcase/afterimage/festival-planners.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4038,15 +4038,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-one-good-turn",
+    "id": "oa-golden-hour-house",
     "platform": "ChatGPT",
-    "title": "One Good Turn",
+    "title": "Golden Hour House",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/one-good-turn/",
+    "url": "https://developers.openai.com/showcase/golden-hour-house/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Chaow Wu, OpenAI",
-    "cover": "https://developers.openai.com/showcase/one-good-turn/sequence.webp",
+    "credit": "Thomas Ricouard, OpenAI",
+    "cover": "https://developers.openai.com/showcase/golden-hour-house/project-views.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4072,15 +4072,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-pocket-stop-motion",
+    "id": "oa-one-good-turn",
     "platform": "ChatGPT",
-    "title": "Pocket Stop Motion",
+    "title": "One Good Turn",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/pocket-stop-motion/",
+    "url": "https://developers.openai.com/showcase/one-good-turn/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/pocket-stop-motion/frame-editor.webp",
+    "credit": "Chaow Wu, OpenAI",
+    "cover": "https://developers.openai.com/showcase/one-good-turn/sequence.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4106,15 +4106,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-pop-up-night-train",
+    "id": "oa-pocket-stop-motion",
     "platform": "ChatGPT",
-    "title": "Pop-up Night Train",
+    "title": "Pocket Stop Motion",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/pop-up-night-train/",
+    "url": "https://developers.openai.com/showcase/pocket-stop-motion/",
     "source": "OpenAI Showcase · 站点地图",
     "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/pop-up-night-train/project-views.webp",
+    "cover": "https://developers.openai.com/showcase/pocket-stop-motion/frame-editor.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4140,13 +4140,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-prototypes-little-tasks",
+    "id": "oa-pop-up-night-train",
     "platform": "ChatGPT",
-    "title": "Little Tasks",
-    "category": "互动原型",
+    "title": "Pop-up Night Train",
+    "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/prototypes/little-tasks/",
+    "url": "https://developers.openai.com/showcase/pop-up-night-train/",
     "source": "OpenAI Showcase · 站点地图",
+    "credit": "Thomas Ricouard, OpenAI",
+    "cover": "https://developers.openai.com/showcase/pop-up-night-train/project-views.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4172,15 +4174,13 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-soundings-first-touch",
+    "id": "oa-prototypes-little-tasks",
     "platform": "ChatGPT",
-    "title": "Soundings · First Touch",
-    "category": "创意项目",
+    "title": "Little Tasks",
+    "category": "互动原型",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/soundings-first-touch/",
+    "url": "https://developers.openai.com/showcase/prototypes/little-tasks/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Chaow Wu, OpenAI",
-    "cover": "https://developers.openai.com/showcase/soundings-first-touch/sequence.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4206,15 +4206,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-storybook-house",
+    "id": "oa-soundings-first-touch",
     "platform": "ChatGPT",
-    "title": "Storybook House",
+    "title": "Soundings · First Touch",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/storybook-house/",
+    "url": "https://developers.openai.com/showcase/soundings-first-touch/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/storybook-house/project-views.webp",
+    "credit": "Chaow Wu, OpenAI",
+    "cover": "https://developers.openai.com/showcase/soundings-first-touch/sequence.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4240,15 +4240,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-swifty-dungeon",
+    "id": "oa-storybook-house",
     "platform": "ChatGPT",
-    "title": "Swifty Dungeon",
+    "title": "Storybook House",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/swifty-dungeon/",
+    "url": "https://developers.openai.com/showcase/storybook-house/",
     "source": "OpenAI Showcase · 站点地图",
     "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/swifty-dungeon.png",
+    "cover": "https://developers.openai.com/showcase/storybook-house/project-views.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4274,15 +4274,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-swifty-roguelike",
+    "id": "oa-swifty-dungeon",
     "platform": "ChatGPT",
-    "title": "Swifty Roguelike",
+    "title": "Swifty Dungeon",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/swifty-roguelike/",
+    "url": "https://developers.openai.com/showcase/swifty-dungeon/",
     "source": "OpenAI Showcase · 站点地图",
     "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/swifty-roguelike.png",
+    "cover": "https://developers.openai.com/showcase/swifty-dungeon.png",
     "seen": "2026-12-12"
   },
   {
@@ -4308,15 +4308,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-velvet-voltage",
+    "id": "oa-swifty-roguelike",
     "platform": "ChatGPT",
-    "title": "Velvet Voltage",
+    "title": "Swifty Roguelike",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/velvet-voltage/",
+    "url": "https://developers.openai.com/showcase/swifty-roguelike/",
     "source": "OpenAI Showcase · 站点地图",
     "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/velvet-voltage/project-views.webp",
+    "cover": "https://developers.openai.com/showcase/swifty-roguelike.png",
     "seen": "2026-12-12"
   },
   {
@@ -4339,6 +4339,18 @@
     "url": "https://grok.com/marketplace/bots/apple-search-ads-review",
     "source": "Grok Bot Marketplace",
     "credit": "Chris Everett",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-velvet-voltage",
+    "platform": "ChatGPT",
+    "title": "Velvet Voltage",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/velvet-voltage/",
+    "source": "OpenAI Showcase · 站点地图",
+    "credit": "Thomas Ricouard, OpenAI",
+    "cover": "https://developers.openai.com/showcase/velvet-voltage/project-views.webp",
     "seen": "2026-12-12"
   },
   {
