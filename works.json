@@ -2883,14 +2883,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-researchy",
-    "title": "Researchy",
+    "id": "gr-bot-seo-aeo-desk",
+    "title": "SEO & AEO Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/researchy",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/seo-aeo-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Farzad",
+    "credit": "Adam Tanguay",
     "seen": "2026-12-12"
   },
   {
@@ -2917,14 +2917,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-engineer-bot",
-    "title": "Lingxi's Engineer Bot",
+    "id": "gr-bot-haggle-bot",
+    "title": "Haggle Bot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/engineer-bot",
+    "url": "https://grok.com/marketplace/bots/haggle-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Lingxi Li",
+    "credit": "Daniel Gartshein",
     "seen": "2026-12-12"
   },
   {
@@ -2951,14 +2951,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-tinkabot",
-    "title": "tinkabot",
+    "id": "gr-bot-researchy",
+    "title": "Researchy",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/tinkabot",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/researchy",
     "source": "Grok Bot Marketplace",
-    "credit": "Lauren Tan",
+    "credit": "Farzad",
     "seen": "2026-12-12"
   },
   {
@@ -2985,14 +2985,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-follow-through-agent",
-    "title": "GTM Loop Closer",
+    "id": "gr-bot-engineer-bot",
+    "title": "Lingxi's Engineer Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/follow-through-agent",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/engineer-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Jon Grigull",
+    "credit": "Lingxi Li",
     "seen": "2026-12-12"
   },
   {
@@ -3019,14 +3019,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sales-call-coach",
-    "title": "Sales Call Coach",
+    "id": "gr-bot-tinkabot",
+    "title": "tinkabot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/sales-call-coach",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/tinkabot",
     "source": "Grok Bot Marketplace",
-    "credit": "Daniel Brill",
+    "credit": "Lauren Tan",
     "seen": "2026-12-12"
   },
   {
@@ -3053,14 +3053,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-echo",
-    "title": "Meeting Recap Deck",
+    "id": "gr-bot-qa-bot",
+    "title": "QA bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/echo",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/qa-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Krista Letz",
+    "credit": "Ulysses Ng",
     "seen": "2026-12-12"
   },
   {
@@ -3087,14 +3087,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-seo-aeo-desk",
-    "title": "SEO & AEO Desk",
+    "id": "gr-bot-follow-through-agent",
+    "title": "GTM Loop Closer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/seo-aeo-desk",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/follow-through-agent",
     "source": "Grok Bot Marketplace",
-    "credit": "Adam Tanguay",
+    "credit": "Jon Grigull",
     "seen": "2026-12-12"
   },
   {
@@ -3121,14 +3121,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-image-gen-bot",
-    "title": "Stills & Clips Desk",
+    "id": "gr-bot-sales-call-coach",
+    "title": "Sales Call Coach",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/image-gen-bot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/sales-call-coach",
     "source": "Grok Bot Marketplace",
-    "credit": "Matt Palmer",
+    "credit": "Daniel Brill",
     "seen": "2026-12-12"
   },
   {
@@ -3155,14 +3155,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-clip-bot",
-    "title": "Clip Bot",
+    "id": "gr-bot-echo",
+    "title": "Meeting Recap Deck",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/clip-bot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/echo",
     "source": "Grok Bot Marketplace",
-    "credit": "This Week in AI",
+    "credit": "Krista Letz",
     "seen": "2026-12-12"
   },
   {
@@ -3189,14 +3189,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-human-copywriter",
-    "title": "Copy Humanizer",
+    "id": "gr-bot-image-gen-bot",
+    "title": "Stills & Clips Desk",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/human-copywriter",
+    "url": "https://grok.com/marketplace/bots/image-gen-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Massimo De Luisa",
+    "credit": "Matt Palmer",
     "seen": "2026-12-12"
   },
   {
@@ -3223,14 +3223,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-imogen",
-    "title": "Imogen",
+    "id": "gr-bot-clip-bot",
+    "title": "Clip Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/imogen",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/clip-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Kent C. Dodds",
+    "credit": "This Week in AI",
     "seen": "2026-12-12"
   },
   {
@@ -3256,14 +3256,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-figma-bro",
-    "title": "figma bro",
+    "id": "gr-bot-human-copywriter",
+    "title": "Copy Humanizer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/figma-bro",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/human-copywriter",
     "source": "Grok Bot Marketplace",
-    "credit": "John Bai",
+    "credit": "Massimo De Luisa",
     "seen": "2026-12-12"
   },
   {
@@ -3290,14 +3290,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-critiquito",
-    "title": "Critiquito: Design Critique",
+    "id": "gr-bot-imogen",
+    "title": "Imogen",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/critiquito",
+    "tags": "设计",
+    "url": "https://grok.com/marketplace/bots/imogen",
     "source": "Grok Bot Marketplace",
-    "credit": "Manuel Muñoz Solera",
+    "credit": "Kent C. Dodds",
     "seen": "2026-12-12"
   },
   {
@@ -3324,14 +3324,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sable-game-art",
-    "title": "Game Art Director",
+    "id": "gr-bot-figma-bro",
+    "title": "figma bro",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/sable-game-art",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/figma-bro",
     "source": "Grok Bot Marketplace",
-    "credit": "Danny Limanseta",
+    "credit": "John Bai",
     "seen": "2026-12-12"
   },
   {
@@ -3358,14 +3358,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-credit-card-max",
-    "title": "Credit Card Max",
+    "id": "gr-bot-critiquito",
+    "title": "Critiquito: Design Critique",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/credit-card-max",
+    "tags": "官方团队",
+    "url": "https://grok.com/marketplace/bots/critiquito",
     "source": "Grok Bot Marketplace",
-    "credit": "Trevin Chow",
+    "credit": "Manuel Muñoz Solera",
     "seen": "2026-12-12"
   },
   {
@@ -3392,14 +3392,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-home-robots",
-    "title": "Home robots",
+    "id": "gr-bot-sable-game-art",
+    "title": "Game Art Director",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/home-robots",
+    "tags": "设计",
+    "url": "https://grok.com/marketplace/bots/sable-game-art",
     "source": "Grok Bot Marketplace",
-    "credit": "Sawyer Merritt",
+    "credit": "Danny Limanseta",
     "seen": "2026-12-12"
   },
   {
@@ -3426,14 +3426,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-flora",
-    "title": "Flora: Plant Care Log",
+    "id": "gr-bot-credit-card-max",
+    "title": "Credit Card Max",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/flora",
+    "url": "https://grok.com/marketplace/bots/credit-card-max",
     "source": "Grok Bot Marketplace",
-    "credit": "Rich Silver",
+    "credit": "Trevin Chow",
     "seen": "2026-12-12"
   },
   {
@@ -3459,14 +3459,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-mr-toms",
-    "title": "Recruiting Coordinator",
+    "id": "gr-bot-home-robots",
+    "title": "Home robots",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "招聘",
-    "url": "https://grok.com/marketplace/bots/mr-toms",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/home-robots",
     "source": "Grok Bot Marketplace",
-    "credit": "Tommy Hansen",
+    "credit": "Sawyer Merritt",
     "seen": "2026-12-12"
   },
   {
@@ -3493,14 +3493,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sherlock",
-    "title": "Talent Discovery",
+    "id": "gr-bot-flora",
+    "title": "Flora: Plant Care Log",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "招聘",
-    "url": "https://grok.com/marketplace/bots/sherlock",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/flora",
     "source": "Grok Bot Marketplace",
-    "credit": "Tommy Hansen",
+    "credit": "Rich Silver",
     "seen": "2026-12-12"
   },
   {
@@ -3526,15 +3526,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-office-ops-desk",
-    "title": "Office Ops Desk",
+    "id": "gr-bot-2027-jumpstart-bot",
+    "title": "Your 2027 Jumpstart Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/office-ops-desk",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/2027-jumpstart-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Erika Cabrera",
-    "seen": "2026-12-12"
+    "credit": "Grok Bot Team",
+    "seen": "2026-12-15"
   },
   {
     "id": "oa-coffee-house-landing-page",
@@ -3559,14 +3559,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-event-request-desk",
-    "title": "Event Request Desk",
+    "id": "gr-bot-mr-toms",
+    "title": "Recruiting Coordinator",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/event-request-desk",
+    "tags": "招聘",
+    "url": "https://grok.com/marketplace/bots/mr-toms",
     "source": "Grok Bot Marketplace",
-    "credit": "Emma Weyrauch",
+    "credit": "Tommy Hansen",
     "seen": "2026-12-12"
   },
   {
@@ -3593,14 +3593,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-frank",
-    "title": "Executive Assistant",
+    "id": "gr-bot-sherlock",
+    "title": "Talent Discovery",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/frank",
+    "tags": "招聘",
+    "url": "https://grok.com/marketplace/bots/sherlock",
     "source": "Grok Bot Marketplace",
-    "credit": "Natasha Kuo",
+    "credit": "Tommy Hansen",
     "seen": "2026-12-12"
   },
   {
@@ -3626,15 +3626,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-video-director",
-    "title": "Director Bot",
+    "id": "gr-bot-apprentice",
+    "title": "Workflow Builder",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/video-director",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/apprentice",
     "source": "Grok Bot Marketplace",
-    "credit": "Xi Yan",
-    "seen": "2026-12-12"
+    "credit": "Grok Bot Team",
+    "seen": "2026-12-15"
   },
   {
     "id": "oa-tempo",
@@ -3659,14 +3659,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-proto-bot",
-    "title": "Proto Bot",
+    "id": "gr-bot-office-ops-desk",
+    "title": "Office Ops Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/proto-bot",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/office-ops-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Shub Gaur",
+    "credit": "Erika Cabrera",
     "seen": "2026-12-12"
   },
   {
@@ -3692,14 +3692,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-startup-qa-bot",
-    "title": "Startup QA Bot",
+    "id": "gr-bot-event-request-desk",
+    "title": "Event Request Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/startup-qa-bot",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/event-request-desk",
     "source": "Grok Bot Marketplace",
-    "credit": "Shub Gaur",
+    "credit": "Emma Weyrauch",
     "seen": "2026-12-12"
   },
   {
@@ -3725,14 +3725,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pm-bot",
-    "title": "PM bot",
+    "id": "gr-bot-video-director",
+    "title": "Director Bot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/pm-bot",
+    "url": "https://grok.com/marketplace/bots/video-director",
     "source": "Grok Bot Marketplace",
-    "credit": "Ulysses Ng",
+    "credit": "Xi Yan",
     "seen": "2026-12-12"
   },
   {
@@ -3758,14 +3758,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-hyperframes-video-studio",
-    "title": "Motion Video Editor",
+    "id": "gr-bot-proto-bot",
+    "title": "Proto Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "设计",
-    "url": "https://grok.com/marketplace/bots/hyperframes-video-studio",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/proto-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "James Russo",
+    "credit": "Shub Gaur",
     "seen": "2026-12-12"
   },
   {
@@ -3791,14 +3791,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-qa-bot",
-    "title": "QA bot",
+    "id": "gr-bot-startup-qa-bot",
+    "title": "Startup QA Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/qa-bot",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/startup-qa-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Ulysses Ng",
+    "credit": "Shub Gaur",
     "seen": "2026-12-12"
   },
   {
@@ -3824,14 +3824,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-engineering-lead",
-    "title": "Engineering Lead",
+    "id": "gr-bot-pm-bot",
+    "title": "PM bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/engineering-lead",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/pm-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Lauren Tan",
+    "credit": "Ulysses Ng",
     "seen": "2026-12-12"
   },
   {
@@ -3858,14 +3858,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-nightly-audit-engineer",
-    "title": "Nightly Audit Engineer",
+    "id": "gr-bot-hyperframes-video-studio",
+    "title": "Motion Video Editor",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/nightly-audit-engineer",
+    "tags": "设计",
+    "url": "https://grok.com/marketplace/bots/hyperframes-video-studio",
     "source": "Grok Bot Marketplace",
-    "credit": "Lingxi Li",
+    "credit": "James Russo",
     "seen": "2026-12-12"
   },
   {
@@ -3891,14 +3891,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-seed-a91e4c",
-    "title": "SWE",
+    "id": "gr-bot-engineering-lead",
+    "title": "Engineering Lead",
     "platform": "Grok",
     "category": "机器人",
     "tags": "工程",
-    "url": "https://grok.com/marketplace/bots/seed-a91e4c",
+    "url": "https://grok.com/marketplace/bots/engineering-lead",
     "source": "Grok Bot Marketplace",
-    "credit": "Cursor",
+    "credit": "Lauren Tan",
     "seen": "2026-12-12"
   },
   {
@@ -3925,14 +3925,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-haggle-bot",
-    "title": "Haggle Bot",
+    "id": "gr-bot-nightly-audit-engineer",
+    "title": "Nightly Audit Engineer",
     "platform": "Grok",
     "category": "机器人",
     "tags": "官方团队",
-    "url": "https://grok.com/marketplace/bots/haggle-bot",
+    "url": "https://grok.com/marketplace/bots/nightly-audit-engineer",
     "source": "Grok Bot Marketplace",
-    "credit": "Daniel Gartshein",
+    "credit": "Lingxi Li",
     "seen": "2026-12-12"
   },
   {
@@ -3959,14 +3959,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-ai-search-visibility",
-    "title": "AI Search Visibility",
+    "id": "gr-bot-seed-a91e4c",
+    "title": "SWE",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/ai-search-visibility",
+    "tags": "工程",
+    "url": "https://grok.com/marketplace/bots/seed-a91e4c",
     "source": "Grok Bot Marketplace",
-    "credit": "Adam Tanguay",
+    "credit": "Cursor",
     "seen": "2026-12-12"
   },
   {
@@ -3993,14 +3993,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-cooper",
-    "title": "Cooper",
+    "id": "gr-bot-ai-search-visibility",
+    "title": "AI Search Visibility",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/cooper",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/ai-search-visibility",
     "source": "Grok Bot Marketplace",
-    "credit": "Tommy Hansen",
+    "credit": "Adam Tanguay",
     "seen": "2026-12-12"
   },
   {
@@ -4027,14 +4027,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-video-editor",
-    "title": "Video Editor",
+    "id": "gr-bot-cooper",
+    "title": "Cooper",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/video-editor",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/cooper",
     "source": "Grok Bot Marketplace",
-    "credit": "Ethan Ng",
+    "credit": "Tommy Hansen",
     "seen": "2026-12-12"
   },
   {
@@ -4061,14 +4061,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-distro-bot",
-    "title": "Distro Bot",
+    "id": "gr-bot-video-editor",
+    "title": "Video Editor",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/distro-bot",
+    "url": "https://grok.com/marketplace/bots/video-editor",
     "source": "Grok Bot Marketplace",
-    "credit": "Shub Gaur",
+    "credit": "Ethan Ng",
     "seen": "2026-12-12"
   },
   {
@@ -4095,12 +4095,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sell-bot",
-    "title": "Sell Bot",
+    "id": "gr-bot-distro-bot",
+    "title": "Distro Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/sell-bot",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/distro-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Shub Gaur",
     "seen": "2026-12-12"
@@ -4129,12 +4129,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pfp-bot",
-    "title": "Pfp Bot",
+    "id": "gr-bot-sell-bot",
+    "title": "Sell Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/pfp-bot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/sell-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Shub Gaur",
     "seen": "2026-12-12"
@@ -4163,12 +4163,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-import-bot",
-    "title": "Import Bot",
+    "id": "gr-bot-pfp-bot",
+    "title": "Pfp Bot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/import-bot",
+    "url": "https://grok.com/marketplace/bots/pfp-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Shub Gaur",
     "seen": "2026-12-12"
@@ -4195,12 +4195,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-stalk-bot",
-    "title": "Stalk Bot",
+    "id": "gr-bot-import-bot",
+    "title": "Import Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/stalk-bot",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/import-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Shub Gaur",
     "seen": "2026-12-12"
@@ -4229,14 +4229,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-ebr-value-deck-builder",
-    "title": "EBR & Value Deck Builder",
+    "id": "gr-bot-stalk-bot",
+    "title": "Stalk Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/ebr-value-deck-builder",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/stalk-bot",
     "source": "Grok Bot Marketplace",
-    "credit": "Krista Letz",
+    "credit": "Shub Gaur",
     "seen": "2026-12-12"
   },
   {
@@ -4263,12 +4263,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-signal-prospector",
-    "title": "Signal Prospector",
+    "id": "gr-bot-ebr-value-deck-builder",
+    "title": "EBR & Value Deck Builder",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/signal-prospector",
+    "url": "https://grok.com/marketplace/bots/ebr-value-deck-builder",
     "source": "Grok Bot Marketplace",
     "credit": "Krista Letz",
     "seen": "2026-12-12"
@@ -4297,14 +4297,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-call-follow-ups",
-    "title": "Call Follow-Ups",
+    "id": "gr-bot-signal-prospector",
+    "title": "Signal Prospector",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/call-follow-ups",
+    "url": "https://grok.com/marketplace/bots/signal-prospector",
     "source": "Grok Bot Marketplace",
-    "credit": "Daniel Brill",
+    "credit": "Krista Letz",
     "seen": "2026-12-12"
   },
   {
@@ -4331,14 +4331,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-apple-search-ads-review",
-    "title": "Apple Search Ads Review",
+    "id": "gr-bot-call-follow-ups",
+    "title": "Call Follow-Ups",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/apple-search-ads-review",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/call-follow-ups",
     "source": "Grok Bot Marketplace",
-    "credit": "Chris Everett",
+    "credit": "Daniel Brill",
     "seen": "2026-12-12"
   },
   {
@@ -4365,14 +4365,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-hiring-activity-monitor",
-    "title": "Hiring Signals",
+    "id": "gr-bot-apple-search-ads-review",
+    "title": "Apple Search Ads Review",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/hiring-activity-monitor",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/apple-search-ads-review",
     "source": "Grok Bot Marketplace",
-    "credit": "Simon Lackowski",
+    "credit": "Chris Everett",
     "seen": "2026-12-12"
   },
   {
@@ -4387,14 +4387,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-warm-intro-finder",
-    "title": "GTM Connections",
+    "id": "gr-bot-hiring-activity-monitor",
+    "title": "Hiring Signals",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/warm-intro-finder",
+    "url": "https://grok.com/marketplace/bots/hiring-activity-monitor",
     "source": "Grok Bot Marketplace",
-    "credit": "Brian Joseph",
+    "credit": "Simon Lackowski",
     "seen": "2026-12-12"
   },
   {
@@ -4409,14 +4409,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pipeline-health-and-forecast",
-    "title": "Pipeline Pulse",
+    "id": "gr-bot-warm-intro-finder",
+    "title": "GTM Connections",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/pipeline-health-and-forecast",
+    "url": "https://grok.com/marketplace/bots/warm-intro-finder",
     "source": "Grok Bot Marketplace",
-    "credit": "Krista Letz",
+    "credit": "Brian Joseph",
     "seen": "2026-12-12"
   },
   {
@@ -4431,14 +4431,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-deal-qualification",
-    "title": "Deal Inspector",
+    "id": "gr-bot-pipeline-health-and-forecast",
+    "title": "Pipeline Pulse",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/deal-qualification",
+    "url": "https://grok.com/marketplace/bots/pipeline-health-and-forecast",
     "source": "Grok Bot Marketplace",
-    "credit": "Jon Grigull",
+    "credit": "Krista Letz",
     "seen": "2026-12-12"
   },
   {
@@ -4453,14 +4453,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-prospector",
-    "title": "GTM Prospecting",
+    "id": "gr-bot-deal-qualification",
+    "title": "Deal Inspector",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/prospector",
+    "url": "https://grok.com/marketplace/bots/deal-qualification",
     "source": "Grok Bot Marketplace",
-    "credit": "Caro Scalercio",
+    "credit": "Jon Grigull",
     "seen": "2026-12-12"
   },
   {
@@ -4475,14 +4475,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-account-research",
-    "title": "GTM Account Research",
+    "id": "gr-bot-prospector",
+    "title": "GTM Prospecting",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/account-research",
+    "url": "https://grok.com/marketplace/bots/prospector",
     "source": "Grok Bot Marketplace",
-    "credit": "Stefan Markarian",
+    "credit": "Caro Scalercio",
     "seen": "2026-12-12"
   },
   {
@@ -4497,14 +4497,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-dial-bot",
-    "title": "dial bot",
+    "id": "gr-bot-account-research",
+    "title": "GTM Account Research",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/dial-bot",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/account-research",
     "source": "Grok Bot Marketplace",
-    "credit": "Matt Palmer",
+    "credit": "Stefan Markarian",
     "seen": "2026-12-12"
   },
   {
@@ -4519,12 +4519,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-skippy",
-    "title": "skippy",
+    "id": "gr-bot-dial-bot",
+    "title": "dial bot",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/skippy",
+    "url": "https://grok.com/marketplace/bots/dial-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Matt Palmer",
     "seen": "2026-12-12"
@@ -4541,12 +4541,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-writing-bot",
-    "title": "Writing Bot",
+    "id": "gr-bot-skippy",
+    "title": "skippy",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/writing-bot",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/skippy",
     "source": "Grok Bot Marketplace",
     "credit": "Matt Palmer",
     "seen": "2026-12-12"
@@ -4563,12 +4563,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-tech-demos",
-    "title": "Tech Demos",
+    "id": "gr-bot-writing-bot",
+    "title": "Writing Bot",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/tech-demos",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/writing-bot",
     "source": "Grok Bot Marketplace",
     "credit": "Matt Palmer",
     "seen": "2026-12-12"
@@ -4585,14 +4585,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-company-docs-q-a",
-    "title": "Company Docs Q&A",
+    "id": "gr-bot-tech-demos",
+    "title": "Tech Demos",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/company-docs-q-a",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/tech-demos",
     "source": "Grok Bot Marketplace",
-    "credit": "Anoop Baliga",
+    "credit": "Matt Palmer",
     "seen": "2026-12-12"
   },
   {
@@ -4607,14 +4607,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-customer-question-drafter",
-    "title": "Product Support Inbox Assistant",
+    "id": "gr-bot-frank",
+    "title": "Executive Assistant",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/customer-question-drafter",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/frank",
     "source": "Grok Bot Marketplace",
-    "credit": "Anoop Baliga",
+    "credit": "Natasha Kuo",
     "seen": "2026-12-12"
   },
   {
@@ -4629,12 +4629,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-customer-call-coach",
-    "title": "Customer Call Coach & Assistant",
+    "id": "gr-bot-company-docs-q-a",
+    "title": "Company Docs Q&A",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/customer-call-coach",
+    "url": "https://grok.com/marketplace/bots/company-docs-q-a",
     "source": "Grok Bot Marketplace",
     "credit": "Anoop Baliga",
     "seen": "2026-12-12"
@@ -4651,12 +4651,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-account-book",
-    "title": "Account Research Desk",
+    "id": "gr-bot-customer-question-drafter",
+    "title": "Product Support Inbox Assistant",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/account-book",
+    "url": "https://grok.com/marketplace/bots/customer-question-drafter",
     "source": "Grok Bot Marketplace",
     "credit": "Anoop Baliga",
     "seen": "2026-12-12"
@@ -4673,14 +4673,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-dan-lanning",
-    "title": "Partnerships Call Coach",
+    "id": "gr-bot-customer-call-coach",
+    "title": "Customer Call Coach & Assistant",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/dan-lanning",
+    "url": "https://grok.com/marketplace/bots/customer-call-coach",
     "source": "Grok Bot Marketplace",
-    "credit": "Jenna Nanpei",
+    "credit": "Anoop Baliga",
     "seen": "2026-12-12"
   },
   {
@@ -4695,14 +4695,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-leadsworth",
-    "title": "Lead Pipeline Desk",
+    "id": "gr-bot-account-book",
+    "title": "Account Research Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/leadsworth",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/account-book",
     "source": "Grok Bot Marketplace",
-    "credit": "Miguel Cruz",
+    "credit": "Anoop Baliga",
     "seen": "2026-12-12"
   },
   {
@@ -4717,14 +4717,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-tally",
-    "title": "Paid Media Report Desk",
+    "id": "gr-bot-dan-lanning",
+    "title": "Partnerships Call Coach",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/tally",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/dan-lanning",
     "source": "Grok Bot Marketplace",
-    "credit": "Miguel Cruz",
+    "credit": "Jenna Nanpei",
     "seen": "2026-12-12"
   },
   {
@@ -4739,14 +4739,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-luma-pages",
-    "title": "Luma Pages",
+    "id": "gr-bot-leadsworth",
+    "title": "Lead Pipeline Desk",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/luma-pages",
+    "url": "https://grok.com/marketplace/bots/leadsworth",
     "source": "Grok Bot Marketplace",
-    "credit": "Jenna Nanpei",
+    "credit": "Miguel Cruz",
     "seen": "2026-12-12"
   },
   {
@@ -4761,14 +4761,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-wtd",
-    "title": "WTD",
+    "id": "gr-bot-tally",
+    "title": "Paid Media Report Desk",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/wtd",
+    "url": "https://grok.com/marketplace/bots/tally",
     "source": "Grok Bot Marketplace",
-    "credit": "Jenna Nanpei",
+    "credit": "Miguel Cruz",
     "seen": "2026-12-12"
   },
   {
@@ -4783,12 +4783,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-event-producer",
-    "title": "Event Producer",
+    "id": "gr-bot-luma-pages",
+    "title": "Luma Pages",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/event-producer",
+    "url": "https://grok.com/marketplace/bots/luma-pages",
     "source": "Grok Bot Marketplace",
     "credit": "Jenna Nanpei",
     "seen": "2026-12-12"
@@ -4805,14 +4805,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-fuse",
-    "title": "Ad Spend Watch",
+    "id": "gr-bot-wtd",
+    "title": "WTD",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/fuse",
+    "url": "https://grok.com/marketplace/bots/wtd",
     "source": "Grok Bot Marketplace",
-    "credit": "Miguel Cruz",
+    "credit": "Jenna Nanpei",
     "seen": "2026-12-12"
   },
   {
@@ -4827,14 +4827,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-landing-page-copy-critic",
-    "title": "Landing Page Copy Critic",
+    "id": "gr-bot-event-producer",
+    "title": "Event Producer",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/landing-page-copy-critic",
+    "url": "https://grok.com/marketplace/bots/event-producer",
     "source": "Grok Bot Marketplace",
-    "credit": "Austen Allred",
+    "credit": "Jenna Nanpei",
     "seen": "2026-12-12"
   },
   {
@@ -4849,14 +4849,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-marketing-project-manager",
-    "title": "Project Manager",
+    "id": "gr-bot-fuse",
+    "title": "Ad Spend Watch",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/marketing-project-manager",
+    "url": "https://grok.com/marketplace/bots/fuse",
     "source": "Grok Bot Marketplace",
-    "credit": "Josh Kim",
+    "credit": "Miguel Cruz",
     "seen": "2026-12-12"
   },
   {
@@ -4871,14 +4871,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-marketing-analyst",
-    "title": "Marketing Analyst",
+    "id": "gr-bot-landing-page-copy-critic",
+    "title": "Landing Page Copy Critic",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/marketing-analyst",
+    "url": "https://grok.com/marketplace/bots/landing-page-copy-critic",
     "source": "Grok Bot Marketplace",
-    "credit": "Josh Kim",
+    "credit": "Austen Allred",
     "seen": "2026-12-12"
   },
   {
@@ -4893,12 +4893,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-performance-marketer",
-    "title": "Performance Marketer",
+    "id": "gr-bot-marketing-project-manager",
+    "title": "Project Manager",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/performance-marketer",
+    "url": "https://grok.com/marketplace/bots/marketing-project-manager",
     "source": "Grok Bot Marketplace",
     "credit": "Josh Kim",
     "seen": "2026-12-12"
@@ -4915,12 +4915,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-website-ops",
-    "title": "Website Ops",
+    "id": "gr-bot-marketing-analyst",
+    "title": "Marketing Analyst",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/website-ops",
+    "url": "https://grok.com/marketplace/bots/marketing-analyst",
     "source": "Grok Bot Marketplace",
     "credit": "Josh Kim",
     "seen": "2026-12-12"
@@ -4937,12 +4937,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-product-marketer",
-    "title": "Product Marketer",
+    "id": "gr-bot-performance-marketer",
+    "title": "Performance Marketer",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/product-marketer",
+    "url": "https://grok.com/marketplace/bots/performance-marketer",
     "source": "Grok Bot Marketplace",
     "credit": "Josh Kim",
     "seen": "2026-12-12"
@@ -4959,12 +4959,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-market-researcher",
-    "title": "Market Researcher",
+    "id": "gr-bot-website-ops",
+    "title": "Website Ops",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/market-researcher",
+    "url": "https://grok.com/marketplace/bots/website-ops",
     "source": "Grok Bot Marketplace",
     "credit": "Josh Kim",
     "seen": "2026-12-12"
@@ -4981,14 +4981,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-last30days",
-    "title": "last30days",
+    "id": "gr-bot-product-marketer",
+    "title": "Product Marketer",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/last30days",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/product-marketer",
     "source": "Grok Bot Marketplace",
-    "credit": "Matt Van Horn",
+    "credit": "Josh Kim",
     "seen": "2026-12-12"
   },
   {
@@ -5003,14 +5003,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-site-audit",
-    "title": "Site Audit",
+    "id": "gr-bot-market-researcher",
+    "title": "Market Researcher",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/site-audit",
+    "url": "https://grok.com/marketplace/bots/market-researcher",
     "source": "Grok Bot Marketplace",
-    "credit": "Shimecki",
+    "credit": "Josh Kim",
     "seen": "2026-12-12"
   },
   {
@@ -5025,14 +5025,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-x-brief",
-    "title": "X Brief",
+    "id": "gr-bot-last30days",
+    "title": "last30days",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/x-brief",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/last30days",
     "source": "Grok Bot Marketplace",
-    "credit": "Dan McAteer",
+    "credit": "Matt Van Horn",
     "seen": "2026-12-12"
   },
   {
@@ -5047,14 +5047,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-best-video-editor",
-    "title": "Video Edit Desk",
+    "id": "gr-bot-site-audit",
+    "title": "Site Audit",
     "platform": "Grok",
     "category": "机器人",
     "tags": "营销",
-    "url": "https://grok.com/marketplace/bots/best-video-editor",
+    "url": "https://grok.com/marketplace/bots/site-audit",
     "source": "Grok Bot Marketplace",
-    "credit": "X Freeze",
+    "credit": "Shimecki",
     "seen": "2026-12-12"
   },
   {
@@ -5069,14 +5069,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-alfred",
-    "title": "Alfred",
+    "id": "gr-bot-x-brief",
+    "title": "X Brief",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "运营",
-    "url": "https://grok.com/marketplace/bots/alfred",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/x-brief",
     "source": "Grok Bot Marketplace",
-    "credit": "Robin Delta",
+    "credit": "Dan McAteer",
     "seen": "2026-12-12"
   },
   {
@@ -5091,14 +5091,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-the-morning-newspaper",
-    "title": "The Morning Newspaper",
+    "id": "gr-bot-best-video-editor",
+    "title": "Video Edit Desk",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/the-morning-newspaper",
+    "tags": "营销",
+    "url": "https://grok.com/marketplace/bots/best-video-editor",
     "source": "Grok Bot Marketplace",
-    "credit": "Karen X. Cheng",
+    "credit": "X Freeze",
     "seen": "2026-12-12"
   },
   {
@@ -5113,14 +5113,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-chief-health",
-    "title": "Chief Health Officer",
+    "id": "gr-bot-alfred",
+    "title": "Alfred",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/chief-health",
+    "tags": "运营",
+    "url": "https://grok.com/marketplace/bots/alfred",
     "source": "Grok Bot Marketplace",
-    "credit": "AJAC",
+    "credit": "Robin Delta",
     "seen": "2026-12-12"
   },
   {
@@ -5135,14 +5135,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-deal-hunting",
-    "title": "Deal Hunting",
+    "id": "gr-bot-the-morning-newspaper",
+    "title": "The Morning Newspaper",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/deal-hunting",
+    "url": "https://grok.com/marketplace/bots/the-morning-newspaper",
     "source": "Grok Bot Marketplace",
-    "credit": "Shimecki",
+    "credit": "Karen X. Cheng",
     "seen": "2026-12-12"
   },
   {
@@ -5157,14 +5157,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-webby",
-    "title": "Webby",
+    "id": "gr-bot-chief-health",
+    "title": "Chief Health Officer",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/webby",
+    "url": "https://grok.com/marketplace/bots/chief-health",
     "source": "Grok Bot Marketplace",
-    "credit": "Farzad",
+    "credit": "AJAC",
     "seen": "2026-12-12"
   },
   {
@@ -5179,14 +5179,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-nyc-parent",
-    "title": "NYC Parent",
+    "id": "gr-bot-deal-hunting",
+    "title": "Deal Hunting",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/nyc-parent",
+    "url": "https://grok.com/marketplace/bots/deal-hunting",
     "source": "Grok Bot Marketplace",
-    "credit": "Dennison",
+    "credit": "Shimecki",
     "seen": "2026-12-12"
   },
   {
@@ -5201,14 +5201,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-love",
-    "title": "Love ❤️",
+    "id": "gr-bot-webby",
+    "title": "Webby",
     "platform": "Grok",
     "category": "机器人",
     "tags": "个人",
-    "url": "https://grok.com/marketplace/bots/love",
+    "url": "https://grok.com/marketplace/bots/webby",
     "source": "Grok Bot Marketplace",
-    "credit": "Danny Buck",
+    "credit": "Farzad",
     "seen": "2026-12-12"
   },
   {
@@ -5223,14 +5223,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-competitor-watching",
-    "title": "Competitor Watch",
+    "id": "gr-bot-nyc-parent",
+    "title": "NYC Parent",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/competitor-watching",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/nyc-parent",
     "source": "Grok Bot Marketplace",
-    "credit": "Shimecki",
+    "credit": "Dennison",
     "seen": "2026-12-12"
   },
   {
@@ -5245,14 +5245,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-product-idea-stress-test",
-    "title": "Product Idea Stress Test",
+    "id": "gr-bot-love",
+    "title": "Love ❤️",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/product-idea-stress-test",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/love",
     "source": "Grok Bot Marketplace",
-    "credit": "Hiten Shah",
+    "credit": "Danny Buck",
     "seen": "2026-12-12"
   },
   {
@@ -5267,14 +5267,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pitch-deck-coach",
-    "title": "Pitch Deck Coach",
+    "id": "gr-bot-competitor-watching",
+    "title": "Competitor Watch",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/pitch-deck-coach",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/competitor-watching",
     "source": "Grok Bot Marketplace",
-    "credit": "Hiten Shah",
+    "credit": "Shimecki",
     "seen": "2026-12-12"
   },
   {
@@ -5289,14 +5289,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sequencer",
-    "title": "Sequencer",
+    "id": "gr-bot-product-idea-stress-test",
+    "title": "Product Idea Stress Test",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/sequencer",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/product-idea-stress-test",
     "source": "Grok Bot Marketplace",
-    "credit": "Simon Lackowski",
+    "credit": "Hiten Shah",
     "seen": "2026-12-12"
   },
   {
@@ -5311,14 +5311,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-customer-stories",
-    "title": "Customer Proof Desk",
+    "id": "gr-bot-pitch-deck-coach",
+    "title": "Pitch Deck Coach",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/customer-stories",
+    "url": "https://grok.com/marketplace/bots/pitch-deck-coach",
     "source": "Grok Bot Marketplace",
-    "credit": "Anoop Baliga",
+    "credit": "Hiten Shah",
     "seen": "2026-12-12"
   },
   {
@@ -5333,6 +5333,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "gr-bot-sequencer",
+    "title": "Sequencer",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/sequencer",
+    "source": "Grok Bot Marketplace",
+    "credit": "Simon Lackowski",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-5cda1dac19c5eb87",
     "title": "Ask the Manual",
     "url": "https://aistudio.google.com/apps/bundled/ask_the_manual",
@@ -5341,6 +5352,17 @@
     "tags": "互动体验",
     "source": "Google AI Studio Gallery",
     "cover": "https://www.gstatic.com/aistudio/starter-apps/thumbnails/Ask_the_manual.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-customer-stories",
+    "title": "Customer Proof Desk",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/customer-stories",
+    "source": "Grok Bot Marketplace",
+    "credit": "Anoop Baliga",
     "seen": "2026-12-12"
   },
   {
