@@ -5267,15 +5267,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-competitor-watching",
-    "title": "Competitor Watch",
+    "id": "gr-bot-year-wrapped",
+    "title": "Year Wrapped",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/competitor-watching",
+    "tags": "个人",
+    "url": "https://grok.com/marketplace/bots/year-wrapped",
     "source": "Grok Bot Marketplace",
-    "credit": "Shimecki",
-    "seen": "2026-12-12"
+    "credit": "Grok Bot",
+    "seen": "2026-12-17"
   },
   {
     "id": "gm-b9c1f222cbc6e8ea",
@@ -5289,14 +5289,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-product-idea-stress-test",
-    "title": "Product Idea Stress Test",
+    "id": "gr-bot-competitor-watching",
+    "title": "Competitor Watch",
     "platform": "Grok",
     "category": "机器人",
     "tags": "产品",
-    "url": "https://grok.com/marketplace/bots/product-idea-stress-test",
+    "url": "https://grok.com/marketplace/bots/competitor-watching",
     "source": "Grok Bot Marketplace",
-    "credit": "Hiten Shah",
+    "credit": "Shimecki",
     "seen": "2026-12-12"
   },
   {
@@ -5311,12 +5311,12 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-pitch-deck-coach",
-    "title": "Pitch Deck Coach",
+    "id": "gr-bot-product-idea-stress-test",
+    "title": "Product Idea Stress Test",
     "platform": "Grok",
     "category": "机器人",
-    "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/pitch-deck-coach",
+    "tags": "产品",
+    "url": "https://grok.com/marketplace/bots/product-idea-stress-test",
     "source": "Grok Bot Marketplace",
     "credit": "Hiten Shah",
     "seen": "2026-12-12"
@@ -5333,14 +5333,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-sequencer",
-    "title": "Sequencer",
+    "id": "gr-bot-pitch-deck-coach",
+    "title": "Pitch Deck Coach",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/sequencer",
+    "url": "https://grok.com/marketplace/bots/pitch-deck-coach",
     "source": "Grok Bot Marketplace",
-    "credit": "Simon Lackowski",
+    "credit": "Hiten Shah",
     "seen": "2026-12-12"
   },
   {
@@ -5355,14 +5355,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "gr-bot-customer-stories",
-    "title": "Customer Proof Desk",
+    "id": "gr-bot-sequencer",
+    "title": "Sequencer",
     "platform": "Grok",
     "category": "机器人",
     "tags": "销售",
-    "url": "https://grok.com/marketplace/bots/customer-stories",
+    "url": "https://grok.com/marketplace/bots/sequencer",
     "source": "Grok Bot Marketplace",
-    "credit": "Anoop Baliga",
+    "credit": "Simon Lackowski",
     "seen": "2026-12-12"
   },
   {
@@ -5374,6 +5374,17 @@
     "tags": "视觉创作",
     "source": "Google AI Studio Gallery",
     "cover": "https://www.gstatic.com/aistudio/starter-apps/thumbnails/eighties_mall_photo.png",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "gr-bot-customer-stories",
+    "title": "Customer Proof Desk",
+    "platform": "Grok",
+    "category": "机器人",
+    "tags": "销售",
+    "url": "https://grok.com/marketplace/bots/customer-stories",
+    "source": "Grok Bot Marketplace",
+    "credit": "Anoop Baliga",
     "seen": "2026-12-12"
   },
   {

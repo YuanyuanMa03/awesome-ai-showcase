@@ -1,8 +1,8 @@
 # Grok
 
-[All platforms · 全部平台](../README.md)  /  [View 159 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=Grok)
+[All platforms · 全部平台](../README.md)  /  [View 160 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=Grok)
 
-[Bots 96](#bots) · [Games 4](#games) · [Plugins 9](#plugins) · [Templates 50](#templates)
+[Bots 97](#bots) · [Games 4](#games) · [Plugins 9](#plugins) · [Templates 50](#templates)
 
 A **Collection** link opens the platform section. Search for the title there. Some destinations require sign-in.
 
@@ -105,6 +105,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 - [Writing Bot](https://grok.com/marketplace/bots/writing-bot)
 - [WTD](https://grok.com/marketplace/bots/wtd)
 - [X Brief](https://grok.com/marketplace/bots/x-brief)
+- [Year Wrapped](https://grok.com/marketplace/bots/year-wrapped)
 - [Your 2027 Jumpstart Bot](https://grok.com/marketplace/bots/2027-jumpstart-bot)
 
 ## Games
