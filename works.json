@@ -1846,16 +1846,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-void-explorer",
+    "id": "oa-slopwater",
     "platform": "ChatGPT",
-    "title": "Void Explorer",
-    "url": "https://developers.openai.com/showcase/void-explorer",
+    "title": "Slopwater",
+    "url": "https://developers.openai.com/showcase/slopwater",
     "category": "游戏",
     "tags": "互动体验",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/void-explorer/launch-cover-four-wing.webp",
-    "seen": "2026-12-12"
+    "source": "OpenAI Showcase · 社区",
+    "cover": "https://developers.openai.com/showcase/slopwater/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-28c27fbcf8a7a989",
@@ -1882,16 +1881,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-sunwake",
+    "id": "oa-linea-gt",
     "platform": "ChatGPT",
-    "title": "Sunwake",
-    "url": "https://developers.openai.com/showcase/sunwake",
+    "title": "Linea GT",
+    "url": "https://developers.openai.com/showcase/linea-gt",
     "category": "游戏",
     "tags": "互动体验",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/sunwake/gameplay-sailing.webp",
-    "seen": "2026-12-12"
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Blender。",
+    "cover": "https://developers.openai.com/showcase/linea-gt/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-d9797a852a2e7010",
@@ -1918,16 +1917,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-little-ritual",
+    "id": "oa-parkbound",
     "platform": "ChatGPT",
-    "title": "Little Ritual",
-    "url": "https://developers.openai.com/showcase/little-ritual",
+    "title": "Parkbound",
+    "url": "https://developers.openai.com/showcase/parkbound",
     "category": "游戏",
     "tags": "互动体验",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、Three.js、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/little-ritual/cover-generated-sep4.webp",
-    "seen": "2026-12-12"
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Godot。",
+    "cover": "https://developers.openai.com/showcase/parkbound/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-d7a57f2d5fdbcf33",
@@ -1954,15 +1953,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-glass-towers",
+    "id": "oa-void-explorer",
     "platform": "ChatGPT",
-    "title": "Glass Towers",
-    "url": "https://developers.openai.com/showcase/glass-towers",
+    "title": "Void Explorer",
+    "url": "https://developers.openai.com/showcase/void-explorer",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript、Three.js。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-glass-towers.webp",
+    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/void-explorer/launch-cover-four-wing.webp",
     "seen": "2026-12-12"
   },
   {
@@ -1990,14 +1989,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-minitown",
+    "id": "oa-sunwake",
     "platform": "ChatGPT",
-    "title": "MiniTown",
-    "url": "https://developers.openai.com/showcase/minitown",
+    "title": "Sunwake",
+    "url": "https://developers.openai.com/showcase/sunwake",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-minitown.webp",
+    "note": "项目使用了 TypeScript、Three.js、WebGL、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/sunwake/gameplay-sailing.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2025,15 +2025,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-hollowflux",
+    "id": "oa-little-ritual",
     "platform": "ChatGPT",
-    "title": "Hollowflux",
-    "url": "https://developers.openai.com/showcase/hollowflux",
+    "title": "Little Ritual",
+    "url": "https://developers.openai.com/showcase/little-ritual",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、WebGL、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/hollowflux/final.webp",
+    "note": "项目使用了 TypeScript、Three.js、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/little-ritual/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2061,14 +2061,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-escapement",
+    "id": "oa-glass-towers",
     "platform": "ChatGPT",
-    "title": "Escapement",
-    "url": "https://developers.openai.com/showcase/escapement",
+    "title": "Glass Towers",
+    "url": "https://developers.openai.com/showcase/glass-towers",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/escapement/gallery-cover.webp",
+    "note": "项目使用了 React、TypeScript、Three.js。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-glass-towers.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2096,15 +2097,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-paris-atlas",
+    "id": "oa-minitown",
     "platform": "ChatGPT",
-    "title": "Paris Atlas",
-    "url": "https://developers.openai.com/showcase/paris-atlas",
+    "title": "MiniTown",
+    "url": "https://developers.openai.com/showcase/minitown",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js、Blender。",
-    "cover": "https://developers.openai.com/showcase/paris-atlas/gallery-cover.webp",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-minitown.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2132,15 +2132,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-notre-damn",
+    "id": "oa-hollowflux",
     "platform": "ChatGPT",
-    "title": "Notre Damn",
-    "url": "https://developers.openai.com/showcase/notre-damn",
+    "title": "Hollowflux",
+    "url": "https://developers.openai.com/showcase/hollowflux",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、Three.js、WebGL。",
-    "cover": "https://developers.openai.com/showcase/notre-damn/gallery-cover.webp",
+    "note": "项目使用了 TypeScript、WebGL、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/hollowflux/final.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2167,15 +2167,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-forest-walks",
+    "id": "oa-escapement",
     "platform": "ChatGPT",
-    "title": "Forest Walks",
-    "url": "https://developers.openai.com/showcase/forest-walks",
+    "title": "Escapement",
+    "url": "https://developers.openai.com/showcase/escapement",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、Three.js、WebGL、Blender、Web Audio API。",
-    "cover": "https://developers.openai.com/showcase/forest-walks/gallery-cover.webp",
+    "cover": "https://developers.openai.com/showcase/escapement/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2202,14 +2201,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-light-and-matter",
+    "id": "oa-paris-atlas",
     "platform": "ChatGPT",
-    "title": "Light & Matter",
-    "url": "https://developers.openai.com/showcase/light-and-matter",
+    "title": "Paris Atlas",
+    "url": "https://developers.openai.com/showcase/paris-atlas",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/light-and-matter/gallery-cover.webp",
+    "note": "项目使用了 Three.js、Blender。",
+    "cover": "https://developers.openai.com/showcase/paris-atlas/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2237,15 +2237,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-dot-rumble",
+    "id": "oa-notre-damn",
     "platform": "ChatGPT",
-    "title": "Dot Rumble",
-    "url": "https://developers.openai.com/showcase/dot-rumble",
+    "title": "Notre Damn",
+    "url": "https://developers.openai.com/showcase/notre-damn",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/dot-rumble/gallery-cover.webp",
+    "note": "项目使用了 JavaScript、Three.js、WebGL。",
+    "cover": "https://developers.openai.com/showcase/notre-damn/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2272,15 +2272,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-velocity-loop",
+    "id": "oa-forest-walks",
     "platform": "ChatGPT",
-    "title": "Velocity Loop",
-    "url": "https://developers.openai.com/showcase/velocity-loop",
+    "title": "Forest Walks",
+    "url": "https://developers.openai.com/showcase/forest-walks",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript、Three.js。",
-    "cover": "https://developers.openai.com/showcase/velocity-loop/cover-generated-sep4.webp",
+    "note": "项目使用了 JavaScript、Three.js、WebGL、Blender、Web Audio API。",
+    "cover": "https://developers.openai.com/showcase/forest-walks/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2307,15 +2307,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-abyssal-bioluminescent-ecosystem",
+    "id": "oa-light-and-matter",
     "platform": "ChatGPT",
-    "title": "Abyssal",
-    "url": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem",
+    "title": "Light & Matter",
+    "url": "https://developers.openai.com/showcase/light-and-matter",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem/cover-generated-sep4.webp",
+    "cover": "https://developers.openai.com/showcase/light-and-matter/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2342,15 +2341,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-impossible-kinetic-architecture",
+    "id": "oa-dot-rumble",
     "platform": "ChatGPT",
-    "title": "Clockwork Observatory",
-    "url": "https://developers.openai.com/showcase/impossible-kinetic-architecture",
+    "title": "Dot Rumble",
+    "url": "https://developers.openai.com/showcase/dot-rumble",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/impossible-kinetic-architecture/cover-generated-sep4.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/dot-rumble/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2377,15 +2376,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-living-cell-cross-section",
+    "id": "oa-velocity-loop",
     "platform": "ChatGPT",
-    "title": "Living Cell",
-    "url": "https://developers.openai.com/showcase/living-cell-cross-section",
+    "title": "Velocity Loop",
+    "url": "https://developers.openai.com/showcase/velocity-loop",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/living-cell-cross-section/cover-generated-sep4.webp",
+    "note": "项目使用了 React、TypeScript、Three.js。",
+    "cover": "https://developers.openai.com/showcase/velocity-loop/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2412,15 +2411,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-physics-museum",
+    "id": "oa-abyssal-bioluminescent-ecosystem",
     "platform": "ChatGPT",
-    "title": "Physics museum",
-    "url": "https://developers.openai.com/showcase/physics-museum",
+    "title": "Abyssal",
+    "url": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem",
     "category": "游戏",
-    "tags": "教育",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React、Three.js、Blender。",
-    "cover": "https://developers.openai.com/showcase/physics-museum/cover-generated-sep4.webp",
+    "note": "项目使用了 CSS、JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/abyssal-bioluminescent-ecosystem/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2447,15 +2446,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-tidegarden",
+    "id": "oa-impossible-kinetic-architecture",
     "platform": "ChatGPT",
-    "title": "Tidegarden",
-    "url": "https://developers.openai.com/showcase/tidegarden",
+    "title": "Clockwork Observatory",
+    "url": "https://developers.openai.com/showcase/impossible-kinetic-architecture",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Blender。",
-    "cover": "https://developers.openai.com/showcase/tidegarden/cover-generated.webp",
+    "note": "项目使用了 CSS、JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/impossible-kinetic-architecture/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2482,15 +2481,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-asterism",
+    "id": "oa-living-cell-cross-section",
     "platform": "ChatGPT",
-    "title": "Asterism",
-    "url": "https://developers.openai.com/showcase/asterism",
+    "title": "Living Cell",
+    "url": "https://developers.openai.com/showcase/living-cell-cross-section",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、React。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-asterism.webp",
+    "note": "项目使用了 CSS、JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/living-cell-cross-section/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2517,15 +2516,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-codex-pet-arena",
+    "id": "oa-physics-museum",
     "platform": "ChatGPT",
-    "title": "Codex Pet Arena",
-    "url": "https://developers.openai.com/showcase/codex-pet-arena",
+    "title": "Physics museum",
+    "url": "https://developers.openai.com/showcase/physics-museum",
     "category": "游戏",
-    "tags": "互动体验",
+    "tags": "教育",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React。",
-    "cover": "https://developers.openai.com/showcase/codex-pet-arena.webp",
+    "note": "项目使用了 TypeScript、React、Three.js、Blender。",
+    "cover": "https://developers.openai.com/showcase/physics-museum/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2552,15 +2551,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-backroom-center-corrupted",
+    "id": "oa-tidegarden",
     "platform": "ChatGPT",
-    "title": "Backroom Center: Corrupted",
-    "url": "https://developers.openai.com/showcase/backroom-center-corrupted",
+    "title": "Tidegarden",
+    "url": "https://developers.openai.com/showcase/tidegarden",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-backroom-center-corrupted.webp",
+    "note": "项目使用了 Blender。",
+    "cover": "https://developers.openai.com/showcase/tidegarden/cover-generated.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2587,15 +2586,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-phantasy-codex-adventure",
+    "id": "oa-asterism",
     "platform": "ChatGPT",
-    "title": "Phantasy Codex Adventure",
-    "url": "https://developers.openai.com/showcase/phantasy-codex-adventure",
+    "title": "Asterism",
+    "url": "https://developers.openai.com/showcase/asterism",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-phantasy-codex-adventure.webp",
+    "note": "项目使用了 Next.js、React。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-asterism.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2622,15 +2621,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-tiny-rails-rollercoaster",
+    "id": "oa-codex-pet-arena",
     "platform": "ChatGPT",
-    "title": "Tiny Rails Rollercoaster",
-    "url": "https://developers.openai.com/showcase/tiny-rails-rollercoaster",
+    "title": "Codex Pet Arena",
+    "url": "https://developers.openai.com/showcase/codex-pet-arena",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Three.js。",
-    "cover": "https://developers.openai.com/showcase/tiny-rails-rollercoaster/cover-generated-sep4.webp",
+    "note": "项目使用了 React。",
+    "cover": "https://developers.openai.com/showcase/codex-pet-arena.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2657,15 +2656,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-paper-glider",
+    "id": "oa-backroom-center-corrupted",
     "platform": "ChatGPT",
-    "title": "Paper Glider",
-    "url": "https://developers.openai.com/showcase/paper-glider",
+    "title": "Backroom Center: Corrupted",
+    "url": "https://developers.openai.com/showcase/backroom-center-corrupted",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 JavaScript、WebGL。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-paper-glider.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-backroom-center-corrupted.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2691,14 +2690,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-time-to-fly",
+    "id": "oa-phantasy-codex-adventure",
     "platform": "ChatGPT",
-    "title": "Time to Fly",
-    "url": "https://developers.openai.com/showcase/time-to-fly",
+    "title": "Phantasy Codex Adventure",
+    "url": "https://developers.openai.com/showcase/phantasy-codex-adventure",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/time-to-fly.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-phantasy-codex-adventure.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2724,15 +2724,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-brick-platformer",
+    "id": "oa-tiny-rails-rollercoaster",
     "platform": "ChatGPT",
-    "title": "Brick Platformer",
-    "url": "https://developers.openai.com/showcase/brick-platformer",
+    "title": "Tiny Rails Rollercoaster",
+    "url": "https://developers.openai.com/showcase/tiny-rails-rollercoaster",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/brick-platformer.webp",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/tiny-rails-rollercoaster/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2758,15 +2758,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-turn-based-rpg",
+    "id": "oa-paper-glider",
     "platform": "ChatGPT",
-    "title": "Turn-based RPG",
-    "url": "https://developers.openai.com/showcase/turn-based-rpg",
+    "title": "Paper Glider",
+    "url": "https://developers.openai.com/showcase/paper-glider",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/trpg.webp",
+    "note": "项目使用了 JavaScript、WebGL。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-paper-glider.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2792,15 +2792,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-rift-vox",
+    "id": "oa-time-to-fly",
     "platform": "ChatGPT",
-    "title": "Neon FPS",
-    "url": "https://developers.openai.com/showcase/rift-vox",
+    "title": "Time to Fly",
+    "url": "https://developers.openai.com/showcase/time-to-fly",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/neon-fps.webp",
+    "cover": "https://developers.openai.com/showcase/time-to-fly.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2826,15 +2825,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-theme-park-builder",
+    "id": "oa-brick-platformer",
     "platform": "ChatGPT",
-    "title": "Theme Park Builder",
-    "url": "https://developers.openai.com/showcase/theme-park-builder",
+    "title": "Brick Platformer",
+    "url": "https://developers.openai.com/showcase/brick-platformer",
     "category": "游戏",
     "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/theme-park.webp",
+    "cover": "https://developers.openai.com/showcase/brick-platformer.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2860,15 +2859,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-the-little-door",
+    "id": "oa-turn-based-rpg",
     "platform": "ChatGPT",
-    "title": "The Little Door",
-    "url": "https://developers.openai.com/showcase/the-little-door",
-    "category": "影像",
-    "tags": "创作工具",
+    "title": "Turn-based RPG",
+    "url": "https://developers.openai.com/showcase/turn-based-rpg",
+    "category": "游戏",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Metal。",
-    "cover": "https://developers.openai.com/showcase/the-little-door/passage.webp",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/trpg.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2894,15 +2893,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-zupp",
+    "id": "oa-rift-vox",
     "platform": "ChatGPT",
-    "title": "ZUPP",
-    "url": "https://developers.openai.com/showcase/zupp",
-    "category": "网站",
-    "tags": "落地页",
+    "title": "Neon FPS",
+    "url": "https://developers.openai.com/showcase/rift-vox",
+    "category": "游戏",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/zupp/cover.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/neon-fps.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2928,15 +2927,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-pli-pli",
+    "id": "oa-theme-park-builder",
     "platform": "ChatGPT",
-    "title": "Pli Pli",
-    "url": "https://developers.openai.com/showcase/pli-pli",
-    "category": "网站",
-    "tags": "落地页",
+    "title": "Theme Park Builder",
+    "url": "https://developers.openai.com/showcase/theme-park-builder",
+    "category": "游戏",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/pli-pli/cover.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/theme-park.webp",
     "seen": "2026-12-12"
   },
   {
@@ -2962,16 +2961,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-lupo-loco",
+    "id": "oa-the-bell-fishers",
     "platform": "ChatGPT",
-    "title": "Lupo Loco",
-    "url": "https://developers.openai.com/showcase/lupo-loco",
-    "category": "网站",
-    "tags": "落地页",
+    "title": "The Bell Fishers",
+    "url": "https://developers.openai.com/showcase/the-bell-fishers",
+    "category": "影像",
+    "tags": "创作工具",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/lupo-loco/cover.webp",
-    "seen": "2026-12-12"
+    "note": "项目使用了 Metal。",
+    "cover": "https://developers.openai.com/showcase/the-bell-fishers/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-6be4b7e7cbb26572",
@@ -2996,15 +2995,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-petal-to-the-metal",
+    "id": "oa-the-little-door",
     "platform": "ChatGPT",
-    "title": "Petal to the Metal",
-    "url": "https://developers.openai.com/showcase/petal-to-the-metal",
-    "category": "网站",
-    "tags": "落地页",
+    "title": "The Little Door",
+    "url": "https://developers.openai.com/showcase/the-little-door",
+    "category": "影像",
+    "tags": "创作工具",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/petal-to-the-metal/cover.webp",
+    "note": "项目使用了 Metal。",
+    "cover": "https://developers.openai.com/showcase/the-little-door/passage.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3030,16 +3029,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-coffee-sheep",
+    "id": "oa-twelve-steps-from-the-sea",
     "platform": "ChatGPT",
-    "title": "Coffee Sheep",
-    "url": "https://developers.openai.com/showcase/coffee-sheep",
-    "category": "网站",
-    "tags": "落地页",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/coffee-sheep/cover.webp",
-    "seen": "2026-12-12"
+    "title": "Twelve Steps from the Sea",
+    "url": "https://developers.openai.com/showcase/twelve-steps-from-the-sea",
+    "category": "影像",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Metal。",
+    "cover": "https://developers.openai.com/showcase/twelve-steps-from-the-sea/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-f7c62ebeef6c5b41",
@@ -3064,16 +3063,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-lido-luna",
+    "id": "oa-yule-studio",
     "platform": "ChatGPT",
-    "title": "Lido Luna",
-    "url": "https://developers.openai.com/showcase/lido-luna",
-    "category": "网站",
-    "tags": "落地页",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/lido-luna/cover.webp",
-    "seen": "2026-12-12"
+    "title": "Yule Studio",
+    "url": "https://developers.openai.com/showcase/yule-studio",
+    "category": "影像",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Blender、Python、Metal。",
+    "cover": "https://developers.openai.com/showcase/yule-studio/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-340113899cc0906b",
@@ -3098,16 +3097,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-the-plot-thickens",
+    "id": "oa-silk",
     "platform": "ChatGPT",
-    "title": "The Plot Thickens",
-    "url": "https://developers.openai.com/showcase/the-plot-thickens",
-    "category": "网站",
-    "tags": "落地页",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 CSS、JavaScript。",
-    "cover": "https://developers.openai.com/showcase/the-plot-thickens/cover.webp",
-    "seen": "2026-12-12"
+    "title": "Silk",
+    "url": "https://developers.openai.com/showcase/silk",
+    "category": "影像",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 社区",
+    "cover": "https://developers.openai.com/showcase/silk/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-ca5fedfc571e407a",
@@ -3132,16 +3130,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-field-day",
+    "id": "oa-a-river-of-light",
     "platform": "ChatGPT",
-    "title": "Field Day",
-    "url": "https://developers.openai.com/showcase/field-day",
-    "category": "网站",
-    "tags": "电商",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-field-day.webp",
-    "seen": "2026-12-12"
+    "title": "A River of Light",
+    "url": "https://developers.openai.com/showcase/a-river-of-light",
+    "category": "影像",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Python。",
+    "cover": "https://developers.openai.com/showcase/a-river-of-light/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-a62ea81e4b8ca5be",
@@ -3166,15 +3164,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-kiln",
+    "id": "oa-zupp",
     "platform": "ChatGPT",
-    "title": "Kiln",
-    "url": "https://developers.openai.com/showcase/kiln",
+    "title": "ZUPP",
+    "url": "https://developers.openai.com/showcase/zupp",
     "category": "网站",
-    "tags": "电商",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、Three.js。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-kiln.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/zupp/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3200,15 +3198,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-scent-cartography",
+    "id": "oa-pli-pli",
     "platform": "ChatGPT",
-    "title": "Scent Cartography",
-    "url": "https://developers.openai.com/showcase/scent-cartography",
+    "title": "Pli Pli",
+    "url": "https://developers.openai.com/showcase/pli-pli",
     "category": "网站",
-    "tags": "电商",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 React、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/gpt-5-6-scent-cartography.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/pli-pli/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3234,14 +3232,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-imac-g3-in-motion",
+    "id": "oa-lupo-loco",
     "platform": "ChatGPT",
-    "title": "iMac G3 in Motion",
-    "url": "https://developers.openai.com/showcase/imac-g3-in-motion",
+    "title": "Lupo Loco",
+    "url": "https://developers.openai.com/showcase/lupo-loco",
     "category": "网站",
-    "tags": "互动体验",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/imac-g3-in-motion/gallery-cover.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/lupo-loco/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3267,15 +3266,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-below-the-surface",
+    "id": "oa-petal-to-the-metal",
     "platform": "ChatGPT",
-    "title": "Below the Surface",
-    "url": "https://developers.openai.com/showcase/below-the-surface",
+    "title": "Petal to the Metal",
+    "url": "https://developers.openai.com/showcase/petal-to-the-metal",
     "category": "网站",
     "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React。",
-    "cover": "https://developers.openai.com/showcase/below-the-surface/cover.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/petal-to-the-metal/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3301,15 +3300,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-courtyard-house",
+    "id": "oa-coffee-sheep",
     "platform": "ChatGPT",
-    "title": "Courtyard House",
-    "url": "https://developers.openai.com/showcase/courtyard-house",
+    "title": "Coffee Sheep",
+    "url": "https://developers.openai.com/showcase/coffee-sheep",
     "category": "网站",
     "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React、Three.js。",
-    "cover": "https://developers.openai.com/showcase/courtyard-house/cover-generated-sep4.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/coffee-sheep/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3335,15 +3334,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-ridge-pack",
+    "id": "oa-lido-luna",
     "platform": "ChatGPT",
-    "title": "Ridge Pack",
-    "url": "https://developers.openai.com/showcase/ridge-pack",
+    "title": "Lido Luna",
+    "url": "https://developers.openai.com/showcase/lido-luna",
     "category": "网站",
     "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React、Three.js。",
-    "cover": "https://developers.openai.com/showcase/ridge-pack/cover-generated-sep4.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/lido-luna/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3369,15 +3368,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-tidal-house",
+    "id": "oa-the-plot-thickens",
     "platform": "ChatGPT",
-    "title": "Tidal House",
-    "url": "https://developers.openai.com/showcase/tidal-house",
+    "title": "The Plot Thickens",
+    "url": "https://developers.openai.com/showcase/the-plot-thickens",
     "category": "网站",
     "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React、Three.js。",
-    "cover": "https://developers.openai.com/showcase/tidal-house/cover.webp",
+    "note": "项目使用了 CSS、JavaScript。",
+    "cover": "https://developers.openai.com/showcase/the-plot-thickens/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3403,16 +3402,16 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-type-field",
+    "id": "oa-lab-pocket-computer",
     "platform": "ChatGPT",
-    "title": "Type Field",
-    "url": "https://developers.openai.com/showcase/type-field",
+    "title": "LAB Pocket Computer",
+    "url": "https://developers.openai.com/showcase/lab-pocket-computer",
     "category": "网站",
     "tags": "落地页",
-    "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 TypeScript、React。",
-    "cover": "https://developers.openai.com/showcase/type-field/cover.webp",
-    "seen": "2026-12-12"
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 Three.js。",
+    "cover": "https://developers.openai.com/showcase/lab-pocket-computer/cover.webp",
+    "seen": "2026-12-18"
   },
   {
     "id": "gm-b5f9814812c9e307",
@@ -3437,14 +3436,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-watchmaker-landing-page",
+    "id": "oa-field-day",
     "platform": "ChatGPT",
-    "title": "Watchmaker Landing Page",
-    "url": "https://developers.openai.com/showcase/watchmaker-landing-page",
+    "title": "Field Day",
+    "url": "https://developers.openai.com/showcase/field-day",
     "category": "网站",
     "tags": "电商",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/watchmaker-landing-page.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-field-day.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3470,15 +3470,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-forged-in-silence",
+    "id": "oa-kiln",
     "platform": "ChatGPT",
-    "title": "Forged in Silence",
-    "url": "https://developers.openai.com/showcase/forged-in-silence",
+    "title": "Kiln",
+    "url": "https://developers.openai.com/showcase/kiln",
     "category": "网站",
     "tags": "电商",
-    "source": "OpenAI Showcase · 社区",
+    "source": "OpenAI Showcase · 官方",
     "note": "项目使用了 React、Three.js。",
-    "cover": "https://developers.openai.com/showcase/forged-in-silence.webp",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-kiln.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3504,14 +3504,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-arcade-landing-page",
+    "id": "oa-scent-cartography",
     "platform": "ChatGPT",
-    "title": "Arcade Bar Landing Page",
-    "url": "https://developers.openai.com/showcase/arcade-landing-page",
+    "title": "Scent Cartography",
+    "url": "https://developers.openai.com/showcase/scent-cartography",
     "category": "网站",
-    "tags": "落地页",
+    "tags": "电商",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/arcade-pinball-bar.webp",
+    "note": "项目使用了 React、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/gpt-5-6-scent-cartography.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3537,14 +3538,14 @@
     "seen": "2026-12-15"
   },
   {
-    "id": "oa-coffee-house-landing-page",
+    "id": "oa-imac-g3-in-motion",
     "platform": "ChatGPT",
-    "title": "Cold Brew House Landing Page",
-    "url": "https://developers.openai.com/showcase/coffee-house-landing-page",
+    "title": "iMac G3 in Motion",
+    "url": "https://developers.openai.com/showcase/imac-g3-in-motion",
     "category": "网站",
-    "tags": "落地页",
+    "tags": "互动体验",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/cold-brew-house.webp",
+    "cover": "https://developers.openai.com/showcase/imac-g3-in-motion/gallery-cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3570,15 +3571,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-e-commerce-website",
+    "id": "oa-below-the-surface",
     "platform": "ChatGPT",
-    "title": "E-commerce website",
-    "url": "https://developers.openai.com/showcase/e-commerce-website",
+    "title": "Below the Surface",
+    "url": "https://developers.openai.com/showcase/below-the-surface",
     "category": "网站",
-    "tags": "电商",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/ecommerce.webp",
+    "note": "项目使用了 TypeScript、React。",
+    "cover": "https://developers.openai.com/showcase/below-the-surface/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3604,14 +3605,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-trips",
+    "id": "oa-courtyard-house",
     "platform": "ChatGPT",
-    "title": "Trips",
-    "url": "https://developers.openai.com/showcase/trips",
-    "category": "开发示例",
-    "tags": "效率",
+    "title": "Courtyard House",
+    "url": "https://developers.openai.com/showcase/courtyard-house",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/trips/cover.webp",
+    "note": "项目使用了 TypeScript、React、Three.js。",
+    "cover": "https://developers.openai.com/showcase/courtyard-house/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3637,14 +3639,15 @@
     "seen": "2026-12-15"
   },
   {
-    "id": "oa-tempo",
+    "id": "oa-ridge-pack",
     "platform": "ChatGPT",
-    "title": "Tempo",
-    "url": "https://developers.openai.com/showcase/tempo",
-    "category": "开发示例",
-    "tags": "教育",
+    "title": "Ridge Pack",
+    "url": "https://developers.openai.com/showcase/ridge-pack",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/tempo/cover.webp",
+    "note": "项目使用了 TypeScript、React、Three.js。",
+    "cover": "https://developers.openai.com/showcase/ridge-pack/cover-generated-sep4.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3670,14 +3673,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-facet",
+    "id": "oa-tidal-house",
     "platform": "ChatGPT",
-    "title": "Facet",
-    "url": "https://developers.openai.com/showcase/facet",
-    "category": "开发示例",
-    "tags": "数据可视化",
+    "title": "Tidal House",
+    "url": "https://developers.openai.com/showcase/tidal-house",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/facet/cover.webp",
+    "note": "项目使用了 TypeScript、React、Three.js。",
+    "cover": "https://developers.openai.com/showcase/tidal-house/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3703,14 +3707,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-folio",
+    "id": "oa-type-field",
     "platform": "ChatGPT",
-    "title": "Folio",
-    "url": "https://developers.openai.com/showcase/folio",
-    "category": "开发示例",
-    "tags": "创作工具",
+    "title": "Type Field",
+    "url": "https://developers.openai.com/showcase/type-field",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/folio/cover.webp",
+    "note": "项目使用了 TypeScript、React。",
+    "cover": "https://developers.openai.com/showcase/type-field/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3736,14 +3741,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-lumen",
+    "id": "oa-watchmaker-landing-page",
     "platform": "ChatGPT",
-    "title": "Lumen",
-    "url": "https://developers.openai.com/showcase/lumen",
-    "category": "开发示例",
-    "tags": "效率",
+    "title": "Watchmaker Landing Page",
+    "url": "https://developers.openai.com/showcase/watchmaker-landing-page",
+    "category": "网站",
+    "tags": "电商",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/lumen/cover.webp",
+    "cover": "https://developers.openai.com/showcase/watchmaker-landing-page.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3769,14 +3774,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-signal",
+    "id": "oa-forged-in-silence",
     "platform": "ChatGPT",
-    "title": "Signal",
-    "url": "https://developers.openai.com/showcase/signal",
-    "category": "开发示例",
-    "tags": "互动体验",
-    "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/signal/cover.webp",
+    "title": "Forged in Silence",
+    "url": "https://developers.openai.com/showcase/forged-in-silence",
+    "category": "网站",
+    "tags": "电商",
+    "source": "OpenAI Showcase · 社区",
+    "note": "项目使用了 React、Three.js。",
+    "cover": "https://developers.openai.com/showcase/forged-in-silence.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3802,14 +3808,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-loupe",
+    "id": "oa-arcade-landing-page",
     "platform": "ChatGPT",
-    "title": "Loupe",
-    "url": "https://developers.openai.com/showcase/loupe",
-    "category": "开发示例",
-    "tags": "创作工具",
+    "title": "Arcade Bar Landing Page",
+    "url": "https://developers.openai.com/showcase/arcade-landing-page",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/loupe/cover.webp",
+    "cover": "https://developers.openai.com/showcase/arcade-pinball-bar.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3835,15 +3841,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-openai-imagegen-demo",
+    "id": "oa-coffee-house-landing-page",
     "platform": "ChatGPT",
-    "title": "Photobooth Demo",
-    "url": "https://developers.openai.com/showcase/openai-imagegen-demo",
-    "category": "开发示例",
-    "tags": "图像生成",
+    "title": "Cold Brew House Landing Page",
+    "url": "https://developers.openai.com/showcase/coffee-house-landing-page",
+    "category": "网站",
+    "tags": "落地页",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/openai-imagegen-demo/cover.webp",
+    "cover": "https://developers.openai.com/showcase/cold-brew-house.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3869,14 +3874,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-ticker",
+    "id": "oa-e-commerce-website",
     "platform": "ChatGPT",
-    "title": "Ticker",
-    "url": "https://developers.openai.com/showcase/ticker",
-    "category": "开发示例",
-    "tags": "数据可视化",
+    "title": "E-commerce website",
+    "url": "https://developers.openai.com/showcase/e-commerce-website",
+    "category": "网站",
+    "tags": "电商",
     "source": "OpenAI Showcase · 官方",
-    "cover": "https://developers.openai.com/showcase/ticker/cover.webp",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/ecommerce.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3902,15 +3908,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-openai-fm",
+    "id": "oa-trips",
     "platform": "ChatGPT",
-    "title": "OpenAI.fm",
-    "url": "https://developers.openai.com/showcase/openai-fm",
+    "title": "Trips",
+    "url": "https://developers.openai.com/showcase/trips",
     "category": "开发示例",
-    "tags": "语音",
+    "tags": "效率",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/openai-fm/cover.webp",
+    "cover": "https://developers.openai.com/showcase/trips/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3936,15 +3941,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-solar-system-demo",
+    "id": "oa-tempo",
     "platform": "ChatGPT",
-    "title": "Realtime Solar System",
-    "url": "https://developers.openai.com/showcase/solar-system-demo",
+    "title": "Tempo",
+    "url": "https://developers.openai.com/showcase/tempo",
     "category": "开发示例",
     "tags": "教育",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript。",
-    "cover": "https://developers.openai.com/showcase/solar-system-demo/cover.webp",
+    "cover": "https://developers.openai.com/showcase/tempo/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -3970,15 +3974,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-chatkit-world",
+    "id": "oa-facet",
     "platform": "ChatGPT",
-    "title": "Chatkit.world",
-    "url": "https://developers.openai.com/showcase/chatkit-world",
+    "title": "Facet",
+    "url": "https://developers.openai.com/showcase/facet",
     "category": "开发示例",
-    "tags": "智能体",
+    "tags": "数据可视化",
     "source": "OpenAI Showcase · 官方",
-    "note": "项目使用了 Next.js、TypeScript、Python。",
-    "cover": "https://developers.openai.com/showcase/chatkit-world/cover.webp",
+    "cover": "https://developers.openai.com/showcase/facet/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4004,15 +4007,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-afterimage",
+    "id": "oa-folio",
     "platform": "ChatGPT",
-    "title": "Afterimage",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/afterimage/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/afterimage/festival-planners.webp",
+    "title": "Folio",
+    "url": "https://developers.openai.com/showcase/folio",
+    "category": "开发示例",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/folio/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4038,15 +4040,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-golden-hour-house",
+    "id": "oa-lumen",
     "platform": "ChatGPT",
-    "title": "Golden Hour House",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/golden-hour-house/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/golden-hour-house/project-views.webp",
+    "title": "Lumen",
+    "url": "https://developers.openai.com/showcase/lumen",
+    "category": "开发示例",
+    "tags": "效率",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/lumen/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4072,15 +4073,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-one-good-turn",
+    "id": "oa-signal",
     "platform": "ChatGPT",
-    "title": "One Good Turn",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/one-good-turn/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Chaow Wu, OpenAI",
-    "cover": "https://developers.openai.com/showcase/one-good-turn/sequence.webp",
+    "title": "Signal",
+    "url": "https://developers.openai.com/showcase/signal",
+    "category": "开发示例",
+    "tags": "互动体验",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/signal/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4106,15 +4106,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-pocket-stop-motion",
+    "id": "oa-loupe",
     "platform": "ChatGPT",
-    "title": "Pocket Stop Motion",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/pocket-stop-motion/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/pocket-stop-motion/frame-editor.webp",
+    "title": "Loupe",
+    "url": "https://developers.openai.com/showcase/loupe",
+    "category": "开发示例",
+    "tags": "创作工具",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/loupe/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4140,15 +4139,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-pop-up-night-train",
+    "id": "oa-openai-imagegen-demo",
     "platform": "ChatGPT",
-    "title": "Pop-up Night Train",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/pop-up-night-train/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/pop-up-night-train/project-views.webp",
+    "title": "Photobooth Demo",
+    "url": "https://developers.openai.com/showcase/openai-imagegen-demo",
+    "category": "开发示例",
+    "tags": "图像生成",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/openai-imagegen-demo/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4174,13 +4173,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-prototypes-little-tasks",
+    "id": "oa-ticker",
     "platform": "ChatGPT",
-    "title": "Little Tasks",
-    "category": "互动原型",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/prototypes/little-tasks/",
-    "source": "OpenAI Showcase · 站点地图",
+    "title": "Ticker",
+    "url": "https://developers.openai.com/showcase/ticker",
+    "category": "开发示例",
+    "tags": "数据可视化",
+    "source": "OpenAI Showcase · 官方",
+    "cover": "https://developers.openai.com/showcase/ticker/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4206,15 +4206,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-soundings-first-touch",
+    "id": "oa-openai-fm",
     "platform": "ChatGPT",
-    "title": "Soundings · First Touch",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/soundings-first-touch/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Chaow Wu, OpenAI",
-    "cover": "https://developers.openai.com/showcase/soundings-first-touch/sequence.webp",
+    "title": "OpenAI.fm",
+    "url": "https://developers.openai.com/showcase/openai-fm",
+    "category": "开发示例",
+    "tags": "语音",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/openai-fm/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4240,15 +4240,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-storybook-house",
+    "id": "oa-solar-system-demo",
     "platform": "ChatGPT",
-    "title": "Storybook House",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/storybook-house/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/storybook-house/project-views.webp",
+    "title": "Realtime Solar System",
+    "url": "https://developers.openai.com/showcase/solar-system-demo",
+    "category": "开发示例",
+    "tags": "教育",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 Next.js、TypeScript。",
+    "cover": "https://developers.openai.com/showcase/solar-system-demo/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4274,15 +4274,15 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-swifty-dungeon",
+    "id": "oa-chatkit-world",
     "platform": "ChatGPT",
-    "title": "Swifty Dungeon",
-    "category": "创意项目",
-    "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/swifty-dungeon/",
-    "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/swifty-dungeon.png",
+    "title": "Chatkit.world",
+    "url": "https://developers.openai.com/showcase/chatkit-world",
+    "category": "开发示例",
+    "tags": "智能体",
+    "source": "OpenAI Showcase · 官方",
+    "note": "项目使用了 Next.js、TypeScript、Python。",
+    "cover": "https://developers.openai.com/showcase/chatkit-world/cover.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4308,15 +4308,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-swifty-roguelike",
+    "id": "oa-afterimage",
     "platform": "ChatGPT",
-    "title": "Swifty Roguelike",
+    "title": "Afterimage",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/swifty-roguelike/",
+    "url": "https://developers.openai.com/showcase/afterimage/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/swifty-roguelike.png",
+    "cover": "https://developers.openai.com/showcase/afterimage/festival-planners.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4342,15 +4341,14 @@
     "seen": "2026-12-12"
   },
   {
-    "id": "oa-velvet-voltage",
+    "id": "oa-golden-hour-house",
     "platform": "ChatGPT",
-    "title": "Velvet Voltage",
+    "title": "Golden Hour House",
     "category": "创意项目",
     "tags": "站点地图",
-    "url": "https://developers.openai.com/showcase/velvet-voltage/",
+    "url": "https://developers.openai.com/showcase/golden-hour-house/",
     "source": "OpenAI Showcase · 站点地图",
-    "credit": "Thomas Ricouard, OpenAI",
-    "cover": "https://developers.openai.com/showcase/velvet-voltage/project-views.webp",
+    "cover": "https://developers.openai.com/showcase/golden-hour-house/project-views.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4376,6 +4374,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "oa-one-good-turn",
+    "platform": "ChatGPT",
+    "title": "One Good Turn",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/one-good-turn/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/one-good-turn/sequence.webp",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-d7abf59b4f51b4ea",
     "title": "Personal Blog Template",
     "url": "https://aistudio.google.com/apps/bundled/personal-blog-template",
@@ -4395,6 +4404,17 @@
     "url": "https://grok.com/marketplace/bots/hiring-activity-monitor",
     "source": "Grok Bot Marketplace",
     "credit": "Simon Lackowski",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-pocket-stop-motion",
+    "platform": "ChatGPT",
+    "title": "Pocket Stop Motion",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/pocket-stop-motion/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/pocket-stop-motion/frame-editor.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4420,6 +4440,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "oa-pop-up-night-train",
+    "platform": "ChatGPT",
+    "title": "Pop-up Night Train",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/pop-up-night-train/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/pop-up-night-train/project-views.webp",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-a93ad825c1bf481d",
     "title": "On the Fly Category Generator",
     "url": "https://aistudio.google.com/apps/bundled/category_generator",
@@ -4439,6 +4470,16 @@
     "url": "https://grok.com/marketplace/bots/pipeline-health-and-forecast",
     "source": "Grok Bot Marketplace",
     "credit": "Krista Letz",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-prototypes-little-tasks",
+    "platform": "ChatGPT",
+    "title": "Little Tasks",
+    "category": "互动原型",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/prototypes/little-tasks/",
+    "source": "OpenAI Showcase · 站点地图",
     "seen": "2026-12-12"
   },
   {
@@ -4464,6 +4505,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "oa-soundings-first-touch",
+    "platform": "ChatGPT",
+    "title": "Soundings · First Touch",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/soundings-first-touch/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/soundings-first-touch/sequence.webp",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-b6f3b64c628bdfc9",
     "title": "Weather Dashboard Agent",
     "url": "https://aistudio.google.com/apps/bundled/weather_dashboard_agent",
@@ -4483,6 +4535,17 @@
     "url": "https://grok.com/marketplace/bots/prospector",
     "source": "Grok Bot Marketplace",
     "credit": "Caro Scalercio",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-storybook-house",
+    "platform": "ChatGPT",
+    "title": "Storybook House",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/storybook-house/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/storybook-house/project-views.webp",
     "seen": "2026-12-12"
   },
   {
@@ -4508,6 +4571,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "oa-swifty-dungeon",
+    "platform": "ChatGPT",
+    "title": "Swifty Dungeon",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/swifty-dungeon/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/swifty-dungeon.png",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-c5ed1aab2d1d49b6",
     "title": "Scribe",
     "url": "https://aistudio.google.com/apps/bundled/scribe",
@@ -4530,6 +4604,17 @@
     "seen": "2026-12-12"
   },
   {
+    "id": "oa-swifty-roguelike",
+    "platform": "ChatGPT",
+    "title": "Swifty Roguelike",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/swifty-roguelike/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/swifty-roguelike.png",
+    "seen": "2026-12-12"
+  },
+  {
     "id": "gm-c73dd62b4abca7b8",
     "title": "The Mandelbulb Explorer",
     "url": "https://aistudio.google.com/apps/bundled/mandelbulb_explorer",
@@ -4549,6 +4634,17 @@
     "url": "https://grok.com/marketplace/bots/skippy",
     "source": "Grok Bot Marketplace",
     "credit": "Matt Palmer",
+    "seen": "2026-12-12"
+  },
+  {
+    "id": "oa-velvet-voltage",
+    "platform": "ChatGPT",
+    "title": "Velvet Voltage",
+    "category": "创意项目",
+    "tags": "站点地图",
+    "url": "https://developers.openai.com/showcase/velvet-voltage/",
+    "source": "OpenAI Showcase · 站点地图",
+    "cover": "https://developers.openai.com/showcase/velvet-voltage/project-views.webp",
     "seen": "2026-12-12"
   },
   {
