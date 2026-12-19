@@ -1,8 +1,8 @@
 # ChatGPT
 
-[All platforms · 全部平台](../README.md)  /  [View 123 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=ChatGPT)
+[All platforms · 全部平台](../README.md)  /  [View 124 in the gallery · 画廊](https://showcase.mayuanyuan.top/?platform=ChatGPT)
 
-[Apps 32](#apps) · [Code samples 12](#code-samples) · [Creative projects 10](#creative-projects) · [Film 10](#film) · [Games 36](#games) · [Prototypes 1](#prototypes) · [Websites 22](#websites)
+[Apps 32](#apps) · [Code samples 12](#code-samples) · [Creative projects 10](#creative-projects) · [Film 11](#film) · [Games 36](#games) · [Prototypes 1](#prototypes) · [Websites 22](#websites)
 
 A **Collection** link opens the platform section. Search for the title there. Some destinations require sign-in.
 
@@ -73,6 +73,7 @@ A **Collection** link opens the platform section. Search for the title there. So
 
 ## Film
 
+- [A Little Longer](https://developers.openai.com/showcase/a-little-longer)
 - [A River of Light](https://developers.openai.com/showcase/a-river-of-light)
 - [After the Rain](https://developers.openai.com/showcase/after-the-rain) · [Prompt / 提示词](https://showcase.mayuanyuan.top/?prompts=1#rain)
 - [Silk](https://developers.openai.com/showcase/silk)
